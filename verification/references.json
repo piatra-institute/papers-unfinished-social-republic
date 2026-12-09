@@ -1,0 +1,1944 @@
+{
+  "schema": 1,
+  "references_sha256": "ba438fa9258eb3f2a10050753852c27e25fef7f2d5fce37be304095da81befbf",
+  "bibliography_inputs": {
+    "references.yaml": "ba438fa9258eb3f2a10050753852c27e25fef7f2d5fce37be304095da81befbf"
+  },
+  "entries": [
+    {
+      "id": "acemoglu2022war",
+      "doi": "10.1093/qje/qjac001",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "War, Socialism, and the Rise of Fascism: An Empirical Exploration",
+          "registry": [
+            "War, Socialism, and the Rise of Fascism: an Empirical Exploration"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "acemoglu",
+          "registry": "acemoglu",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2022
+          ],
+          "registry": [
+            2022,
+            2022,
+            2022,
+            2022
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "The Quarterly Journal of Economics",
+          "registry": [
+            "The Quarterly Journal of Economics"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 137,
+          "registry": "137",
+          "match": true
+        },
+        "issue": {
+          "reference": 2,
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "1233-1296",
+          "registry": "1233-1296",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:32.932598+00:00",
+      "record_sha256": "98cb9fb0b635e898c2cb8b57ad92258ec308fd43a56e68439a233a92754798a4",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "satyanath2017bowling",
+      "doi": "10.1086/690949",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Bowling for Fascism: Social Capital and the Rise of the Nazi Party",
+          "registry": [
+            "Bowling for Fascism: Social Capital and the Rise of the Nazi Party"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "satyanath",
+          "registry": "satyanath",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2017
+          ],
+          "registry": [
+            2017,
+            2017,
+            2017
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Journal of Political Economy",
+          "registry": [
+            "Journal of Political Economy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 125,
+          "registry": "125",
+          "match": true
+        },
+        "issue": {
+          "reference": 2,
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "478-526",
+          "registry": "478-526",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:33.476374+00:00",
+      "record_sha256": "8b029003638ad6c7bc6d8eb898648e080bec53b06c26ee96a3c60fced940dc32",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "galofrevila2021austerity",
+      "doi": "10.1017/S0022050720000601",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Austerity and the Rise of the Nazi Party",
+          "registry": [
+            "Austerity and the Rise of the Nazi Party"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "galofre vila",
+          "registry": "galofre vila",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2021
+          ],
+          "registry": [
+            2021,
+            2021,
+            2021,
+            2021
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "The Journal of Economic History",
+          "registry": [
+            "The Journal of Economic History"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 81,
+          "registry": "81",
+          "match": true
+        },
+        "issue": {
+          "reference": 1,
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "81-113",
+          "registry": "81-113",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:34.046067+00:00",
+      "record_sha256": "1e0096908f31aeda88010900e641497adfc630451afb5cd4e95c9d0fd9290412",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "ziblatt2017conservative",
+      "doi": "10.1017/9781139030335",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Conservative Parties and the Birth of Modern Democracy in Europe",
+          "registry": [
+            "Conservative Parties and the Birth of Modern Democracy in Europe"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "ziblatt",
+          "registry": "ziblatt",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2017
+          ],
+          "registry": [
+            2017,
+            2017,
+            2017,
+            2017
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:34.643081+00:00",
+      "record_sha256": "52c6fbee254befcbb411f1610eb54e3a317e1a0556c4af7999a9460d7c35af87",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "luebbert1991liberalism",
+      "doi": "10.1093/oso/9780195066104.001.0001",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Liberalism, Fascism, or Social Democracy",
+          "registry": [
+            "Liberalism, Fascism, or Social Democracy"
+          ],
+          "registry_subtitle": [
+            "Social Classes and the Political Origins of Regimes in Interwar Europe"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "luebbert",
+          "registry": "luebbert",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1991
+          ],
+          "registry": [
+            1991,
+            1991,
+            1991
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:35.216034+00:00",
+      "record_sha256": "28375b8e021d4901af1f1b33767513db67031384bfbdbd69a47f9ed70cdb0af9",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "moore1966social",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:36.037641+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1007/978-3-531-90400-9_81",
+          "title": [
+            "Barrington Moore Jr., Social Origins of Dictatorship and Democracy. Lord and Peasant in the Making of the Modern World, Cambridge 1966"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/25604780",
+          "title": [
+            "Social Origins of Dictatorship and Democracy: Lord and Peasant in the Making of the Modern World"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/2575331",
+          "title": [
+            "Social Origins of Dictatorship and Democracy: Lord and Peasant in the Making of the Modern World."
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "capoccia2005defending",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:36.631156+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1080/03612759.2005.10526668",
+          "title": [
+            "Defending Democracy: Reactions to Extremism in Interwar Europe"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/s153759270562049x",
+          "title": [
+            "Defending Democracy: Reactions to Extremism in Interwar Europe"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5860/choice.43-1829",
+          "title": [
+            "Defending democracy: reactions to extremism in interwar Europe"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "riley2010civic",
+      "doi": "10.1353/book.458",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Civic Foundations of Fascism in Europe",
+          "registry": [
+            "The Civic Foundations of Fascism in Europe"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "riley",
+          "registry": "riley",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2010
+          ],
+          "registry": [
+            2010,
+            2010,
+            2010
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:38.209256+00:00",
+      "record_sha256": "1ce08191172ae5f1a1302defb8d41b5758743d777423cec8718fde2f526d0690",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "sperber2005european",
+      "doi": "10.1017/CBO9780511817717",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The European Revolutions, 1848-1851",
+          "registry": [
+            "The European Revolutions, 1848–1851"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "sperber",
+          "registry": "sperber",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2005
+          ],
+          "registry": [
+            2005,
+            2005,
+            2005,
+            2009
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:38.817117+00:00",
+      "record_sha256": "da84065344d3247b1c2f2d277ba6a26085040b3f6809d3c6dd3b87de51ff9015",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "weyland2009diffusion",
+      "doi": "10.1017/S0020818309090146",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Diffusion of Revolution: '1848' in Europe and Latin America",
+          "registry": [
+            "The Diffusion of Revolution: ‘1848’ in Europe and Latin America"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "weyland",
+          "registry": "weyland",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2009
+          ],
+          "registry": [
+            2009,
+            2009,
+            2009,
+            2009
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "International Organization",
+          "registry": [
+            "International Organization"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 63,
+          "registry": "63",
+          "match": true
+        },
+        "issue": {
+          "reference": 3,
+          "registry": "3",
+          "match": true
+        },
+        "page": {
+          "reference": "391-423",
+          "registry": "391-423",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:39.577952+00:00",
+      "record_sha256": "47b563e02e6f69992a0fc4cb82a5c11045884c286ea736bda4b9f52970757dd1",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "boix2013complete",
+      "doi": "10.1177/0010414012463905",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A Complete Data Set of Political Regimes, 1800-2007",
+          "registry": [
+            "A Complete Data Set of Political Regimes, 1800–2007"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "boix",
+          "registry": "boix",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2013
+          ],
+          "registry": [
+            2012,
+            2012,
+            2013,
+            2012
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Comparative Political Studies",
+          "registry": [
+            "Comparative Political Studies"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 46,
+          "registry": "46",
+          "match": true
+        },
+        "issue": {
+          "reference": 12,
+          "registry": "12",
+          "match": true
+        },
+        "page": {
+          "reference": "1523-1554",
+          "registry": "1523-1554",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:40.223372+00:00",
+      "record_sha256": "01d9bc27c96fe4761c1466c8b32a6ecdc35c8242a9ca0bad65f9c1b3b269302a",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "bmr2022data",
+      "doi": "10.7910/DVN/FENWWR",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Boix-Miller-Rosato Dichotomous Coding of Democracy, 1800-2020",
+          "registry": [
+            "Boix-Miller-Rosato Dichotomous Coding of Democracy, 1800-2020"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "miller",
+          "registry": "miller",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2022
+          ],
+          "registry": [
+            2022
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-09T18:47:40.800873+00:00",
+      "record_sha256": "fe2f58be6c01786ffaa6774e9292f0b1ab46319c5e8beb0de0d1d1a4ec300bf2",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "andersson2020financing",
+      "doi": "10.5878/k4sc-by49",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Financing the State: Government Tax Revenue from 1800 to 2012",
+          "registry": [
+            "Financing the State: Government Tax Revenue from 1800 to 2012",
+            "Finansiering av staten: statliga skatteintäkter från 1800 till 2012"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "andersson",
+          "registry": "andersson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2020
+          ],
+          "registry": [
+            2020
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": "",
+          "match": true
+        }
+      },
+      "registry": "DataCite",
+      "fetched_at": "2026-12-09T18:47:41.406939+00:00",
+      "record_sha256": "32e4c5a1d0e4427000eff4d519ded3d8c90d727259f4f177a79d06cc2fb6c510",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "scheve2010conscription",
+      "doi": "10.1017/S0020818310000226",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Conscription of Wealth: Mass Warfare and the Demand for Progressive Taxation",
+          "registry": [
+            "The Conscription of Wealth: Mass Warfare and the Demand for Progressive Taxation"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "scheve",
+          "registry": "scheve",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2010
+          ],
+          "registry": [
+            2010,
+            2010,
+            2010,
+            2010
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "International Organization",
+          "registry": [
+            "International Organization"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 64,
+          "registry": "64",
+          "match": true
+        },
+        "issue": {
+          "reference": 4,
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "529-561",
+          "registry": "529-561",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:41.983477+00:00",
+      "record_sha256": "fe200e72f8917eca08a81fe2b698972cdd45eb3757730439f5cecefbef35854d",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "scheve2016taxing",
+      "doi": "10.1515/9781400880379",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Taxing the Rich",
+          "registry": [
+            "Taxing the Rich"
+          ],
+          "registry_subtitle": [
+            "A History of Fiscal Fairness in the United States and Europe"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "scheve",
+          "registry": "scheve",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2016
+          ],
+          "registry": [
+            2016,
+            2016,
+            2016,
+            2016
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:42.582550+00:00",
+      "record_sha256": "665a9cf154714a779f5cf9596abe11ac57d43d322e7586496796edd4d5830d5e",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "przeworski1988structural",
+      "doi": "10.2307/1958056",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Structural Dependence of the State on Capital",
+          "registry": [
+            "Structural Dependence of the State on Capital"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "przeworski",
+          "registry": "przeworski",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1988
+          ],
+          "registry": [
+            1988,
+            1988,
+            1988,
+            2013
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "American Political Science Review",
+          "registry": [
+            "American Political Science Review"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 82,
+          "registry": "82",
+          "match": true
+        },
+        "issue": {
+          "reference": 1,
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "11-29",
+          "registry": "11-29",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:43.157413+00:00",
+      "record_sha256": "940668a08b09ca654c4ebc0cf14c3066190be8ace01f852cb715c8f6d1a28578",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "garnaut1975uncertainty",
+      "doi": "10.2307/2230992",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Uncertainty, Risk Aversion and the Taxing of Natural Resource Projects",
+          "registry": [
+            "Uncertainty, Risk Aversion and the Taxing of Natural Resource Projects"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "garnaut",
+          "registry": "garnaut",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1975
+          ],
+          "registry": [
+            1975,
+            1975,
+            1975
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "The Economic Journal",
+          "registry": [
+            "The Economic Journal"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 85,
+          "registry": "85",
+          "match": true
+        },
+        "issue": {
+          "reference": 338,
+          "registry": "338",
+          "match": true
+        },
+        "page": {
+          "reference": "272-287",
+          "registry": "272",
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:43.744879+00:00",
+      "record_sha256": "353ceebeacc8e08034969acc5a15b41e4e7eac5dfdb0b427708f5a33abd08bc3",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "arrow1970uncertainty",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:44.382568+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1016/b978-0-12-214850-7.50031-0",
+          "title": [
+            "Uncertainty and the Evaluation of Public Investment Decisions"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/cbo9780511521942.005",
+          "title": [
+            "<b>Risk and uncertainty:</b>\n                    Uncertainty and the evaluation of public investment decisions"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1057/9780230523210_4",
+          "title": [
+            "Uncertainty and the Evaluation of Public Investment Decisions"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "modigliani1958cost",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:45.076246+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.4013/base.20082.07",
+          "title": [
+            "The cost of capital, corporation finance and the theory of investment"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1080/17446540802345448",
+          "title": [
+            "The cost of capital, corporation finance and the theory of investment: a refinement"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-3-030-93893-2_3",
+          "title": [
+            "Modern Theory of Capital Cost and Capital Structure: Brusov–Filatova–Orekhova Theory (BFO Theory)"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "brown1948business",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:45.759649+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2139/ssrn.1160025",
+          "title": [
+            "Capital Income Taxation with Work Incentives"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1787/b0de19dc-en",
+          "title": [
+            "OECD Investment Tax Incentives Database 2024 update"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1017/9781009458863.029",
+          "title": [
+            "Investment Incentives"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "musacchio2014reinventing",
+      "doi": "10.4159/harvard.9780674419582",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Reinventing State Capitalism",
+          "registry": [
+            "Reinventing State Capitalism"
+          ],
+          "registry_subtitle": [
+            "Leviathan in Business, Brazil and Beyond"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "musacchio",
+          "registry": "musacchio",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2014
+          ],
+          "registry": [
+            2014,
+            2014,
+            2014,
+            2014
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:46.388511+00:00",
+      "record_sha256": "49d848c655f371ef687775c78b7fe4b807271cc5a83ef27a951488a54db044d5",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "detter2015public",
+      "doi": "10.1057/9781137519863",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Public Wealth of Nations",
+          "registry": [
+            "The Public Wealth of Nations"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "detter",
+          "registry": "detter",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2015
+          ],
+          "registry": [
+            2015,
+            2015,
+            2015
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:46.942062+00:00",
+      "record_sha256": "6a1cbdc8e7db0937a7b262b0e7fd5eaff6b04c659a4350c04d62bba8984746f4",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "meade1964efficiency",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:47.410958+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1007/978-1-349-13084-9_2",
+          "title": [
+            "Efficiency, Equality and the Ownership of Property"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4324/9780203106624",
+          "title": [
+            "Efficiency, Equality and the Ownership of Property (Routledge Revivals)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/2552233",
+          "title": [
+            "Efficiency, Equality and the Ownership of Property."
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "peacock1961growth",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:48.000892+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.4324/9781003503484",
+          "title": [
+            "The Growth of Public Expenditure in the United Kingdom"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4324/9781003503484-2",
+          "title": [
+            "Determinants of Government Expenditure"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4324/9781003503484-3",
+          "title": [
+            "The Growth in Government Expenditure and National Income"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "schumpeter1918krise",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:48.606331+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1007/978-3-663-14377-2_1",
+          "title": [
+            "Krise des Steuerstaats? — Widersprüche, Ausweichstrategien, Perspektiven staatlicher Politik"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.59288/wug103.401-422",
+          "title": [
+            "„Krise des Steuerstaats\""
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-3-663-14377-2_6",
+          "title": [
+            "Ökonomische Stabilisierungspolitik in der Krise"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "goldscheid1917staatssozialismus",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:50.090355+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "boscarello2024pacifying",
+      "doi": "10.1017/S0147547924000061",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Pacifying the Battlefield of Industry: Warfare and Social Rights in 1848 France",
+          "registry": [
+            "Pacifying the Battlefield of Industry: Warfare and Social Rights in 1848 France"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "boscarello",
+          "registry": "boscarello",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2024
+          ],
+          "registry": [
+            2024,
+            2024,
+            2024,
+            2024
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "International Labor and Working-Class History",
+          "registry": [
+            "International Labor and Working-Class History"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": 106,
+          "registry": "106",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "331-346",
+          "registry": "331-346",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-09T18:47:50.757389+00:00",
+      "record_sha256": "12eaf6587193697d1060473405f284ef4f83370af3cd90b984b37558f8122152",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "longerich2019hitler",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:51.337221+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.31261/wsn.2018.18.16",
+          "title": [
+            "Hitler — dyktatura jednoosobowa [rec. P. Longerich: Hitler. Biografia. Przeł. M. Antkowiak. Warszawa 2017]",
+            "Hitler - one-man dictatorship - review [P. Longerich: Hitler. Biografia. Przeł. M. Antkowiak. Warszawa 2017]"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5771/9783845279305-367",
+          "title": [
+            "Peter Longerich, Hitler"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1353/gsr.2020.0084",
+          "title": [
+            "Hitler Reconsidered: A New Construct by Peter Longerich and His Contemporaries"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "sgconstitution",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:52.518137+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "sgmof2026analysis",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:53.442227+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.33545/26179210.2026.v9.i1.724",
+          "title": [
+            "Financial Performance of Varanasi Municipal Corporation: An Analysis of Revenue, Expenditure, and Fiscal Autonomy"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.ribaf.2026.103564",
+          "title": [
+            "Green investment, green expenditure, green revenue, and financial hedging: An empirical analysis of firm performance in G20 countries"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/j.irfa.2025.104857",
+          "title": [
+            "Digital technology upgrading in manufacturing, digital finance, and revenue liquidity"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "norskpetroleum2026management",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:54.050606+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2307/j.ctt1w6tc79.11",
+          "title": [
+            "USE OF OIL REVENUES"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9780773593268-009",
+          "title": [
+            "Use of Oil Revenues"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.3390/en15041429",
+          "title": [
+            "The Macroeconomic Results of Diligent Resource Revenues Management: The Norwegian Case"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "norskpetroleum2026revenues",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:55.437104+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "stortinget2026innst",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:55.907719+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.18261/issn1504-3061-1990-08-04",
+          "title": [
+            "Nye henvendelser til Regjeringen og Stortinget om «bumerangsakene»"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.18261/issn1504-3061-1997-06-04",
+          "title": [
+            "Forslaget til ny minerallov og prinsippet om bergfrihet"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/jj.608300.14",
+          "title": [
+            "Fra krigsfanger til naboer"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "nbim2026annual",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:57.052490+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "mof2026soe",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:57.570594+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.5296/ajfa.v18i2.19015",
+          "title": [
+            "Selling to the People’s Republic of China:  Privately-Owned Enterprise Generally Pay Suppliers Faster than State-Owned Enterprises"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5353/th_b3195484",
+          "title": [
+            "The economic performance of Chinese state-owned enterprises after denationalization"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4135/9781036236946.n10",
+          "title": [
+            "State-Owned Enterprises and Privately Owned Enterprises in China"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "mof2026capital",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:58.014543+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.47688/rba_archives_2006/17051",
+          "title": [
+            "Research Department - Government Finance - State Governments - Statements of Consolidated Revenue &amp; Expenditure Accounts &amp; Loan Fund Accounts (Niemeyer Statements) - Tasmania - July 1939 - June 1949"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.47688/rba_archives_2006/17043",
+          "title": [
+            "Research Department - Government Finance - State Governments - Statements of Consolidated Revenue &amp; Expenditure Accounts &amp; Loan Fund Accounts (Niemeyer Statements) - Queensland - Sep 1930 - June 1939"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.47688/rba_archives_2006/17042",
+          "title": [
+            "Research Department - Government Finance - State Governments - Statements of Consolidated Revenue &amp; Expenditure Accounts &amp; Loan Fund Accounts (Niemeyer Statements) - Victoria - July 1930 - Jun 1939"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "bancaditalia_history",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:58.665375+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.47473/2020rmm0017",
+          "title": [
+            "The European path towards a sound Pillar 2"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.47473/2020rmm0071",
+          "title": [
+            "Corporate Default Forecasting with Machine Learning"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.47473/2020rmm0107",
+          "title": [
+            "Overlaps between minimum requirements and capital buffers: the usability of the combined buffer requirement for Italian banks"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "eskom2025afs",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:59.228736+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.5089/9798229017374.011.ch002",
+          "title": [
+            "II. Financial Statements of the SDR Department"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5089/9798229017374.011.ch001",
+          "title": [
+            "I. Financial Statements of the General Department"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5089/9798229017374.011.ch005",
+          "title": [
+            "V. Financial Statements of the Administered Accounts"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "frankfurt1849verfassung",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:47:59.699448+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1515/9783598440557.1.71",
+          "title": [
+            "Verfassung des deutschen Reiches (1849)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783111708522-008",
+          "title": [
+            "Abschnitt VII. Die Gewähr der Verfassung"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783111708522-007",
+          "title": [
+            "Abschnitt VI. Die Grundrechte des deutschen Volkes"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "frankfurt1849wahlgesetz",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:00.288728+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1515/9783112666920-001",
+          "title": [
+            "Rechtfertigung einer Protestation gegen die zu Koblenz statt gehabten Wahlen der Landtags-Abgeordneten des zweiten Standes"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783486745023-005",
+          "title": [
+            "IV. Die parlamentarische Technik und der Haushalt der Nationalversammlung"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783112532447-017",
+          "title": [
+            "10 Tagung des Zentralkomitees der KPTsch am 30. Mai 1946. Aus dem Referat zum ersten Punkt der Tagesordnung: Die Ergebnisse der Wahlen zur Verfassunggebenden Nationalversammlung und die weiteren Aufgaben"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "austria1848aufhebung",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:00.700884+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1093/acprof:oso/9780199662753.003.0005",
+          "title": [
+            "Peasant Wealth"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1093/acprof:oso/9780199662753.003.0006",
+          "title": [
+            "Peasant Poverty"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.54014/8pa9-ex2b",
+          "title": [
+            "Osterreich und Anschluss : ponderous dilemma of Austrian identity (1848-1948)"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "swiss1848bundesverfassung",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:01.222138+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1163/2352-0248_edn_com_347487",
+          "title": [
+            "Schweizerische Eidgenossenschaft"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.24894/2296-6013.00025",
+          "title": [
+            "Archäologische Beobachtungen und die Entstehung der Schweizerischen Eidgenossenschaft"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5771/9783845235134",
+          "title": [
+            "Industrial Relations in der Schweizerischen Eidgenossenschaft"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "kley2023bundesverfassung",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:02.320372+00:00",
+      "record_sha256": null,
+      "suggestions": [],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "bloch1941patient",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:02.948373+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2307/jj.50647744.3",
+          "title": [
+            "Hitler"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.7765/9781526192387.00002",
+          "title": [
+            "My Voice Project"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.7765/9781526192387.00029",
+          "title": [
+            "25 – My family and my legacy"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "constitution1848",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:03.483437+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.3406/r1848.1910.1965",
+          "title": [
+            "Les commencements de l'Assemblée nationale Constituante."
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9783111412399-008",
+          "title": [
+            "Projet de pétition politique à l'Assemblée Nationale Constituante par le Président de la Société positiviste (1er avril 1848)"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.3406/r1848.1911.1998",
+          "title": [
+            "Le Clergé et la Noblesse d'Anjou aux élections de l'Assemblée nationale constituante de 1848"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "actes1848",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:03.979701+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.3406/rnord.1949.1961",
+          "title": [
+            "Frédéric Degeorge, commissaire du Gouvernement Provisoire dans le Pas-de-Calais, 29 février-8 juin 1848"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4000/books.apu.18967",
+          "title": [
+            "Une nouvelle rhétorique révolutionnaire ? Les proclamations d’installation des commissaires du gouvernement provisoire en 1848"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4000/books.pufc.22624",
+          "title": [
+            "9. Un coup d’État oratoire. Discours sur la formation du gouvernement provisoire, 24 février 1848"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "potton2011cour",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T18:48:04.540140+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.3406/r1848.1933.1230",
+          "title": [
+            "Un imprimé \"perdu\" sur la dissolution des Ateliers Nationaux en 1848"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.3406/r1848.1926.1065",
+          "title": [
+            "Les ouvriers des Ateliers Nationaux au Chemin de Fer d'Orléans"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4000/13bd3",
+          "title": [
+            "La Cour des comptes et les polytechniciens"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    }
+  ]
+}

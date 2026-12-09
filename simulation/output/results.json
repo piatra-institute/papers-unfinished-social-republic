@@ -1,0 +1,2397 @@
+{
+  "identities": {
+    "turnover_exceeds_profit_iff_rate_exceeds_margin": true,
+    "combined_take_share": true,
+    "brown_cash_flow_tax_equals_equity_share": true,
+    "gain_decomposition": true,
+    "fair_price_gain_is_zero": true
+  },
+  "identities_all_true": true,
+  "worked_example": {
+    "sales": 100.0,
+    "costs": 80.0,
+    "profit": 20.0,
+    "margin": 0.2,
+    "rate": 0.25,
+    "turnover_tax": 25.0,
+    "profit_tax": 5.0,
+    "equity_share_no_profit_tax": 5.0,
+    "equity_share_after_profit_tax": 3.75,
+    "profit_tax_plus_equity": 8.75,
+    "combined_take_share_of_profit": 0.4375,
+    "turnover_tax_over_profit": 1.25,
+    "loss_after_turnover_tax": -5.0,
+    "fair_price": {
+      "dividend_per_year": 15.0,
+      "market_rate": 0.06,
+      "state_borrowing_rate": 0.03,
+      "market_value": 250.0,
+      "price_of_stake": 62.5,
+      "net_gain_at_market_valuation": 0.0,
+      "apparent_gain_at_borrowing_rate": 62.5,
+      "annual_dividend_on_stake": 3.75,
+      "annual_interest_on_purchase_debt": 1.875
+    }
+  },
+  "margin_curve": [
+    {
+      "margin": 0.0,
+      "turnover_tax": 25.0,
+      "profit_tax": 0.0,
+      "equity_after_profit_tax": 0.0,
+      "profit_tax_plus_equity": 0.0,
+      "profit": 0.0
+    },
+    {
+      "margin": 0.01,
+      "turnover_tax": 25.0,
+      "profit_tax": 0.25,
+      "equity_after_profit_tax": 0.1875,
+      "profit_tax_plus_equity": 0.4375,
+      "profit": 1.0
+    },
+    {
+      "margin": 0.02,
+      "turnover_tax": 25.0,
+      "profit_tax": 0.5,
+      "equity_after_profit_tax": 0.375,
+      "profit_tax_plus_equity": 0.875,
+      "profit": 2.0
+    },
+    {
+      "margin": 0.03,
+      "turnover_tax": 25.0,
+      "profit_tax": 0.75,
+      "equity_after_profit_tax": 0.5625,
+      "profit_tax_plus_equity": 1.3125,
+      "profit": 3.0
+    },
+    {
+      "margin": 0.04,
+      "turnover_tax": 25.0,
+      "profit_tax": 1.0,
+      "equity_after_profit_tax": 0.75,
+      "profit_tax_plus_equity": 1.75,
+      "profit": 4.0
+    },
+    {
+      "margin": 0.05,
+      "turnover_tax": 25.0,
+      "profit_tax": 1.25,
+      "equity_after_profit_tax": 0.9375,
+      "profit_tax_plus_equity": 2.1875,
+      "profit": 5.0
+    },
+    {
+      "margin": 0.06,
+      "turnover_tax": 25.0,
+      "profit_tax": 1.5,
+      "equity_after_profit_tax": 1.125,
+      "profit_tax_plus_equity": 2.625,
+      "profit": 6.0
+    },
+    {
+      "margin": 0.07,
+      "turnover_tax": 25.0,
+      "profit_tax": 1.75,
+      "equity_after_profit_tax": 1.3125,
+      "profit_tax_plus_equity": 3.0625,
+      "profit": 7.0
+    },
+    {
+      "margin": 0.08,
+      "turnover_tax": 25.0,
+      "profit_tax": 2.0,
+      "equity_after_profit_tax": 1.5,
+      "profit_tax_plus_equity": 3.5,
+      "profit": 8.0
+    },
+    {
+      "margin": 0.09,
+      "turnover_tax": 25.0,
+      "profit_tax": 2.25,
+      "equity_after_profit_tax": 1.6875,
+      "profit_tax_plus_equity": 3.9375,
+      "profit": 9.0
+    },
+    {
+      "margin": 0.1,
+      "turnover_tax": 25.0,
+      "profit_tax": 2.5,
+      "equity_after_profit_tax": 1.875,
+      "profit_tax_plus_equity": 4.375,
+      "profit": 10.0
+    },
+    {
+      "margin": 0.11,
+      "turnover_tax": 25.0,
+      "profit_tax": 2.75,
+      "equity_after_profit_tax": 2.0625,
+      "profit_tax_plus_equity": 4.8125,
+      "profit": 11.0
+    },
+    {
+      "margin": 0.12,
+      "turnover_tax": 25.0,
+      "profit_tax": 3.0,
+      "equity_after_profit_tax": 2.25,
+      "profit_tax_plus_equity": 5.25,
+      "profit": 12.0
+    },
+    {
+      "margin": 0.13,
+      "turnover_tax": 25.0,
+      "profit_tax": 3.25,
+      "equity_after_profit_tax": 2.4375,
+      "profit_tax_plus_equity": 5.6875,
+      "profit": 13.0
+    },
+    {
+      "margin": 0.14,
+      "turnover_tax": 25.0,
+      "profit_tax": 3.5,
+      "equity_after_profit_tax": 2.625,
+      "profit_tax_plus_equity": 6.125,
+      "profit": 14.0
+    },
+    {
+      "margin": 0.15,
+      "turnover_tax": 25.0,
+      "profit_tax": 3.75,
+      "equity_after_profit_tax": 2.8125,
+      "profit_tax_plus_equity": 6.5625,
+      "profit": 15.0
+    },
+    {
+      "margin": 0.16,
+      "turnover_tax": 25.0,
+      "profit_tax": 4.0,
+      "equity_after_profit_tax": 3.0,
+      "profit_tax_plus_equity": 7.0,
+      "profit": 16.0
+    },
+    {
+      "margin": 0.17,
+      "turnover_tax": 25.0,
+      "profit_tax": 4.25,
+      "equity_after_profit_tax": 3.1875,
+      "profit_tax_plus_equity": 7.4375,
+      "profit": 17.0
+    },
+    {
+      "margin": 0.18,
+      "turnover_tax": 25.0,
+      "profit_tax": 4.5,
+      "equity_after_profit_tax": 3.375,
+      "profit_tax_plus_equity": 7.875,
+      "profit": 18.0
+    },
+    {
+      "margin": 0.19,
+      "turnover_tax": 25.0,
+      "profit_tax": 4.75,
+      "equity_after_profit_tax": 3.5625,
+      "profit_tax_plus_equity": 8.3125,
+      "profit": 19.0
+    },
+    {
+      "margin": 0.2,
+      "turnover_tax": 25.0,
+      "profit_tax": 5.0,
+      "equity_after_profit_tax": 3.75,
+      "profit_tax_plus_equity": 8.75,
+      "profit": 20.0
+    },
+    {
+      "margin": 0.21,
+      "turnover_tax": 25.0,
+      "profit_tax": 5.25,
+      "equity_after_profit_tax": 3.9375,
+      "profit_tax_plus_equity": 9.1875,
+      "profit": 21.0
+    },
+    {
+      "margin": 0.22,
+      "turnover_tax": 25.0,
+      "profit_tax": 5.5,
+      "equity_after_profit_tax": 4.125,
+      "profit_tax_plus_equity": 9.625,
+      "profit": 22.0
+    },
+    {
+      "margin": 0.23,
+      "turnover_tax": 25.0,
+      "profit_tax": 5.75,
+      "equity_after_profit_tax": 4.3125,
+      "profit_tax_plus_equity": 10.0625,
+      "profit": 23.0
+    },
+    {
+      "margin": 0.24,
+      "turnover_tax": 25.0,
+      "profit_tax": 6.0,
+      "equity_after_profit_tax": 4.5,
+      "profit_tax_plus_equity": 10.5,
+      "profit": 24.0
+    },
+    {
+      "margin": 0.25,
+      "turnover_tax": 25.0,
+      "profit_tax": 6.25,
+      "equity_after_profit_tax": 4.6875,
+      "profit_tax_plus_equity": 10.9375,
+      "profit": 25.0
+    },
+    {
+      "margin": 0.26,
+      "turnover_tax": 25.0,
+      "profit_tax": 6.5,
+      "equity_after_profit_tax": 4.875,
+      "profit_tax_plus_equity": 11.375,
+      "profit": 26.0
+    },
+    {
+      "margin": 0.27,
+      "turnover_tax": 25.0,
+      "profit_tax": 6.75,
+      "equity_after_profit_tax": 5.0625,
+      "profit_tax_plus_equity": 11.8125,
+      "profit": 27.0
+    },
+    {
+      "margin": 0.28,
+      "turnover_tax": 25.0,
+      "profit_tax": 7.0,
+      "equity_after_profit_tax": 5.25,
+      "profit_tax_plus_equity": 12.25,
+      "profit": 28.0
+    },
+    {
+      "margin": 0.29,
+      "turnover_tax": 25.0,
+      "profit_tax": 7.25,
+      "equity_after_profit_tax": 5.4375,
+      "profit_tax_plus_equity": 12.6875,
+      "profit": 29.0
+    },
+    {
+      "margin": 0.3,
+      "turnover_tax": 25.0,
+      "profit_tax": 7.5,
+      "equity_after_profit_tax": 5.625,
+      "profit_tax_plus_equity": 13.125,
+      "profit": 30.0
+    },
+    {
+      "margin": 0.31,
+      "turnover_tax": 25.0,
+      "profit_tax": 7.75,
+      "equity_after_profit_tax": 5.8125,
+      "profit_tax_plus_equity": 13.5625,
+      "profit": 31.0
+    },
+    {
+      "margin": 0.32,
+      "turnover_tax": 25.0,
+      "profit_tax": 8.0,
+      "equity_after_profit_tax": 6.0,
+      "profit_tax_plus_equity": 14.0,
+      "profit": 32.0
+    },
+    {
+      "margin": 0.33,
+      "turnover_tax": 25.0,
+      "profit_tax": 8.25,
+      "equity_after_profit_tax": 6.1875,
+      "profit_tax_plus_equity": 14.4375,
+      "profit": 33.0
+    },
+    {
+      "margin": 0.34,
+      "turnover_tax": 25.0,
+      "profit_tax": 8.5,
+      "equity_after_profit_tax": 6.375,
+      "profit_tax_plus_equity": 14.875,
+      "profit": 34.0
+    },
+    {
+      "margin": 0.35,
+      "turnover_tax": 25.0,
+      "profit_tax": 8.75,
+      "equity_after_profit_tax": 6.5625,
+      "profit_tax_plus_equity": 15.3125,
+      "profit": 35.0
+    },
+    {
+      "margin": 0.36,
+      "turnover_tax": 25.0,
+      "profit_tax": 9.0,
+      "equity_after_profit_tax": 6.75,
+      "profit_tax_plus_equity": 15.75,
+      "profit": 36.0
+    },
+    {
+      "margin": 0.37,
+      "turnover_tax": 25.0,
+      "profit_tax": 9.25,
+      "equity_after_profit_tax": 6.9375,
+      "profit_tax_plus_equity": 16.1875,
+      "profit": 37.0
+    },
+    {
+      "margin": 0.38,
+      "turnover_tax": 25.0,
+      "profit_tax": 9.5,
+      "equity_after_profit_tax": 7.125,
+      "profit_tax_plus_equity": 16.625,
+      "profit": 38.0
+    },
+    {
+      "margin": 0.39,
+      "turnover_tax": 25.0,
+      "profit_tax": 9.75,
+      "equity_after_profit_tax": 7.3125,
+      "profit_tax_plus_equity": 17.0625,
+      "profit": 39.0
+    },
+    {
+      "margin": 0.4,
+      "turnover_tax": 25.0,
+      "profit_tax": 10.0,
+      "equity_after_profit_tax": 7.5,
+      "profit_tax_plus_equity": 17.5,
+      "profit": 40.0
+    }
+  ],
+  "check_a": {
+    "n_units": 28,
+    "n_risk_set": 23,
+    "uncoded_units_excluded": [
+      "ICELAND"
+    ],
+    "bmr_names_seen": [
+      "ALBANIA",
+      "AUSTRIA",
+      "BELGIUM",
+      "BULGARIA",
+      "CZECHOSLOVAKIA",
+      "DENMARK",
+      "ESTONIA",
+      "FINLAND",
+      "FRANCE",
+      "GERMANY",
+      "GREECE",
+      "HUNGARY",
+      "ICELAND",
+      "IRELAND",
+      "ITALY",
+      "LATVIA",
+      "LITHUANIA",
+      "LUXEMBOURG",
+      "NETHERLANDS",
+      "NORWAY",
+      "POLAND",
+      "PORTUGAL",
+      "ROMANIA",
+      "RUSSIA",
+      "SAN MARINO",
+      "SERBIA",
+      "SPAIN",
+      "SWEDEN",
+      "SWITZERLAND",
+      "UNITED KINGDOM",
+      "USSR",
+      "YUGOSLAVIA"
+    ],
+    "rows": [
+      {
+        "unit": "ALBANIA",
+        "code": "N",
+        "ever_democratic_1919_1938": false,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "AUSTRIA",
+        "code": "R",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1933
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "BELGIUM",
+        "code": "S",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "BULGARIA",
+        "code": "N",
+        "ever_democratic_1919_1938": false,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "CZECHOSLOVAKIA",
+        "code": "R",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "DENMARK",
+        "code": "S",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "ESTONIA",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1934
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "FINLAND",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "FRANCE",
+        "code": "R",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "GERMANY",
+        "code": "R",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1933
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "GREECE",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1936
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "HUNGARY",
+        "code": "R",
+        "ever_democratic_1919_1938": false,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "IRELAND",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "ITALY",
+        "code": "R",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1922
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "LATVIA",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1934
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "LITHUANIA",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1926
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "LUXEMBOURG",
+        "code": "S",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "NETHERLANDS",
+        "code": "S",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "NORWAY",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "POLAND",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1926
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "PORTUGAL",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1926
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "ROMANIA",
+        "code": "R",
+        "ever_democratic_1919_1938": false,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "SPAIN",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1937
+        ],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "SWEDEN",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "SWITZERLAND",
+        "code": "S",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "UNITED KINGDOM",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 1
+      },
+      {
+        "unit": "USSR",
+        "code": "N",
+        "ever_democratic_1919_1938": false,
+        "breakdown_1919_1938": false,
+        "breakdown_years": [],
+        "democracy_1938": 0
+      },
+      {
+        "unit": "YUGOSLAVIA",
+        "code": "N",
+        "ever_democratic_1919_1938": true,
+        "breakdown_1919_1938": true,
+        "breakdown_years": [
+          1929
+        ],
+        "democracy_1938": 0
+      }
+    ],
+    "primary": {
+      "R_vs_rest": {
+        "breakdown": {
+          "table": [
+            [
+              3,
+              2
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "p_greater": {
+            "exact": "1392/3059",
+            "value": 0.455050670153645
+          },
+          "p_less": {
+            "exact": "2657/3059",
+            "value": 0.8685845047401112
+          },
+          "p_two_sided": {
+            "exact": "1959/3059",
+            "value": 0.6404053612291598
+          },
+          "odds_ratio": {
+            "exact": "15/8",
+            "value": 1.875
+          }
+        },
+        "autocracy_1938": {
+          "table": [
+            [
+              5,
+              2
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          "p_greater": {
+            "exact": "346/1035",
+            "value": 0.3342995169082126
+          },
+          "p_less": {
+            "exact": "941/1035",
+            "value": 0.9091787439613527
+          },
+          "p_two_sided": {
+            "exact": "137/207",
+            "value": 0.6618357487922706
+          },
+          "odds_ratio": {
+            "exact": "25/11",
+            "value": 2.272727272727273
+          }
+        }
+      },
+      "S_vs_rest": {
+        "breakdown": {
+          "table": [
+            [
+              0,
+              5
+            ],
+            [
+              11,
+              7
+            ]
+          ],
+          "p_greater": {
+            "exact": "1/1",
+            "value": 1.0
+          },
+          "p_less": {
+            "exact": "72/3059",
+            "value": 0.02353710362863681
+          },
+          "p_two_sided": {
+            "exact": "6/161",
+            "value": 0.037267080745341616
+          },
+          "odds_ratio": {
+            "exact": "0/1",
+            "value": 0.0
+          }
+        },
+        "autocracy_1938": {
+          "table": [
+            [
+              0,
+              5
+            ],
+            [
+              16,
+              7
+            ]
+          ],
+          "p_greater": {
+            "exact": "1/1",
+            "value": 1.0
+          },
+          "p_less": {
+            "exact": "11/1365",
+            "value": 0.00805860805860806
+          },
+          "p_two_sided": {
+            "exact": "11/1365",
+            "value": 0.00805860805860806
+          },
+          "odds_ratio": {
+            "exact": "0/1",
+            "value": 0.0
+          }
+        }
+      }
+    },
+    "by_code": {
+      "R": {
+        "n": 5,
+        "breakdowns": 3,
+        "units": [
+          "AUSTRIA",
+          "CZECHOSLOVAKIA",
+          "FRANCE",
+          "GERMANY",
+          "ITALY"
+        ],
+        "breakdown_units": [
+          "AUSTRIA",
+          "GERMANY",
+          "ITALY"
+        ]
+      },
+      "S": {
+        "n": 5,
+        "breakdowns": 0,
+        "units": [
+          "BELGIUM",
+          "DENMARK",
+          "LUXEMBOURG",
+          "NETHERLANDS",
+          "SWITZERLAND"
+        ],
+        "breakdown_units": []
+      },
+      "N": {
+        "n": 13,
+        "breakdowns": 8,
+        "units": [
+          "ESTONIA",
+          "FINLAND",
+          "GREECE",
+          "IRELAND",
+          "LATVIA",
+          "LITHUANIA",
+          "NORWAY",
+          "POLAND",
+          "PORTUGAL",
+          "SPAIN",
+          "SWEDEN",
+          "UNITED KINGDOM",
+          "YUGOSLAVIA"
+        ],
+        "breakdown_units": [
+          "ESTONIA",
+          "GREECE",
+          "LATVIA",
+          "LITHUANIA",
+          "POLAND",
+          "PORTUGAL",
+          "SPAIN",
+          "YUGOSLAVIA"
+        ]
+      }
+    },
+    "autocracy_1938_by_code": {
+      "R": {
+        "n": 7,
+        "autocracies": 5
+      },
+      "S": {
+        "n": 5,
+        "autocracies": 0
+      },
+      "N": {
+        "n": 16,
+        "autocracies": 11
+      }
+    },
+    "alternatives": {
+      "n_codings": 128,
+      "R_breakdown_p_greater_min": {
+        "exact": "178/7429",
+        "value": 0.023960156144837798
+      },
+      "R_breakdown_p_greater_max": {
+        "exact": "152/161",
+        "value": 0.9440993788819876
+      },
+      "R_breakdown_p_two_sided_min": {
+        "exact": "202/7429",
+        "value": 0.027190738995827163
+      },
+      "R_breakdown_p_two_sided_max": {
+        "exact": "1/1",
+        "value": 1.0
+      },
+      "R_breakdown_codings_p_greater_below_005": 1,
+      "p_greater_values": [
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "1049/14858",
+          "value": 0.07060169605599677
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "4129/14858",
+          "value": 0.2778974289944811
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "4129/14858",
+          "value": 0.2778974289944811
+        },
+        {
+          "exact": "4129/14858",
+          "value": 0.2778974289944811
+        },
+        {
+          "exact": "2281/14858",
+          "value": 0.15351998923139049
+        },
+        {
+          "exact": "356/437",
+          "value": 0.8146453089244852
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "4129/14858",
+          "value": 0.2778974289944811
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "141/161",
+          "value": 0.8757763975155279
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "356/437",
+          "value": 0.8146453089244852
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "4129/14858",
+          "value": 0.2778974289944811
+        },
+        {
+          "exact": "152/161",
+          "value": 0.9440993788819876
+        },
+        {
+          "exact": "356/437",
+          "value": 0.8146453089244852
+        },
+        {
+          "exact": "356/437",
+          "value": 0.8146453089244852
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "356/437",
+          "value": 0.8146453089244852
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "1942/3059",
+          "value": 0.6348479895390651
+        },
+        {
+          "exact": "3302/7429",
+          "value": 0.4444743572486203
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "26/437",
+          "value": 0.059496567505720827
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "26/437",
+          "value": 0.059496567505720827
+        },
+        {
+          "exact": "26/437",
+          "value": 0.059496567505720827
+        },
+        {
+          "exact": "178/7429",
+          "value": 0.023960156144837798
+        },
+        {
+          "exact": "75/161",
+          "value": 0.4658385093167702
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "26/437",
+          "value": 0.059496567505720827
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "1049/14858",
+          "value": 0.07060169605599677
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "75/161",
+          "value": 0.4658385093167702
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "26/437",
+          "value": 0.059496567505720827
+        },
+        {
+          "exact": "17/23",
+          "value": 0.7391304347826086
+        },
+        {
+          "exact": "75/161",
+          "value": 0.4658385093167702
+        },
+        {
+          "exact": "75/161",
+          "value": 0.4658385093167702
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "75/161",
+          "value": 0.4658385093167702
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "6/23",
+          "value": 0.2608695652173913
+        },
+        {
+          "exact": "402/3059",
+          "value": 0.13141549525988885
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        },
+        {
+          "exact": "58/391",
+          "value": 0.1483375959079284
+        },
+        {
+          "exact": "141/161",
+          "value": 0.8757763975155279
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "108/161",
+          "value": 0.6708074534161491
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "1392/3059",
+          "value": 0.455050670153645
+        },
+        {
+          "exact": "842/3059",
+          "value": 0.27525335076822494
+        }
+      ],
+      "R_breakdown_p_greater_argmin_coding": {
+        "FRANCE": "S",
+        "GERMANY": "R",
+        "IRELAND": "N",
+        "ITALY": "R",
+        "POLAND": "R",
+        "SPAIN": "R",
+        "YUGOSLAVIA": "R"
+      },
+      "R_breakdown_p_greater_argmin_table": [
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "S_breakdown_p_less_min": {
+        "exact": "4/437",
+        "value": 0.009153318077803204
+      },
+      "S_breakdown_p_less_max": {
+        "exact": "1652/7429",
+        "value": 0.22237178624310136
+      },
+      "S_breakdown_p_two_sided_min": {
+        "exact": "6/437",
+        "value": 0.013729977116704805
+      },
+      "S_breakdown_p_two_sided_max": {
+        "exact": "162/437",
+        "value": 0.3707093821510298
+      },
+      "S_breakdown_codings_p_two_sided_below_005": 32
+    }
+  },
+  "check_b": {
+    "countries_in_data": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Bolivia",
+      "Brazil",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "Denmark",
+      "Ecuador",
+      "Finland",
+      "France",
+      "Germany",
+      "Ireland",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "New Zealand",
+      "Norway",
+      "Paraguay",
+      "Peru",
+      "Portugal",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "United Kingdom",
+      "United States",
+      "Uruguay",
+      "Venezuela"
+    ],
+    "share_scale_to_percent": 1.0,
+    "ww1": {
+      "windows": {
+        "in_war": [
+          1913,
+          1918
+        ],
+        "pre": [
+          1909,
+          1913
+        ],
+        "post": [
+          1920,
+          1924
+        ]
+      },
+      "countries": {
+        "Argentina": {
+          "group": "comparison",
+          "in_war_start": 6.856028796240322,
+          "in_war_end": 3.695229250039282,
+          "in_war_change": -3.16079954620104,
+          "pre_mean": 6.822443364315122,
+          "post_mean": 5.25697255479479,
+          "displacement": -1.565470809520332
+        },
+        "Australia": {
+          "group": "belligerent",
+          "in_war_start": 3.177168775928046,
+          "in_war_end": 4.749892932349045,
+          "in_war_change": 1.5727241564209993,
+          "pre_mean": 3.3770789934645613,
+          "post_mean": 5.630420479514605,
+          "displacement": 2.2533414860500436
+        },
+        "Austria": {
+          "group": "belligerent",
+          "in_war_start": 6.409222364948175,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 6.484167823230978,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Belgium": {
+          "group": "belligerent",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 3.8485096872574145,
+          "post_mean": 6.086780497111903,
+          "displacement": 2.2382708098544883
+        },
+        "Bolivia": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Brazil": {
+          "group": "comparison",
+          "in_war_start": 11.47368431091309,
+          "in_war_end": 11.25454521179199,
+          "in_war_change": -0.21913909912109908,
+          "pre_mean": 10.83389778137207,
+          "post_mean": 8.444132709503174,
+          "displacement": -2.3897650718688954
+        },
+        "Canada": {
+          "group": "belligerent",
+          "in_war_start": 4.911223783419708,
+          "in_war_end": 5.764508022643184,
+          "in_war_change": 0.8532842392234761,
+          "pre_mean": 4.81124733023646,
+          "post_mean": 8.01663306327784,
+          "displacement": 3.20538573304138
+        },
+        "Chile": {
+          "group": "comparison",
+          "in_war_start": 9.059725535826427,
+          "in_war_end": 6.870905489686664,
+          "in_war_change": -2.188820046139763,
+          "pre_mean": 8.811069501614785,
+          "post_mean": 9.928954690180394,
+          "displacement": 1.1178851885656087
+        },
+        "Colombia": {
+          "group": "comparison",
+          "in_war_start": 6.099999904632568,
+          "in_war_end": 3.0,
+          "in_war_change": -3.0999999046325684,
+          "pre_mean": 5.3599998474121096,
+          "post_mean": 4.460000038146973,
+          "displacement": -0.8999998092651369
+        },
+        "Denmark": {
+          "group": "comparison",
+          "in_war_start": 4.437940026075619,
+          "in_war_end": 8.426185480486781,
+          "in_war_change": 3.988245454411162,
+          "pre_mean": 4.15344622398967,
+          "post_mean": 7.1064555907385785,
+          "displacement": 2.9530093667489083
+        },
+        "Ecuador": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Finland": {
+          "group": "comparison",
+          "in_war_start": 11.3125,
+          "in_war_end": 8.703700065612793,
+          "in_war_change": -2.608799934387207,
+          "pre_mean": 11.271920013427735,
+          "post_mean": 14.749700164794922,
+          "displacement": 3.4777801513671864
+        },
+        "France": {
+          "group": "belligerent",
+          "in_war_start": 7.774101793387262,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 8.58970539460813,
+          "post_mean": 11.447716340576292,
+          "displacement": 2.8580109459681626
+        },
+        "Germany": {
+          "group": "belligerent",
+          "in_war_start": 2.9,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 2.98,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Ireland": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Italy": {
+          "group": "belligerent",
+          "in_war_start": 9.331775700934578,
+          "in_war_end": 10.07735849056604,
+          "in_war_change": 0.7455827896314613,
+          "pre_mean": 9.62003939261619,
+          "post_mean": 12.307018102220685,
+          "displacement": 2.686978709604494
+        },
+        "Japan": {
+          "group": "comparison",
+          "in_war_start": 3.317369937896729,
+          "in_war_end": 2.945349931716919,
+          "in_war_change": -0.37202000617981,
+          "pre_mean": 3.6363739490509035,
+          "post_mean": 3.2369580268859863,
+          "displacement": -0.39941592216491717
+        },
+        "Mexico": {
+          "group": "comparison",
+          "in_war_start": 3.345313787460327,
+          "in_war_end": 3.357570648193359,
+          "in_war_change": 0.012256860733031782,
+          "pre_mean": 3.665255069732666,
+          "post_mean": 5.621057605743408,
+          "displacement": 1.9558025360107418
+        },
+        "Netherlands": {
+          "group": "comparison",
+          "in_war_start": 7.027506213753107,
+          "in_war_end": 12.34639024390244,
+          "in_war_change": 5.318884030149334,
+          "pre_mean": 7.259254148968411,
+          "post_mean": 10.609544347645809,
+          "displacement": 3.3502901986773974
+        },
+        "New Zealand": {
+          "group": "belligerent",
+          "in_war_start": 14.60410022735596,
+          "in_war_end": 17.20000076293945,
+          "in_war_change": 2.595900535583489,
+          "pre_mean": 14.002960014343262,
+          "post_mean": 18.48198013305664,
+          "displacement": 4.479020118713379
+        },
+        "Norway": {
+          "group": "comparison",
+          "in_war_start": 4.60942380183091,
+          "in_war_end": 9.488015055467512,
+          "in_war_change": 4.8785912536366025,
+          "pre_mean": 4.755960184083498,
+          "post_mean": 5.739186267606435,
+          "displacement": 0.9832260835229372
+        },
+        "Paraguay": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Peru": {
+          "group": "comparison",
+          "in_war_start": 5.591050148010254,
+          "in_war_end": 3.353869915008545,
+          "in_war_change": -2.237180233001709,
+          "pre_mean": 4.926562023162842,
+          "post_mean": 4.07891206741333,
+          "displacement": -0.8476499557495121
+        },
+        "Portugal": {
+          "group": "belligerent",
+          "in_war_start": 5.512282779562807,
+          "in_war_end": 4.098053151021505,
+          "in_war_change": -1.4142296285413023,
+          "pre_mean": 5.328422867993746,
+          "post_mean": 5.7177738218306775,
+          "displacement": 0.3893509538369315
+        },
+        "Spain": {
+          "group": "comparison",
+          "in_war_start": 11.18997840165444,
+          "in_war_end": 8.082285900413432,
+          "in_war_change": -3.107692501241008,
+          "pre_mean": 9.725630498311247,
+          "post_mean": 12.623237835232977,
+          "displacement": 2.8976073369217303
+        },
+        "Sweden": {
+          "group": "comparison",
+          "in_war_start": 5.277113402061856,
+          "in_war_end": 8.071902773316202,
+          "in_war_change": 2.794789371254346,
+          "pre_mean": 5.399402543938368,
+          "post_mean": 6.259710346419899,
+          "displacement": 0.8603078024815307
+        },
+        "Switzerland": {
+          "group": "comparison",
+          "in_war_start": 2.384329956945139,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 2.355888243596523,
+          "post_mean": null,
+          "displacement": null
+        },
+        "United Kingdom": {
+          "group": "belligerent",
+          "in_war_start": 6.6,
+          "in_war_end": 13.3,
+          "in_war_change": 6.700000000000001,
+          "pre_mean": 6.5200000000000005,
+          "post_mean": 17.9,
+          "displacement": 11.379999999999999
+        },
+        "United States": {
+          "group": "belligerent",
+          "in_war_start": 1.825403679100664,
+          "in_war_end": 4.806804246060526,
+          "in_war_change": 2.981400566959862,
+          "pre_mean": 1.9235742181423405,
+          "post_mean": 5.907255078554208,
+          "displacement": 3.983680860411867
+        },
+        "Uruguay": {
+          "group": "comparison",
+          "in_war_start": 11.21656548387097,
+          "in_war_end": 7.867295111111111,
+          "in_war_change": -3.3492703727598583,
+          "pre_mean": 11.792759573205169,
+          "post_mean": 10.248173350642531,
+          "displacement": -1.5445862225626374
+        },
+        "Venezuela": {
+          "group": "comparison",
+          "in_war_start": 3.362304032988999,
+          "in_war_end": 2.729992054028935,
+          "in_war_change": -0.6323119789600642,
+          "pre_mean": 3.5022043368005953,
+          "post_mean": 3.9730757182606857,
+          "displacement": 0.47087138146009044
+        }
+      },
+      "summary": {
+        "in_war_change": {
+          "belligerent_n": 7,
+          "belligerent_rises": 6,
+          "belligerent_sign_p": {
+            "exact": "1/8",
+            "value": 0.125
+          },
+          "belligerent_mean_change": 2.0049518084682836,
+          "comparison_n": 15,
+          "comparison_rises": 5,
+          "comparison_mean_change": -0.2655511101626433,
+          "belligerent_countries": [
+            "Australia",
+            "Canada",
+            "Italy",
+            "New Zealand",
+            "Portugal",
+            "United Kingdom",
+            "United States"
+          ],
+          "comparison_countries": [
+            "Argentina",
+            "Brazil",
+            "Chile",
+            "Colombia",
+            "Denmark",
+            "Finland",
+            "Japan",
+            "Mexico",
+            "Netherlands",
+            "Norway",
+            "Peru",
+            "Spain",
+            "Sweden",
+            "Uruguay",
+            "Venezuela"
+          ],
+          "permutation": {
+            "difference": 2.270502918630927,
+            "p_two_sided": {
+              "exact": "8947/85272",
+              "value": 0.10492306970635144
+            },
+            "splits": 170544
+          }
+        },
+        "displacement": {
+          "belligerent_n": 9,
+          "belligerent_rises": 9,
+          "belligerent_sign_p": {
+            "exact": "1/256",
+            "value": 0.00390625
+          },
+          "belligerent_mean_change": 3.719337735275639,
+          "comparison_n": 15,
+          "comparison_rises": 9,
+          "comparison_mean_change": 0.6946594836416468,
+          "belligerent_countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "France",
+            "Italy",
+            "New Zealand",
+            "Portugal",
+            "United Kingdom",
+            "United States"
+          ],
+          "comparison_countries": [
+            "Argentina",
+            "Brazil",
+            "Chile",
+            "Colombia",
+            "Denmark",
+            "Finland",
+            "Japan",
+            "Mexico",
+            "Netherlands",
+            "Norway",
+            "Peru",
+            "Spain",
+            "Sweden",
+            "Uruguay",
+            "Venezuela"
+          ],
+          "permutation": {
+            "difference": 3.024678251633992,
+            "p_two_sided": {
+              "exact": "4135/1307504",
+              "value": 0.003162514225577895
+            },
+            "splits": 1307504
+          }
+        }
+      }
+    },
+    "ww2": {
+      "windows": {
+        "in_war": [
+          1938,
+          1944
+        ],
+        "pre": [
+          1934,
+          1938
+        ],
+        "post": [
+          1947,
+          1951
+        ]
+      },
+      "countries": {
+        "Argentina": {
+          "group": "comparison",
+          "in_war_start": 7.182933668428105,
+          "in_war_end": 6.406953439297511,
+          "in_war_change": -0.7759802291305942,
+          "pre_mean": 7.12199944756253,
+          "post_mean": 8.401638016544604,
+          "displacement": 1.2796385689820742
+        },
+        "Australia": {
+          "group": "belligerent",
+          "in_war_start": 6.571052151597224,
+          "in_war_end": 19.54052313846412,
+          "in_war_change": 12.969470986866897,
+          "pre_mean": 6.408113720132681,
+          "post_mean": 18.233400042402188,
+          "displacement": 11.825286322269507
+        },
+        "Belgium": {
+          "group": "belligerent",
+          "in_war_start": 11.58423474427233,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 12.145698071228063,
+          "post_mean": 16.767330486618096,
+          "displacement": 4.621632415390033
+        },
+        "Bolivia": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Brazil": {
+          "group": "comparison",
+          "in_war_start": 8.622221946716309,
+          "in_war_end": 9.444317817687988,
+          "in_war_change": 0.8220958709716797,
+          "pre_mean": 8.894619369506835,
+          "post_mean": 7.4343338966369625,
+          "displacement": -1.460285472869872
+        },
+        "Canada": {
+          "group": "belligerent",
+          "in_war_start": 8.27010700589027,
+          "in_war_end": 18.18872537041909,
+          "in_war_change": 9.918618364528818,
+          "pre_mean": 8.048685180626828,
+          "post_mean": 15.602487789391777,
+          "displacement": 7.553802608764949
+        },
+        "Chile": {
+          "group": "comparison",
+          "in_war_start": 12.92065885264186,
+          "in_war_end": 13.28942850599331,
+          "in_war_change": 0.36876965335144973,
+          "pre_mean": 12.918205556601162,
+          "post_mean": 13.143052083397688,
+          "displacement": 0.22484652679652584
+        },
+        "Colombia": {
+          "group": "comparison",
+          "in_war_start": 5.400000095367432,
+          "in_war_end": 4.300000190734863,
+          "in_war_change": -1.0999999046325684,
+          "pre_mean": 5.6,
+          "post_mean": 6.140000057220459,
+          "displacement": 0.5400000572204595
+        },
+        "Denmark": {
+          "group": "belligerent",
+          "in_war_start": 7.492680330050572,
+          "in_war_end": 10.28880866425993,
+          "in_war_change": 2.7961283342093584,
+          "pre_mean": 7.522614463473903,
+          "post_mean": 12.98346166975178,
+          "displacement": 5.460847206277877
+        },
+        "Ecuador": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": 10.1304349899292,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": 6.853049278259277,
+          "displacement": null
+        },
+        "Finland": {
+          "group": "belligerent",
+          "in_war_start": 12.62860012054443,
+          "in_war_end": 24.98940086364746,
+          "in_war_change": 12.360800743103031,
+          "pre_mean": 12.51482009887695,
+          "post_mean": 23.630780029296876,
+          "displacement": 11.115959930419926
+        },
+        "France": {
+          "group": "belligerent",
+          "in_war_start": 13.82272866726416,
+          "in_war_end": 19.8074951171875,
+          "in_war_change": 5.98476644992334,
+          "pre_mean": 15.753140133973186,
+          "post_mean": 15.270425891209115,
+          "displacement": -0.4827142427640716
+        },
+        "Germany": {
+          "group": "belligerent",
+          "in_war_start": 20.6,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 16.42,
+          "post_mean": null,
+          "displacement": null
+        },
+        "Ireland": {
+          "group": "comparison",
+          "in_war_start": 16.0,
+          "in_war_end": 14.9,
+          "in_war_change": -1.0999999999999996,
+          "pre_mean": 16.22,
+          "post_mean": 17.78,
+          "displacement": 1.5600000000000023
+        },
+        "Italy": {
+          "group": "belligerent",
+          "in_war_start": 16.24052287581699,
+          "in_war_end": 6.591836734693877,
+          "in_war_change": -9.648686141123111,
+          "pre_mean": 16.29811939636071,
+          "post_mean": 14.330553046103422,
+          "displacement": -1.9675663502572895
+        },
+        "Japan": {
+          "group": "belligerent",
+          "in_war_start": 5.348410129547119,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 4.55673999786377,
+          "post_mean": 23.206859970092772,
+          "displacement": 18.650119972229003
+        },
+        "Mexico": {
+          "group": "comparison",
+          "in_war_start": 6.015657424926758,
+          "in_war_end": 6.887931346893311,
+          "in_war_change": 0.8722739219665536,
+          "pre_mean": 6.770130252838134,
+          "post_mean": 8.493451118469238,
+          "displacement": 1.7233208656311039
+        },
+        "Netherlands": {
+          "group": "belligerent",
+          "in_war_start": 10.90339629495096,
+          "in_war_end": 37.25994910941476,
+          "in_war_change": 26.356552814463804,
+          "pre_mean": 10.317000436079436,
+          "post_mean": 27.623567442822168,
+          "displacement": 17.306567006742732
+        },
+        "New Zealand": {
+          "group": "belligerent",
+          "in_war_start": 20.97550010681152,
+          "in_war_end": 15.25279998779297,
+          "in_war_change": -5.722700119018549,
+          "pre_mean": 18.24520034790039,
+          "post_mean": 23.38120002746582,
+          "displacement": 5.13599967956543
+        },
+        "Norway": {
+          "group": "belligerent",
+          "in_war_start": 9.844688518963446,
+          "in_war_end": null,
+          "in_war_change": null,
+          "pre_mean": 8.897253044192727,
+          "post_mean": 17.526433675279254,
+          "displacement": 8.629180631086527
+        },
+        "Paraguay": {
+          "group": "comparison",
+          "in_war_start": 5.039054870605469,
+          "in_war_end": 7.783546447753906,
+          "in_war_change": 2.7444915771484375,
+          "pre_mean": null,
+          "post_mean": 8.820232963562011,
+          "displacement": null
+        },
+        "Peru": {
+          "group": "comparison",
+          "in_war_start": 7.931280136108398,
+          "in_war_end": 8.163410186767578,
+          "in_war_change": 0.2321300506591797,
+          "pre_mean": 6.547696113586426,
+          "post_mean": 11.38760986328125,
+          "displacement": 4.839913749694825
+        },
+        "Portugal": {
+          "group": "comparison",
+          "in_war_start": 8.782673000643275,
+          "in_war_end": 8.651766374797178,
+          "in_war_change": -0.13090662584609625,
+          "pre_mean": 7.043276627483351,
+          "post_mean": 8.554036292338187,
+          "displacement": 1.5107596648548363
+        },
+        "Spain": {
+          "group": "comparison",
+          "in_war_start": null,
+          "in_war_end": 15.78830153554481,
+          "in_war_change": null,
+          "pre_mean": null,
+          "post_mean": 10.6753149250326,
+          "displacement": null
+        },
+        "Sweden": {
+          "group": "comparison",
+          "in_war_start": 9.243546860208268,
+          "in_war_end": 13.8656375906527,
+          "in_war_change": 4.622090730444432,
+          "pre_mean": 8.110825242014933,
+          "post_mean": 15.170604048699397,
+          "displacement": 7.059778806684465
+        },
+        "Switzerland": {
+          "group": "comparison",
+          "in_war_start": 5.3,
+          "in_war_end": 7.3,
+          "in_war_change": 2.0,
+          "pre_mean": 5.2,
+          "post_mean": 8.120000000000001,
+          "displacement": 2.920000000000001
+        },
+        "United Kingdom": {
+          "group": "belligerent",
+          "in_war_start": 15.1,
+          "in_war_end": 29.5,
+          "in_war_change": 14.4,
+          "pre_mean": 15.080000000000002,
+          "post_mean": 30.22,
+          "displacement": 15.139999999999997
+        },
+        "United States": {
+          "group": "belligerent",
+          "in_war_start": 4.994192799070848,
+          "in_war_end": 16.06005459508644,
+          "in_war_change": 11.065861796015593,
+          "pre_mean": 5.014040982336878,
+          "post_mean": 14.550617435114058,
+          "displacement": 9.53657645277718
+        },
+        "Uruguay": {
+          "group": "comparison",
+          "in_war_start": 12.93770428571429,
+          "in_war_end": 9.628316669377309,
+          "in_war_change": -3.3093876163369806,
+          "pre_mean": 13.222710062198598,
+          "post_mean": 14.159780752846142,
+          "displacement": 0.9370706906475448
+        },
+        "Venezuela": {
+          "group": "comparison",
+          "in_war_start": 12.65979957580566,
+          "in_war_end": 11.77960014343262,
+          "in_war_change": -0.8801994323730398,
+          "pre_mean": 11.447231845467536,
+          "post_mean": 15.23027973175049,
+          "displacement": 3.7830478862829544
+        }
+      },
+      "summary": {
+        "in_war_change": {
+          "belligerent_n": 10,
+          "belligerent_rises": 8,
+          "belligerent_sign_p": {
+            "exact": "7/64",
+            "value": 0.109375
+          },
+          "belligerent_mean_change": 8.048081322896918,
+          "comparison_n": 13,
+          "comparison_rises": 7,
+          "comparison_mean_change": 0.33579830740172717,
+          "belligerent_countries": [
+            "Australia",
+            "Canada",
+            "Denmark",
+            "Finland",
+            "France",
+            "Italy",
+            "Netherlands",
+            "New Zealand",
+            "United Kingdom",
+            "United States"
+          ],
+          "comparison_countries": [
+            "Argentina",
+            "Brazil",
+            "Chile",
+            "Colombia",
+            "Ireland",
+            "Mexico",
+            "Paraguay",
+            "Peru",
+            "Portugal",
+            "Sweden",
+            "Switzerland",
+            "Uruguay",
+            "Venezuela"
+          ],
+          "permutation": {
+            "difference": 7.712283015495191,
+            "p_two_sided": {
+              "exact": "7067/572033",
+              "value": 0.012354182363604896
+            },
+            "splits": 1144066
+          }
+        },
+        "displacement": {
+          "belligerent_n": 13,
+          "belligerent_rises": 11,
+          "belligerent_sign_p": {
+            "exact": "23/1024",
+            "value": 0.0224609375
+          },
+          "belligerent_mean_change": 8.65582243326937,
+          "comparison_n": 12,
+          "comparison_rises": 11,
+          "comparison_mean_change": 2.0765076119937436,
+          "belligerent_countries": [
+            "Australia",
+            "Belgium",
+            "Canada",
+            "Denmark",
+            "Finland",
+            "France",
+            "Italy",
+            "Japan",
+            "Netherlands",
+            "New Zealand",
+            "Norway",
+            "United Kingdom",
+            "United States"
+          ],
+          "comparison_countries": [
+            "Argentina",
+            "Brazil",
+            "Chile",
+            "Colombia",
+            "Ireland",
+            "Mexico",
+            "Peru",
+            "Portugal",
+            "Sweden",
+            "Switzerland",
+            "Uruguay",
+            "Venezuela"
+          ],
+          "permutation": {
+            "difference": 6.579314821275625,
+            "p_two_sided": {
+              "exact": "11329/5200300",
+              "value": 0.0021785281618368173
+            },
+            "splits": 5200300
+          }
+        }
+      }
+    }
+  },
+  "seed_table_vs_ab": {
+    "United Kingdom": [
+      {
+        "decade": 1870,
+        "seed": 7.5,
+        "ab_mean": 5.49,
+        "ab_years": 10
+      },
+      {
+        "decade": 1880,
+        "seed": 8.9,
+        "ab_mean": 5.7299999999999995,
+        "ab_years": 10
+      },
+      {
+        "decade": 1890,
+        "seed": 8.4,
+        "ab_mean": 5.42,
+        "ab_years": 10
+      },
+      {
+        "decade": 1900,
+        "seed": 9.7,
+        "ab_mean": 6.2700000000000005,
+        "ab_years": 10
+      },
+      {
+        "decade": 1910,
+        "seed": 10.8,
+        "ab_mean": 9.27,
+        "ab_years": 10
+      },
+      {
+        "decade": 1920,
+        "seed": 21.4,
+        "ab_mean": 16.4,
+        "ab_years": 10
+      },
+      {
+        "decade": 1930,
+        "seed": 20.6,
+        "ab_mean": 15.559999999999999,
+        "ab_years": 10
+      }
+    ],
+    "France": [
+      {
+        "decade": 1870,
+        "seed": 8.0,
+        "ab_mean": 9.3460847172836,
+        "ab_years": 10
+      },
+      {
+        "decade": 1880,
+        "seed": 8.0,
+        "ab_mean": 10.837804273061039,
+        "ab_years": 10
+      },
+      {
+        "decade": 1890,
+        "seed": 8.8,
+        "ab_mean": 10.516491088567403,
+        "ab_years": 10
+      },
+      {
+        "decade": 1900,
+        "seed": 8.8,
+        "ab_mean": 9.798228789135601,
+        "ab_years": 10
+      },
+      {
+        "decade": 1910,
+        "seed": 7.6,
+        "ab_mean": 8.321239947480155,
+        "ab_years": 5
+      },
+      {
+        "decade": 1920,
+        "seed": 13.9,
+        "ab_mean": 12.965882354876001,
+        "ab_years": 10
+      },
+      {
+        "decade": 1930,
+        "seed": 18.7,
+        "ab_mean": 15.387159767044427,
+        "ab_years": 10
+      }
+    ],
+    "United States": [
+      {
+        "decade": 1870,
+        "seed": 6.6,
+        "ab_mean": 3.869252714979519,
+        "ab_years": 10
+      },
+      {
+        "decade": 1880,
+        "seed": 6.1,
+        "ab_mean": 2.9725998077757656,
+        "ab_years": 10
+      },
+      {
+        "decade": 1890,
+        "seed": 6.6,
+        "ab_mean": 2.33625757863942,
+        "ab_years": 10
+      },
+      {
+        "decade": 1900,
+        "seed": 6.1,
+        "ab_mean": 2.165564329670612,
+        "ab_years": 10
+      },
+      {
+        "decade": 1910,
+        "seed": 7.2,
+        "ab_mean": 2.6230771994367523,
+        "ab_years": 10
+      },
+      {
+        "decade": 1920,
+        "seed": 11.2,
+        "ab_mean": 4.905467967423059,
+        "ab_years": 10
+      },
+      {
+        "decade": 1930,
+        "seed": 16.6,
+        "ab_mean": 4.207624121817176,
+        "ab_years": 10
+      }
+    ]
+  },
+  "official": {
+    "singapore": {
+      "nirc_over_corporate_income_tax": 0.754037595975642,
+      "nirc_share_of_total_revenue": 0.17446704239157068,
+      "operating_share_of_total_revenue": 0.8254716981132075,
+      "nirc_share_of_total_expenditure": 0.20739877658025052
+    },
+    "norway": {
+      "transfer_share_of_fund": 0.027160714285714285,
+      "petroleum_taxes_share_of_cash_flow": 0.6097818437719916,
+      "sdfi_share_of_cash_flow": 0.32512315270935965,
+      "equinor_share_of_cash_flow": 0.043455313159746656
+    },
+    "china": {
+      "profit_over_revenue": 0.04756878569749902,
+      "taxes_payable_over_profit": 1.4557249167296096,
+      "state_capital_revenue_over_soe_profit": 0.21164646302051732,
+      "transfer_over_soe_profit": 0.13998910365151496,
+      "transfer_share_of_general_budget_revenue": 0.02616507273859024,
+      "taxes_payable_over_state_capital_revenue": 6.878097067884803
+    },
+    "endowment": {
+      "assets_for_30pct_at_3pct": 10.0,
+      "assets_for_3pct_at_3pct": 1.0
+    }
+  },
+  "environment": {
+    "python": "3.12.11",
+    "platform": "macOS-15.1-arm64-arm-64bit",
+    "sympy": "1.13.3",
+    "matplotlib": "3.9.2"
+  }
+}

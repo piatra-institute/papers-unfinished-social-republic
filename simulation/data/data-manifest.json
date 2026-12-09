@@ -1,0 +1,20 @@
+{
+  "bmr": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/5707006",
+    "file": "data/bmr_democracy_v4.0.tab",
+    "sha256": "d9aee971c354e0299c02689c5941c2b9128b78fafc50ea1ffb8961aec16f2ca3",
+    "bytes": 882172
+  },
+  "ab_zip": {
+    "url": "https://api.researchdata.se/dataset/snd1148-1/1.0/file/data/SND1148-001-V1.0.zip",
+    "file": "data/raw/SND1148-001-V1.0.zip",
+    "sha256": "fe99513136895b3a950659bdb40119885e6135ce5a423a5821372af6aa880781",
+    "bytes": 1146002
+  },
+  "ab_csv": {
+    "from": "ab_zip",
+    "file": "data/raw/SND1148-001-V1.0.csv",
+    "sha256": "22c53a6906663fd811bf6bcaf78f3df45fe6ec8fad82c323c49bd80c2af6a564",
+    "bytes": 733909
+  }
+}

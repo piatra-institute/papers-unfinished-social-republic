@@ -1,0 +1,407 @@
+references:
+  - id: acemoglu2022war
+    type: article-journal
+    author: [{family: Acemoglu, given: Daron}, {family: De Feo, given: Giuseppe}, {family: De Luca, given: Giacomo}, {family: Russo, given: Gianluca}]
+    title: "War, Socialism, and the Rise of Fascism: An Empirical Exploration"
+    container-title: The Quarterly Journal of Economics
+    volume: 137
+    issue: 2
+    page: 1233-1296
+    issued: {date-parts: [[2022]]}
+    DOI: 10.1093/qje/qjac001
+  - id: satyanath2017bowling
+    type: article-journal
+    author: [{family: Satyanath, given: Shanker}, {family: Voigtländer, given: Nico}, {family: Voth, given: Hans-Joachim}]
+    title: "Bowling for Fascism: Social Capital and the Rise of the Nazi Party"
+    container-title: Journal of Political Economy
+    volume: 125
+    issue: 2
+    page: 478-526
+    issued: {date-parts: [[2017]]}
+    DOI: 10.1086/690949
+  - id: galofrevila2021austerity
+    type: article-journal
+    author: [{family: Galofré-Vilà, given: Gregori}, {family: Meissner, given: Christopher M.}, {family: McKee, given: Martin}, {family: Stuckler, given: David}]
+    title: Austerity and the Rise of the Nazi Party
+    container-title: The Journal of Economic History
+    volume: 81
+    issue: 1
+    page: 81-113
+    issued: {date-parts: [[2021]]}
+    DOI: 10.1017/S0022050720000601
+  - id: ziblatt2017conservative
+    type: book
+    author: [{family: Ziblatt, given: Daniel}]
+    title: Conservative Parties and the Birth of Modern Democracy in Europe
+    publisher: Cambridge University Press
+    publisher-place: Cambridge
+    issued: {date-parts: [[2017]]}
+    DOI: 10.1017/9781139030335
+  - id: luebbert1991liberalism
+    type: book
+    author: [{family: Luebbert, given: Gregory M.}]
+    title: "Liberalism, Fascism, or Social Democracy"
+    publisher: Oxford University Press
+    publisher-place: New York
+    issued: {date-parts: [[1991]]}
+    DOI: 10.1093/oso/9780195066104.001.0001
+  - id: moore1966social
+    type: book
+    author: [{family: Moore, given: Barrington, suffix: Jr.}]
+    title: "Social Origins of Dictatorship and Democracy: Lord and Peasant in the Making of the Modern World"
+    publisher: Beacon Press
+    publisher-place: Boston
+    issued: {date-parts: [[1966]]}
+  - id: capoccia2005defending
+    type: book
+    author: [{family: Capoccia, given: Giovanni}]
+    title: "Defending Democracy: Reactions to Extremism in Interwar Europe"
+    publisher: Johns Hopkins University Press
+    publisher-place: Baltimore
+    issued: {date-parts: [[2005]]}
+    ISBN: '9780801880384'
+  - id: riley2010civic
+    type: book
+    author: [{family: Riley, given: Dylan}]
+    title: The Civic Foundations of Fascism in Europe
+    publisher: Johns Hopkins University Press
+    publisher-place: Baltimore
+    issued: {date-parts: [[2010]]}
+    DOI: 10.1353/book.458
+  - id: sperber2005european
+    type: book
+    author: [{family: Sperber, given: Jonathan}]
+    title: The European Revolutions, 1848-1851
+    edition: '2'
+    publisher: Cambridge University Press
+    publisher-place: Cambridge
+    issued: {date-parts: [[2005]]}
+    DOI: 10.1017/CBO9780511817717
+  - id: weyland2009diffusion
+    type: article-journal
+    author: [{family: Weyland, given: Kurt}]
+    title: "The Diffusion of Revolution: '1848' in Europe and Latin America"
+    container-title: International Organization
+    volume: 63
+    issue: 3
+    page: 391-423
+    issued: {date-parts: [[2009]]}
+    DOI: 10.1017/S0020818309090146
+  - id: boix2013complete
+    type: article-journal
+    author: [{family: Boix, given: Carles}, {family: Miller, given: Michael}, {family: Rosato, given: Sebastian}]
+    title: A Complete Data Set of Political Regimes, 1800-2007
+    container-title: Comparative Political Studies
+    volume: 46
+    issue: 12
+    page: 1523-1554
+    issued: {date-parts: [[2013]]}
+    DOI: 10.1177/0010414012463905
+  - id: bmr2022data
+    type: dataset
+    author: [{family: Miller, given: Michael}, {family: Boix, given: Carles}, {family: Rosato, given: Sebastian}]
+    title: Boix-Miller-Rosato Dichotomous Coding of Democracy, 1800-2020
+    publisher: Harvard Dataverse
+    version: '1 (data version 4.0)'
+    issued: {date-parts: [[2022]]}
+    DOI: 10.7910/DVN/FENWWR
+  - id: andersson2020financing
+    type: dataset
+    author: [{family: Andersson, given: Per F.}, {family: Brambor, given: Thomas}]
+    title: "Financing the State: Government Tax Revenue from 1800 to 2012"
+    publisher: Lund University, via the Swedish National Data Service
+    version: '1.0'
+    issued: {date-parts: [[2020]]}
+    DOI: 10.5878/k4sc-by49
+  - id: scheve2010conscription
+    type: article-journal
+    author: [{family: Scheve, given: Kenneth}, {family: Stasavage, given: David}]
+    title: "The Conscription of Wealth: Mass Warfare and the Demand for Progressive Taxation"
+    container-title: International Organization
+    volume: 64
+    issue: 4
+    page: 529-561
+    issued: {date-parts: [[2010]]}
+    DOI: 10.1017/S0020818310000226
+  - id: scheve2016taxing
+    type: book
+    author: [{family: Scheve, given: Kenneth}, {family: Stasavage, given: David}]
+    title: Taxing the Rich
+    publisher: Princeton University Press
+    publisher-place: Princeton
+    issued: {date-parts: [[2016]]}
+    DOI: 10.1515/9781400880379
+  - id: przeworski1988structural
+    type: article-journal
+    author: [{family: Przeworski, given: Adam}, {family: Wallerstein, given: Michael}]
+    title: Structural Dependence of the State on Capital
+    container-title: American Political Science Review
+    volume: 82
+    issue: 1
+    page: 11-29
+    issued: {date-parts: [[1988]]}
+    DOI: 10.2307/1958056
+  - id: garnaut1975uncertainty
+    type: article-journal
+    author: [{family: Garnaut, given: Ross}, {family: Clunies Ross, given: Anthony}]
+    title: Uncertainty, Risk Aversion and the Taxing of Natural Resource Projects
+    container-title: The Economic Journal
+    volume: 85
+    issue: 338
+    page: 272-287
+    issued: {date-parts: [[1975]]}
+    DOI: 10.2307/2230992
+  - id: arrow1970uncertainty
+    type: article-journal
+    author: [{family: Arrow, given: Kenneth J.}, {family: Lind, given: Robert C.}]
+    title: Uncertainty and the Evaluation of Public Investment Decisions
+    container-title: American Economic Review
+    volume: 60
+    issue: 3
+    page: 364-378
+    issued: {date-parts: [[1970]]}
+  - id: modigliani1958cost
+    type: article-journal
+    author: [{family: Modigliani, given: Franco}, {family: Miller, given: Merton H.}]
+    title: The Cost of Capital, Corporation Finance and the Theory of Investment
+    container-title: American Economic Review
+    volume: 48
+    issue: 3
+    page: 261-297
+    issued: {date-parts: [[1958]]}
+  - id: brown1948business
+    type: chapter
+    author: [{family: Brown, given: E. Cary}]
+    title: Business-Income Taxation and Investment Incentives
+    container-title: "Income, Employment and Public Policy: Essays in Honor of Alvin H. Hansen"
+    editor: [{family: Metzler, given: Lloyd A.}]
+    publisher: W. W. Norton
+    publisher-place: New York
+    issued: {date-parts: [[1948]]}
+  - id: musacchio2014reinventing
+    type: book
+    author: [{family: Musacchio, given: Aldo}, {family: Lazzarini, given: Sergio G.}]
+    title: Reinventing State Capitalism
+    publisher: Harvard University Press
+    publisher-place: Cambridge, MA
+    issued: {date-parts: [[2014]]}
+    DOI: 10.4159/harvard.9780674419582
+  - id: detter2015public
+    type: book
+    author: [{family: Detter, given: Dag}, {family: Fölster, given: Stefan}]
+    title: The Public Wealth of Nations
+    publisher: Palgrave Macmillan
+    publisher-place: London
+    issued: {date-parts: [[2015]]}
+    DOI: 10.1057/9781137519863
+  - id: meade1964efficiency
+    type: book
+    author: [{family: Meade, given: J. E.}]
+    title: Efficiency, Equality and the Ownership of Property
+    publisher: George Allen & Unwin
+    publisher-place: London
+    issued: {date-parts: [[1964]]}
+  - id: peacock1961growth
+    type: book
+    author: [{family: Peacock, given: Alan T.}, {family: Wiseman, given: Jack}]
+    title: The Growth of Public Expenditure in the United Kingdom
+    publisher: Princeton University Press for the National Bureau of Economic Research
+    publisher-place: Princeton
+    issued: {date-parts: [[1961]]}
+  - id: schumpeter1918krise
+    type: book
+    author: [{family: Schumpeter, given: Joseph}]
+    title: Die Krise des Steuerstaats
+    publisher: Leuschner & Lubensky
+    publisher-place: Graz and Leipzig
+    issued: {date-parts: [[1918]]}
+    language: de
+  - id: goldscheid1917staatssozialismus
+    type: book
+    author: [{family: Goldscheid, given: Rudolf}]
+    title: "Staatssozialismus oder Staatskapitalismus: Ein finanzsoziologischer Beitrag zur Lösung des Staatsschulden-Problems"
+    publisher: Anzengruber-Verlag Brüder Suschitzky
+    publisher-place: Wien and Leipzig
+    issued: {date-parts: [[1917]]}
+    language: de
+  - id: boscarello2024pacifying
+    type: article-journal
+    author: [{family: Boscarello, given: Samuel}]
+    title: "Pacifying the Battlefield of Industry: Warfare and Social Rights in 1848 France"
+    container-title: International Labor and Working-Class History
+    volume: 106
+    page: 331-346
+    issued: {date-parts: [[2024]]}
+    DOI: 10.1017/S0147547924000061
+  - id: longerich2019hitler
+    type: book
+    author: [{family: Longerich, given: Peter}]
+    title: "Hitler: A Life"
+    publisher: Oxford University Press
+    publisher-place: Oxford
+    issued: {date-parts: [[2019]]}
+    ISBN: '9780198796091'
+  - id: sgconstitution
+    type: report
+    author: [{literal: Republic of Singapore}]
+    title: Constitution of the Republic of Singapore, Article 142
+    publisher: Attorney-General's Chambers, Singapore Statutes Online
+    issued: {date-parts: [[2026]]}
+    URL: https://sso.agc.gov.sg/Act/CONS1963?ProvIds=pr142-
+    note: Version as at 10 December 2026, accessed 9 December 2026.
+  - id: sgmof2026analysis
+    type: report
+    author: [{literal: Ministry of Finance, Singapore}]
+    title: Analysis of Revenue and Expenditure, Financial Year 2026
+    publisher: Ministry of Finance
+    publisher-place: Singapore
+    issued: {date-parts: [[2026, 2, 12]]}
+    URL: https://www.singaporebudget.gov.sg/assets/032683cb-4369-4671-a58b-1844e5630ba1
+  - id: norskpetroleum2026management
+    type: report
+    author: [{literal: Norwegian Ministry of Energy and Norwegian Offshore Directorate}]
+    title: Management of Revenues
+    publisher: Norwegian Petroleum (norskpetroleum.no)
+    issued: {date-parts: [[2026, 2, 27]]}
+    URL: https://www.norskpetroleum.no/en/economy/management-of-revenues/
+  - id: norskpetroleum2026revenues
+    type: report
+    author: [{literal: Norwegian Ministry of Energy and Norwegian Offshore Directorate}]
+    title: The Government's Revenues
+    publisher: Norwegian Petroleum (norskpetroleum.no)
+    issued: {date-parts: [[2026, 12, 4]]}
+    URL: https://www.norskpetroleum.no/en/economy/governments-revenues/
+  - id: stortinget2026innst
+    type: report
+    author: [{literal: Stortinget, Finanskomiteen}]
+    title: Innstilling fra finanskomiteen om nasjonalbudsjettet 2027 og forslaget til statsbudsjett for 2027
+    number: Innst. 2 S (2026–2027)
+    publisher: Stortinget
+    publisher-place: Oslo
+    issued: {date-parts: [[2026, 12]]}
+    URL: https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-002s.pdf
+    language: nb
+  - id: nbim2026annual
+    type: report
+    author: [{literal: Norges Bank Investment Management}]
+    title: Government Pension Fund Global, Annual Report 2025
+    publisher: Norges Bank Investment Management
+    publisher-place: Oslo
+    issued: {date-parts: [[2026, 2, 27]]}
+    URL: https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf
+  - id: mof2026soe
+    type: report
+    author: [{literal: Ministry of Finance of the People's Republic of China, Department of Asset Management}]
+    title: Economic Performance of State-Owned and State-Controlled Enterprises Nationwide, January to December 2025 (in Chinese)
+    publisher: Ministry of Finance
+    publisher-place: Beijing
+    issued: {date-parts: [[2026, 1, 30]]}
+    URL: https://zcgls.mof.gov.cn/qiyeyunxingdongtai/202601/t20260123_3982502.htm
+  - id: mof2026capital
+    type: report
+    author: [{literal: Ministry of Finance of the People's Republic of China}]
+    title: Final Accounts of National State Capital Operating Revenue and Expenditure, 2025 (in Chinese)
+    publisher: Ministry of Finance
+    publisher-place: Beijing
+    issued: {date-parts: [[2026, 9, 16]]}
+    URL: https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997514.htm
+    note: Revenue table at https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997517.htm; general public budget revenue from the budget execution report summary of 6 March 2026, http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202603/t20260306_3984742.htm.
+  - id: bancaditalia_history
+    type: report
+    author: [{literal: Banca d'Italia}]
+    title: Banca d'Italia from Its Inception to the 1936 Banking Law
+    publisher: Banca d'Italia
+    publisher-place: Rome
+    URL: https://www.bancaditalia.it/chi-siamo/storia/istituzione/index.html?com.dotmarketing.htmlpage.language=1
+    note: Undated web page, accessed 9 December 2026.
+  - id: eskom2025afs
+    type: report
+    author: [{literal: Eskom Holdings SOC Ltd}]
+    title: Annual Financial Statements 2025
+    publisher: Eskom Holdings
+    publisher-place: Johannesburg
+    issued: {date-parts: [[2025, 9]]}
+    URL: https://www.eskom.co.za/wp-content/uploads/2025/09/Eskom-annual-financial-statements-2025-1.pdf
+  - id: frankfurt1849verfassung
+    type: legislation
+    author: [{literal: Deutsche Nationalversammlung}]
+    title: Verfassung des Deutschen Reiches
+    container-title: Reichs-Gesetz-Blatt
+    issued: {date-parts: [[1849, 4, 28]]}
+    language: de
+    note: "Reichs-Gesetz-Blatt 1849, 16. Stück; read in the official reprint in the Großherzoglich Hessisches Regierungsblatt 1849, Nr. 28, archive.org item bub_gb_qgRGAAAAcAAJ."
+    URL: https://archive.org/details/bub_gb_qgRGAAAAcAAJ
+  - id: frankfurt1849wahlgesetz
+    type: legislation
+    author: [{literal: Deutsche Nationalversammlung}]
+    title: Reichsgesetz über die Wahlen der Abgeordneten zum Volkshause
+    container-title: Reichs-Gesetz-Blatt
+    issued: {date-parts: [[1849, 4, 16]]}
+    language: de
+    note: "Reichs-Gesetz-Blatt 1849, 13. Stück, p. 79; read in the reprint in the Großherzoglich Hessisches Regierungsblatt 1849, Nr. 24, p. 173, archive.org item bub_gb_qgRGAAAAcAAJ."
+    URL: https://archive.org/details/bub_gb_qgRGAAAAcAAJ
+  - id: austria1848aufhebung
+    type: legislation
+    author: [{literal: Kaiserthum Österreich}]
+    title: Imperial patent on the abolition of subjection and the relief of peasant holdings
+    container-title: Provinzial-Gesetzsammlung des Königreichs Galizien und Lodomerien für das Jahr 1848
+    page: 318-322
+    issued: {date-parts: [[1848, 9, 7]]}
+    note: "Nr. 88; archive.org item jbc.bj.uj.edu.pl.NDIGCZAS002347_1848."
+    URL: https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS002347_1848
+  - id: swiss1848bundesverfassung
+    type: legislation
+    author: [{literal: Schweizerische Eidgenossenschaft}]
+    title: Bundesverfassung der Schweizerischen Eidgenossenschaft
+    publisher: Scheitlin und Zollikofer
+    publisher-place: St. Gallen
+    issued: {date-parts: [[1848]]}
+    language: de
+    note: "Archive.org item bub_gb_uBdCAAAAcAAJ."
+    URL: https://archive.org/details/bub_gb_uBdCAAAAcAAJ
+  - id: kley2023bundesverfassung
+    type: entry-encyclopedia
+    author: [{family: Kley, given: Andreas}]
+    title: Bundesverfassung (BV)
+    container-title: Historisches Lexikon der Schweiz
+    issued: {date-parts: [[2023, 6, 29]]}
+    language: de
+    URL: https://hls-dhs-dss.ch/de/articles/009811/2023-06-29/
+  - id: bloch1941patient
+    type: article-magazine
+    author: [{family: Bloch, given: Eduard}]
+    title: My Patient, Hitler
+    container-title: Collier's
+    volume: 107
+    issued: {date-parts: [[1941, 3, 15]]}
+    note: As told to J. D. Ratcliff; continued in the issue of 22 March 1941. Read in the archive.org scan of Collier's volume 107, item colliers107janspri.
+    URL: https://archive.org/details/colliers107janspri
+  - id: constitution1848
+    type: legislation
+    author: [{literal: Assemblée nationale constituante}]
+    title: Constitution de la IIe République
+    publisher: Conseil constitutionnel
+    issued: {date-parts: [[1848, 11, 4]]}
+    language: fr
+    URL: https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-de-1848-iie-republique
+    note: Text as published on the Conseil constitutionnel website, accessed 9 December 2026.
+  - id: actes1848
+    type: book
+    author: [{literal: Gouvernement provisoire de la République française}]
+    title: "Actes officiels du Gouvernement provisoire dans leur ordre chronologique : arrêtés, décrets, proclamations, etc."
+    publisher: Barba
+    publisher-place: Paris
+    issued: {date-parts: [[1848]]}
+    language: fr
+    URL: https://archive.org/details/actesofficielsd00frangoog
+    note: Private compilation of 1848, read in the archive.org scan; page images checked against the OCR.
+  - id: potton2011cour
+    type: article-journal
+    author: [{family: Potton, given: Jean-François}]
+    title: La Cour des comptes et les ateliers nationaux en 1848
+    container-title: Gestion et finances publiques
+    issue: 5
+    issued: {date-parts: [[2011, 10]]}
+    language: fr
+    URL: https://www.ccomptes.fr/sites/default/files/2017-06/comite-histoire-La-Cour-et-les-ateliers-nationaux-en-1848.pdf
+    note: Reprinted by the Comité d'histoire de la Cour des comptes (Études et documents); page numbers are those of the PDF.

@@ -1,0 +1,111 @@
+{
+  "_note": "Official figures transcribed from the documents named, retrieved 2026-12-09. Verbatim rows are copied from the text extracted from each document. Units as stated.",
+  "singapore": {
+    "source": "Ministry of Finance, Analysis of Revenue and Expenditure, Financial Year 2026, distributed on Budget Day 12 February 2026, Table 2.1 'Budget for FY2026' (PDF p. 18) and section 2.6 (PDF p. 16)",
+    "url": "https://www.singaporebudget.gov.sg/assets/032683cb-4369-4671-a58b-1844e5630ba1",
+    "reference_period": "financial year 2026 (1 April 2026 to 31 March 2027), budget estimates",
+    "fy2026_estimates_sgd_billion": {
+      "nirc": 28.48,
+      "corporate_income_tax": 37.77,
+      "operating_revenue": 134.75,
+      "total_revenue": 163.24,
+      "total_expenditure": 137.32,
+      "gst": 22.25
+    },
+    "verbatim": [
+      "NET INVESTMENT RETURNS CONTRIBUTION 27.53 28.48 0.95 3.4",
+      "Corporate Income Tax 35.24 37.77 2.53 7.2",
+      "OPERATING REVENUE 130.86 134.75 3.89 3.0",
+      "TOTAL EXPENDITURE 124.46 137.32 12.86 10.3",
+      "Estimated FY2026 NIRC makes up 17.4% of Total Revenue."
+    ],
+    "constitution": "Constitution of the Republic of Singapore, Article 142(1A)(b): spending limit 'not be more than 50% of the total of all amounts ascertained by applying the expected long-term real rates of return', Singapore Statutes Online, version as at 10 Dec 2026, https://sso.agc.gov.sg/Act/CONS1963?ProvIds=pr142-"
+  },
+  "norway": {
+    "source": "Stortinget, Innst. 2 S (2026-2027), finance committee report on the National Budget 2027, section 2.1.1 (summary of Meld. St. 1 (2026-2027)), PDF pp. 6-7",
+    "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-002s.pdf",
+    "reference_period": "budget year 2027; fund value assumed at 1 January 2027",
+    "structural_non_oil_deficit_nok_billion": 608.4,
+    "fund_value_nok_billion": 22400,
+    "deficit_share_of_mainland_trend_gdp_pct": 12.6,
+    "verbatim": [
+      "Det foreslås en bruk av fondsmidler på 608,4 mrd. kroner i statsbudsjettet for 2027. Målt som andel av trend-BNP for Fastlands-Norge utgjør det 12,6 pst., om lag uendret fra i år.",
+      "Målt som andel av verdien i Statens pensjonsfond utland (SPU) anslås bruken av fondsmidler å tilsvare 2,7 pst. Fondsverdien er beregningsteknisk anslått til 22 400 mrd. kroner ved inngangen til 2027."
+    ],
+    "petroleum": {
+      "source": "Norwegian Petroleum (Ministry of Energy and Norwegian Offshore Directorate), 'The government's revenues', page updated 04.12.2026, citing Ministry of Finance, Prop. 28 S (2026-2027) and National Budget 2027",
+      "url": "https://www.norskpetroleum.no/en/economy/governments-revenues/",
+      "reference_period": "2027 estimates, NOK billion",
+      "taxes": 346.6,
+      "environmental_taxes_and_area_fees": 12.3,
+      "sdfi_net_cash_flow": 184.8,
+      "equinor_dividend": 24.7,
+      "net_government_cash_flow": 568.4,
+      "company_tax_pct": 22,
+      "special_tax_pct": 71.8,
+      "marginal_tax_pct": 78,
+      "state_share_of_equinor_pct": 67,
+      "verbatim": [
+        "Taxes 432 346,6",
+        "Net cash flow from SDFI 309,6 184,8",
+        "Equinor dividend 24,1 24,7",
+        "Net government cashflow 776,8 568,4",
+        "This entails a special tax rate of 71,8 % in order to maintain a combined marginal tax rate of 78 %.",
+        "The Norwegian state owns 67 % of the shares in Equinor"
+      ]
+    },
+    "gpfg_end_2025": {
+      "source": "NBIM, GPFG Annual report 2025, 27 February 2026, p. 4",
+      "url": "https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf",
+      "fund_value_nok_billion": 21268,
+      "return_2025_pct": 15.1,
+      "verbatim": "The fund's value was 21,268 billion kroner at the end of 2025, up from 19,742 billion kroner a year earlier."
+    },
+    "fiscal_rule": {
+      "source": "Norwegian Petroleum, 'Management of revenues', updated 27.02.2026",
+      "url": "https://www.norskpetroleum.no/en/economy/management-of-revenues/",
+      "verbatim": "Petroleum revenues are phased into the economy gradually in accordance with the fiscal rule that over time, government spending must not use any of the fund's capital, only its expected real return – currently estimated to 3 %."
+    }
+  },
+  "china": {
+    "soe_source": "Ministry of Finance, Department of Asset Management, '2025年1-12月全国国有及国有控股企业经济运行情况', released 30 January 2026; excludes first-tier state financial enterprises",
+    "soe_url": "https://zcgls.mof.gov.cn/qiyeyunxingdongtai/202601/t20260123_3982502.htm",
+    "reference_period": "calendar year 2025",
+    "soe_operating_revenue_rmb_trillion": 84.88865,
+    "soe_total_profit_rmb_trillion": 4.03805,
+    "soe_taxes_payable_rmb_trillion": 5.87829,
+    "soe_verbatim": [
+      "国有企业营业总收入848886.5亿元",
+      "国有企业利润总额40380.5亿元",
+      "国有企业应交税费58782.9亿元"
+    ],
+    "budget_source": "Ministry of Finance, 2025年全国国有资本经营收入决算表 and 2025年全国国有资本经营支出决算表, 16 September 2026 (final accounts); 关于2025年中央和地方预算执行情况与2026年中央和地方预算草案的报告（摘要）, 6 March 2026",
+    "budget_urls": [
+      "https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997517.htm",
+      "https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997514.htm",
+      "http://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202603/t20260306_3984742.htm"
+    ],
+    "state_capital_budget_revenue_rmb_billion": 854.639,
+    "state_capital_transfer_to_general_budget_rmb_billion": 565.283,
+    "general_public_budget_revenue_rmb_trillion": 21.604488,
+    "budget_verbatim": [
+      "全国国有资本经营收入 | 6328.04 | 8546.39 | 135.1 | 125.8",
+      "国有资本经营预算调出资金 | 3559.16 | 5652.83 | 158.8 | 153.7",
+      "全国一般公共预算收入216044.88亿元"
+    ]
+  },
+  "eskom": {
+    "source": "Eskom Holdings SOC Ltd, Annual Financial Statements 2025, year ended 31 March 2025: income statements PDF p. 41; directors' report PDF pp. 4 and 10",
+    "url": "https://www.eskom.co.za/wp-content/uploads/2025/09/Eskom-annual-financial-statements-2025-1.pdf",
+    "reference_period": "year ended 31 March 2025, ZAR",
+    "company_loss_zar_million": 12317,
+    "group_profit_zar_million": 16047,
+    "debt_relief_in_year_zar_billion": 64,
+    "debt_relief_cumulative_zar_billion": 140,
+    "verbatim": [
+      "Profit/(loss) for the year1 16 047 (55 015) (12 317) (57 084)",
+      "Eskom received R64 billion of debt relief support from government during the year",
+      "Eskom received a total of R140 billion in debt relief support from government since implementation of the Eskom Debt Relief Act, 7 of 2023."
+    ]
+  }
+}
