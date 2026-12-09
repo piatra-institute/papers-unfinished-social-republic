@@ -10,9 +10,9 @@ OF = "/official"
 NOTE_RUN = "Recorded run main; exact value in results.json."
 
 # ---------------------------------------------------------------- abstract
-P = "A thesis about the long nineteenth century holds"
+P = "A composite thesis holds"
 interp("abstract", para(P), "Summary of results that are bound individually below and in the body.")
-src("abstract-45", sub(P, "The French texts of 1848 show", "by 45%"), "actes1848", "p. 109", "fulltext",
+src("abstract-45", sub(P, "The French republic of 1848 raised", "by 45%"), "actes1848", "p. 109", "fulltext",
     "Decree of 16 March 1848: 45 centimes per franc of the principal of the four direct taxes, a 45% surcharge for 1848; read from the page image.",
     "quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année")
 s = sub(P, "interwar democratic breakdown struck", "with no 1848 episode")
@@ -20,25 +20,28 @@ comp("abs-r-bd", s, f"{A}/by_code/R/breakdowns", "states", "primary coding; R st
 comp("abs-r-n", s, f"{A}/by_code/R/n", "states", "primary coding; R states in the risk set")
 comp("abs-n-bd", s, f"{A}/by_code/N/breakdowns", "states", "primary coding; N states in the risk set that broke down")
 comp("abs-n-n", s, f"{A}/by_code/N/n", "states", "primary coding; N states in the risk set")
-s = sub(P, "(one-sided Fisher", "alternative codings)")
+s = sub(P, "(one-sided Fisher", "$p = 0.455$)")
 comp("abs-p", s, f"{A}/primary/R_vs_rest/breakdown/p_greater", "p-value", "one-sided Fisher exact test, R against S and N, breakdown", decimals=3)
-comp("abs-pmin", s, f"{A}/alternatives/R_breakdown_p_greater_min", "p-value", "minimum over the 128 codings", decimals=3)
-comp("abs-pmax", s, f"{A}/alternatives/R_breakdown_p_greater_max", "p-value", "maximum over the 128 codings", decimals=3)
-comp("abs-ncod", s, f"{A}/alternatives/n_codings", "codings", "all combinations of the seven alternative codes")
-s = sub(P, "Central tax shares of GDP rose", "in 11 of 13")
+s = sub(P, "The main limit is the 1848 check", "seven decades.")
+comp("abs-23", s, f"{A}/n_risk_set", "states", "states democratic in at least one year 1919-1938")
+interp("abs-limit", s, "Limit statement; 'seven decades' is the span from 1848 to the interwar breakdowns of the 1920s and 1930s.")
+s = sub(P, "Central tax shares of GDP rose", "6 European non-belligerents")
 comp("abs-ww1-n", s, f"{B1}/displacement/belligerent_rises", "countries", "WWI belligerents whose 1920-24 mean exceeds the 1909-13 mean; equals belligerent_n (9)")
-comp("abs-ww2-r", s, f"{B2}/displacement/belligerent_rises", "countries", "WWII belligerents whose 1947-51 mean exceeds the 1934-38 mean")
-comp("abs-ww2-n", s, f"{B2}/displacement/belligerent_n", "countries", "WWII belligerents with data in both windows")
-comp("abs-23", sub(P, "the coarse 1848 check: 23 states"), f"{A}/n_risk_set", "states", "states democratic in at least one year 1919-1938")
+comp("abs-ww1-eu", s, f"{B1}/displacement_europe/comparison_rises", "countries", "European comparison countries that rose; equals comparison_n (6)")
 
 # ---------------------------------------------------------------- propositions
-interp("thesis", para("A thesis about the long nineteenth century connects"), "Restatement of the owner's thesis under test, as recorded in brief.md; dates are those the thesis names.")
+P = "The thesis tested here is a composite"
+interp("thesis", para(P), "Restatement of the composite thesis under test, as recorded in brief.md; dates are those the thesis names.")
+src("thesis-be", sub(P, "The claim that a failed revolution of 1848", "road to 1933."), "blackbourn1984peculiarities", "book", "identity",
+    "OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.")
+src("thesis-pol", sub(P, "The claim that the contradictions", "built on it."), "polanyi1944great", "book", "identity",
+    "OpenLibrary record; summary of the book's well-known argument; not inspected.")
 defn("props", para("These claims differ in kind"), "Defines the five propositions tested.")
 for k, pre in [("impossibility", "- *Impossibility*"), ("revolution", "- *Revolution*"), ("care", "- *Care*"),
                ("debt", "- *Debt*"), ("ownership", "- *Ownership*")]:
     defn(f"prop-{k}", para(pre), "Definition of a proposition; years are those named by the thesis.")
 interp("design", para("*Impossibility* is tested against"), "Describes the design of the paper.")
-interp("contribution", para("The contribution is the separation itself"), "Statement of contribution against the named prior work; the absence refers to our search, described in research.md.")
+interp("contribution", para("The contribution is the separation itself"), "Statement of contribution against the named prior work, including the closest quantitative studies of interwar survival.")
 
 # ---------------------------------------------------------------- France
 P = "Louis-Philippe abdicated on 24 February 1848"
@@ -60,9 +63,24 @@ src("fr1-cost", sub(P, "The report that magistrates", "pp. 8, 17]"), "potton2011
     "Report text p. 8 gives 14 171 987 francs; the annexed accounts note p. 17 lists enrolments from 9 March to 15 June totalling 117 310 and itemised spending totalling 14 174 987 francs. The 3,000-franc difference is in the document.",
     "le chiffre total des fonds versés par le Trésor aux ateliers nationaux, en y comprenant les ateliers de femmes et les paiements d'urgence effectués depuis le 23 juin, s'est élevé à la somme de 14 171 987 francs")
 
-P = "The Provisional Government financed its commitments"
-interp("fr2", para(P), "The 45% follows from 45 centimes per franc; three weeks is 25 February to 16 March; the absence of the June and July texts is a fact about our search (research.md).")
-src("fr2-45c", sub(P, "Its decree of 16 March 1848 reads", "p. 109]"), "actes1848", "p. 109", "fulltext",
+P = "The Provisional Government turned to taxation"
+interp("fr2", para(P), "The 45% follows from 45 centimes per franc; 'more than ten times' compares the expected yield of 160 to 190 million with 14.2 million; the absence of the June and July texts is a fact about our search (research.md).")
+src("fr2-report", sub(P, "The finance minister's report", "pp. 107-108]."), "actes1848", "pp. 107-108", "fulltext",
+    "Garnier-Pagès's first report preceding the decree, archive.org OCR of printed pp. 107-108: 'Les deux grandes nécessités de la situation sont : le travail, l'armée'; the floating debt 'crée tous nos embarras financiers'; the 250-million loan; income tax rolls would need three or four months.",
+    "le Gouvernement provisoire doit demander à l'impôt les ressources dont il a besoin")
+src("fr2-recitals", sub(P, "The decree's recitals ask for", "and its text reads:"), "actes1848", "pp. 108-109", "fulltext",
+    "Recitals of the decree of 16 March 1848, archive.org OCR.", "réorganiser les forces militaires de la République")
+src("fr2-report2", sub(P, "A second report, printed after the decree", "pp. 109-110]."), "actes1848", "pp. 109-110", "fulltext",
+    "Deuxième rapport following the decree of 16 March 1848, archive.org OCR: the savings banks and the Treasury bills ('les caisses d'épargne et les bons de la caisse de service') as the parts of the floating debt that most burdened the Treasury.",
+    "c'étaient les caisses d'épargne et les bons de la caisse de service, les bons royaux")
+src("fr2-renard", sub(P, "According to @renard1905republique", "tuer la République »."), "renard1905republique", "pp. 369-370", "fulltext",
+    "Wikisource transcription of Histoire socialiste vol. IX, djvu pages 381-382 (printed pp. 369-370): expected yield 190 million, calculated at 160 million after the promise to spare the poor; discontent in the countryside.",
+    "s'il sauva les finances de la République, il contribua certainement à tuer la République")
+src("fr2-gossez", sub(P, "@gossez1953resistance studies", "its collection."), "gossez1953resistance", "article", "identity",
+    "Crossref record and Persée landing page only; the full text was refused, so the paper cites the study for its subject alone.")
+src("fr2-cost", sub(P, "The surcharge served the Treasury", "cost in all."), "potton2011cour", "p. 17", "fulltext",
+    "14,174,987 francs, the itemised total in the accounts note, rounded to 14.2 million.", "Total : 14 174 987 francs")
+src("fr2-45c", sub(P, "and its text reads:", "pp. 108-109]"), "actes1848", "p. 109", "fulltext",
     "Decree of 16 March 1848, transcribed from the page image of printed p. 109.",
     "Il sera perçu temporairement, et pour l'année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année")
 src("fr2-pct", sub(P, "The text levies 45 centimes", "for one year."), "actes1848", "p. 109", "fulltext",
@@ -75,12 +93,12 @@ src("fr2-june", sub(P, "The closure of the workshops was voted on 20 June", "pp.
 P = "The Constitution of 4 November 1848"
 interp("fr3", para(P), "Quotations from the constitution with their article numbers; bound to the text below.")
 src("fr3-pre", sub(P, "The Constitution of 4 November 1848", "(VIII)."), "constitution1848", "Préambule, I, IV, VII and VIII", "fulltext",
-    "Conseil constitutionnel text; that page prints Etat without the accent.",
-    "elle doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources")
+    "Conseil constitutionnel text; that page prints Etat without the accent. In VIII the resource limit qualifies the provision of work; relief is owed failing the family.",
+    "soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler")
 src("fr3-11", sub(P, "« Toutes les propriétés sont inviolables » (art. 11)", "indemnité »."), "constitution1848", "art. 11", "fulltext",
     "Article 11 as published by the Conseil constitutionnel.", "Toutes les propriétés sont inviolables.")
-src("fr3-13", sub(P, "« La Constitution garantit aux citoyens", "inoccupés »."), "constitution1848", "art. 13", "fulltext",
-    "Article 13 as published by the Conseil constitutionnel.", "La Constitution garantit aux citoyens la liberté du travail et de l'industrie.")
+src("fr3-13", sub(P, "« La Constitution garantit aux citoyens", "ne peuvent secourir »."), "constitution1848", "art. 13", "fulltext",
+    "Article 13 as published by the Conseil constitutionnel, including its final assistance clause.", "elle fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir")
 src("fr3-14", sub(P, "« La dette publique est garantie.", "(art. 14)."), "constitution1848", "art. 14", "fulltext",
     "Article 14 as published by the Conseil constitutionnel.", "La dette publique est garantie. - Toute espèce d'engagement pris par l'Etat avec ses créanciers est inviolable.")
 src("fr3-15", sub(P, "« Tout impôt est établi", "(art. 17)."), "constitution1848", "arts 15-17", "fulltext",
@@ -106,15 +124,11 @@ src("de-167", sub(P, "Personal seigneurial dues", "(§ 157)."), "frankfurt1849ve
 src("de-wahl", sub(P, "The electoral law of 12 April 1849", "no. 3]."), "frankfurt1849wahlgesetz", "§ 1; § 2 Nr. 3", "fulltext",
     "Read in the Hessian reprint; dated Frankfurt, 12 April 1849.",
     "Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen")
-src("de-end", sub(P, "The constitution never took effect", "[@sperber2005european]."), "sperber2005european", "whole work", "identity",
-    "Standard chronology; not checked against a page of the book.")
 P = "The Austrian constituent Reichstag"
 interp("at", para(P), "Quotations from the patent with its paragraph numbers; bound below.")
 src("at-1", sub(P, "Its resolution, sanctioned by imperial patent", "(§ 8)."), "austria1848aufhebung", "§§ 1, 4, 5, 6, 8", "fulltext",
     "Galician provincial collection 1848, no. 88, pp. 318-320; the patent numbers its points and refers to them as §.",
     "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht.")
-src("at-end", sub(P, "The Reichstag was dissolved in March 1849", "subjection stood."), "sperber2005european", "whole work", "identity",
-    "Standard chronology (Kremsier March 1849; withdrawal of the constitution by 1851); the sentence carries no citation and is bound here to the cited survey; not checked against a page.")
 P = "Switzerland is the comparative challenge."
 interp("ch", para(P), "Paraphrase of the 1848 text, whose OCR is poor, and of the HLS article; bound below.")
 src("ch-bv", sub(P, "After the civil war of 1847", "Art. 63]."), "swiss1848bundesverfassung", "Art. 4, 41, 63", "fulltext",
@@ -124,18 +138,23 @@ src("ch-hls", sub(P, "Freedom of settlement excluded Jewish Swiss", "[@kley2023b
 
 # ---------------------------------------------------------------- 1848 and interwar
 defn("rev-forms", para("*Revolution* has a strong form"), "Defines the two forms of the proposition.")
+src("rev-be", sub("*Revolution* has a strong form", "The strong form generalises", "decisive break."), "blackbourn1984peculiarities", "book", "identity",
+    "OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.")
 P = "The comparative literature points to mechanisms"
 interp("lit", para(P), "Summary of prior work; source depth recorded in sources.md.")
 src("lit-luebbert", sub(P, "@luebbert1991liberalism explains", "Spain, Italy and Germany."), "luebbert1991liberalism", "abstract", "abstract",
     "Oxford abstract read via Crossref.")
+src("lit-ertman", sub(P, "@ertman1998democracy explains", "associational life,"), "ertman1998democracy", "abstract", "abstract", "Crossref abstract read.")
+src("lit-cms", sub(P, "and @cornell2020democratic, across Europe", "interwar years."), "cornell2020democratic", "abstract", "abstract", "Crossref abstract read.",
+    "the book emphasizes the importance of democratic legacies and the strength of the associational landscape (i.e., organized civil society and institutionalized political parties) for the chances of democratic survival")
 src("lit-ziblatt", sub(P, "@ziblatt2017conservative locates", "radical right."), "ziblatt2017conservative", "publisher description", "abstract",
     "Crossref record and publisher description read.")
-P = "Two quantitative studies identify mechanisms"
+P = "Three quantitative studies identify mechanisms"
 interp("quant", para(P), "Summary of prior work; source depth recorded in sources.md.")
 src("q-acemoglu", sub(P, "@acemoglu2022war use the variation", "playing a role."), "acemoglu2022war", "abstract", "abstract", "Crossref abstract read.")
 src("q-satyanath", sub(P, "@satyanath2017bowling show", "Nazi party."), "satyanath2017bowling", "article", "identity",
     "Identity only; the abstract could not be retrieved, so the summary rests on the title and the article's well-known finding.")
-src("q-galofre", sub(P, "@galofrevila2021austerity find", "higher mortality."), "galofrevila2021austerity", "abstract", "abstract", "Crossref abstract read.")
+src("q-galofre", sub(P, "@galofrevila2021austerity find", "higher mortality."), "galofrevila2021austerity", "abstract", "abstract", "Crossref abstract read: districts and cities; 'localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)'.")
 P = "We add a discriminating check."
 defn("protocol", para(P), "Protocol fixed in simulation/protocol.md before the outcome data were loaded; the seven contested codes are listed there.")
 P = "Of the 28 coded European states present"
@@ -174,24 +193,55 @@ comp("s-min", s, f"{A}/alternatives/S_breakdown_p_two_sided_min", "p-value", "mi
 comp("s-max", s, f"{A}/alternatives/S_breakdown_p_two_sided_max", "p-value", "maximum two-sided p over codings", decimals=3)
 comp("s-n", s, f"{A}/alternatives/S_breakdown_codings_p_two_sided_below_005", "codings", "codings with two-sided p below 0.05")
 defn("s-thresh", s, "0.05 is the conventional significance threshold.")
+s = sub(P, "Taken pairwise, R against S alone", "$p = 0.728$.")
+comp("s-rs", s, f"{A}/primary/R_vs_S/p_greater", "p-value", "one-sided Fisher exact test, R against S only, primary coding", decimals=3)
+comp("s-rn", s, f"{A}/primary/R_vs_N/p_greater", "p-value", "one-sided Fisher exact test, R against N only, primary coding", decimals=3)
+s = sub(P, "The R test is weak by construction", "bound to break down.")
+comp("pow-rate", s, f"{A}/power_R_one_sided/rest_breakdown_rate", "rate", "breakdown rate outside R, 8 of 18", decimals=2)
+comp("pow-08", s, f"{A}/power_R_one_sided/true_R_rate_0.8", "probability", "exact power, one-sided Fisher at 0.05, 5 R and 18 other states, true R rate 0.8", decimals=2)
+comp("pow-1", s, f"{A}/power_R_one_sided/true_R_rate_1", "probability", "exact power, true R rate 1", decimals=2)
+assume("pow-in", s, "Alternative R breakdown rates of 0.8 and 1 and the 0.05 level are inputs of the power calculation (protocol addendum).")
 P = "The defeated revolution does not distinguish"
 interp("a-interp", para(P), "Interpretation of the recorded check.")
-comp("a-23b", sub(P, "A test with 23 units"), f"{A}/n_risk_set", "states", "risk set")
 comp("a-8", sub(P, "and 8 states broke down without one"), f"{A}/by_code/N/breakdowns", "states", "N states that broke down; with S breakdowns at 0 these are all non-R breakdowns")
+P = "A further check, run after review"
+defn("leg", para(P), "Legacy rule fixed in the protocol addendum (simulation/protocol.md) before the run; numerals bound individually.")
+comp("leg-n", sub(P, "Of the 10 legacy states", "(Greece);"), f"{A}/legacy/legacy/n", "states", "legacy states in the risk set")
+comp("leg-bd", sub(P, "in the risk set, 1 broke down", "broke down"), f"{A}/legacy/legacy/breakdowns", "states", "legacy breakdowns (Greece)")
+s = sub(P, "of the 13 others, 10 did", "$p = 0.0028$).")
+comp("nl-n", s, f"{A}/legacy/no_legacy/n", "states", "risk-set states without legacy")
+comp("nl-bd", s, f"{A}/legacy/no_legacy/breakdowns", "states", "breakdowns without legacy")
+comp("leg-p", s, f"{A}/legacy/legacy_test/p_two_sided", "p-value", "two-sided Fisher exact test of breakdown by legacy", decimals=4)
+comp("leg-s5", sub(P, "All 5 S states belong to the legacy group", "legacy group,"), f"{A}/legacy/S_strata_primary/0/1", "states", "S states in the legacy stratum")
+s = sub(P, "the exact stratified test expects only 0.5", "across the 128 codings.")
+comp("leg-sexp", s, f"{A}/legacy/S_within_legacy_primary/expected", "breakdowns", "expected S breakdowns given stratum margins", decimals=1)
+comp("leg-sp", s, f"{A}/legacy/S_within_legacy_primary/p_two_sided", "p-value", "exact stratified test of S, two-sided, primary coding")
+comp("leg-smin", s, f"{A}/legacy/S_stratified_p_two_sided_min", "p-value", "minimum over the 128 codings", decimals=1)
+comp("leg-ncod", s, f"{A}/alternatives/n_codings", "codings", "all codings")
+s = sub(P, "The R code shows nothing either", "across the codings.")
+comp("leg-robs", s, f"{A}/legacy/R_within_legacy_primary/observed", "breakdowns", "observed R breakdowns")
+comp("leg-rexp", s, f"{A}/legacy/R_within_legacy_primary/expected", "breakdowns", "expected R breakdowns given stratum margins", decimals=2)
+comp("leg-rp", s, f"{A}/legacy/R_within_legacy_primary/p_greater", "p-value", "exact stratified test of R, one-sided, primary coding", decimals=3)
+comp("leg-rmin", s, f"{A}/legacy/R_stratified_p_greater_min", "p-value", "minimum over the 128 codings", decimals=3)
+comp("leg-rmax", s, f"{A}/legacy/R_stratified_p_greater_max", "p-value", "maximum over the 128 codings", decimals=3)
+src("leg-cms", sub(P, "conditions on pre-1914 democratic experience", "not their own measure."), "cornell2020democratic", "abstract", "abstract", "Crossref abstract read; the book's own measure of legacy was not checked, so the BMR threshold is called a stand-in.")
+interp("leg-blind", sub(P, "The check is not blind", "strengthens the split."), "simulation/protocol.md addendum: the referee reported an exploratory pass with the same 10-year threshold before the addendum; the closure review reports the split without Ireland's inherited record as 1 of 9 against 10 of 14.")
 
 # ---------------------------------------------------------------- Klara Hitler
 P = "*Care* is a question of fact"
 interp("care", para(P), "Biographical facts bound below; the closing judgement on dates is ours.")
-src("care-l20", sub(P, "According to @longerich2019hitler [p. 20]", "\"had charged only a small fee\"."), "longerich2019hitler", "p. 20", "fulltext",
+src("care-l20", sub(P, "According to @longerich2019hitler [pp. 20-21]", "\"had charged only a small fee\"."), "longerich2019hitler", "pp. 20-21", "fulltext",
     "Publisher preview read: operation January 1907, death 21 December 1907, hopeless case, small fee.",
     "In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907")
 src("care-l8", sub(P, "The household was not destitute.", "pp. 20-21]."), "longerich2019hitler", "pp. 8-9, 20-21", "fulltext",
     "Preview pp. 8-9: Alois a customs official with civil-servant status and a pension; pp. 20-21: orphans' pension of 50 Kronen a month shared with Paula.")
-src("care-bloch", sub(P, "Bloch's own account, published in 1941", "the biography is the better guide."), "bloch1941patient", "pp. 35-36", "fulltext",
-    "Collier's 15 March 1941, pp. 35-36 in the archive.org scan: Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased.")
+src("care-bloch", sub(P, "Bloch's own account, published in 1941", "the biography is the better guide."), "bloch1941patient", "pp. 35-36, 39", "fulltext",
+    "Collier's 15 March 1941, pp. 35-36 and 39 in the archive.org scan (the 1908 dating and the lost records are on p. 39): Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased.")
 P = "The sources therefore show a patient"
 interp("care2", para(P), "Inference from the facts bound in the previous paragraph.")
-src("care2-galofre", sub(P, "The sociological version", "[@galofrevila2021austerity]."), "galofrevila2021austerity", "abstract", "abstract", "Crossref abstract read.")
+src("care2-binion", sub(P, "The best-known scholarly argument", "cannot be tested either."), "binion1976hitler", "book", "identity",
+    "OpenLibrary record; summary of the book's well-known psychohistorical thesis; not inspected.")
+src("care2-galofre", sub(P, "The sociological version", "[@galofrevila2021austerity]."), "galofrevila2021austerity", "abstract", "abstract", "Crossref abstract read: districts and cities; 'localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)'.")
 
 # ---------------------------------------------------------------- wars
 P = "*Debt* treats the world wars"
@@ -209,7 +259,8 @@ src("debt-sch", sub(P, "@scheve2010conscription and @scheve2016taxing show", "no
 P = "Of the 9 belligerents of the First World War"
 defn("b-res", para(P), "Windows and groups fixed in simulation/protocol.md; numerals bound individually.")
 comp("b1-n", sub(P, "Of the 9 belligerents", "both windows,"), f"{B1}/displacement/belligerent_n", "countries", "WWI belligerents with data in 1909-13 and 1920-24")
-comp("b1-r", sub(P, "9 had a higher central tax share", "1909 to 1913,"), f"{B1}/displacement/belligerent_rises", "countries", "WWI belligerents with a higher post-war mean")
+comp("b1-r", sub(P, "9 had a higher central tax share", "1909 to 1913"), f"{B1}/displacement/belligerent_rises", "countries", "WWI belligerents with a higher post-war mean")
+comp("b1-sign", sub(P, "(sign test $p = 0.0039$)"), f"{B1}/displacement/belligerent_sign_p", "p-value", "exact two-sided sign test, 9 of 9", decimals=4)
 comp("b1-mean", sub(P, "and the mean rise was 3.72", "points."), f"{B1}/displacement/belligerent_mean_change", "percentage points of GDP", "mean change, WWI belligerents", decimals=2)
 s = sub(P, "In the comparison group 9 of 15 rose", "on average.")
 comp("b1-cr", s, f"{B1}/displacement/comparison_rises", "countries", "WWI comparison group")
@@ -229,7 +280,7 @@ comp("b2-r", s, f"{B2}/displacement/belligerent_rises", "countries", "WWII belli
 comp("b2-n", s, f"{B2}/displacement/belligerent_n", "countries", "WWII belligerents with data")
 comp("b2-mean", s, f"{B2}/displacement/belligerent_mean_change", "percentage points of GDP", "mean change, WWII belligerents", decimals=2)
 comp("b2-cm", s, f"{B2}/displacement/comparison_mean_change", "percentage points of GDP", "mean change, WWII comparison group", decimals=2)
-s = sub(P, "where 11 of 12 also rose", "$p = 0.0022$.")
+s = sub(P, "where 10 of 12 also rose", "$p = 0.0019$.")
 comp("b2-cr", s, f"{B2}/displacement/comparison_rises", "countries", "WWII comparison group")
 comp("b2-cn", s, f"{B2}/displacement/comparison_n", "countries", "WWII comparison group")
 comp("b2-d", s, f"{B2}/displacement/permutation/difference", "percentage points of GDP", "difference of mean changes", decimals=2)
@@ -238,29 +289,34 @@ s = sub(P, "From 1938 to 1944 the share rose in 8 of the 10", "with data.")
 comp("b2-iw-r", s, f"{B2}/in_war_change/belligerent_rises", "countries", "WWII belligerents, 1938 to 1944")
 comp("b2-iw-n", s, f"{B2}/in_war_change/belligerent_n", "countries", "WWII belligerents with 1938 and 1944 data")
 interp("b-fr-it", sub(P, "France and Italy are the two belligerents", "pre-war share."), "From /check_b/ww2/countries: France and Italy have negative displacement; all other belligerents with data are positive.")
+s = sub(P, "All 6 European non-belligerents with data for the first war", "($p = 0.43$);")
+comp("eu1-n", s, f"{B1}/displacement_europe/comparison_n", "countries", "European comparison countries, WWI displacement")
+comp("eu1-m", s, f"{B1}/displacement_europe/comparison_mean_change", "percentage points of GDP", "mean change, European comparison", decimals=2)
+comp("eu1-d", s, f"{B1}/displacement_europe/permutation/difference", "percentage points of GDP", "belligerents minus European comparison", decimals=2)
+comp("eu1-p", s, f"{B1}/displacement_europe/permutation/p_two_sided", "p-value", "two-sided exact permutation test over 5,005 splits", decimals=2)
+s = sub(P, "without Finland, then part of the Russian Empire", "($p = 0.37$);")
+comp("eu1s-n", s, f"{B1}/displacement_europe_sovereign/comparison_n", "countries", "European comparison without Finland, WWI; all rose (comparison_rises = 5)")
+comp("eu1s-m", s, f"{B1}/displacement_europe_sovereign/comparison_mean_change", "percentage points of GDP", "mean change, European comparison without Finland", decimals=2)
+comp("eu1s-d", s, f"{B1}/displacement_europe_sovereign/permutation/difference", "percentage points of GDP", "belligerents minus European comparison without Finland", decimals=2)
+comp("eu1s-p", s, f"{B1}/displacement_europe_sovereign/permutation/p_two_sided", "p-value", "two-sided exact permutation test over 2,002 splits", decimals=2)
+s = sub(P, "for the second, 3 of 4 rose", "($p = 0.097$).")
+comp("eu2-r", s, f"{B2}/displacement_europe/comparison_rises", "countries", "European comparison countries that rose, WWII")
+comp("eu2-n", s, f"{B2}/displacement_europe/comparison_n", "countries", "European comparison countries, WWII")
+comp("eu2-m", s, f"{B2}/displacement_europe/comparison_mean_change", "percentage points of GDP", "mean change, European comparison", decimals=2)
+comp("eu2-d", s, f"{B2}/displacement_europe/permutation/difference", "percentage points of GDP", "belligerents minus European comparison", decimals=2)
+comp("eu2-p", s, f"{B2}/displacement_europe/permutation/p_two_sided", "p-value", "two-sided exact permutation test over 2,380 splits", decimals=3)
+interp("b-cover", sub(P, "Germany drops out of both comparisons", "treated as missing."), "Coverage read from the raw file: Germany 1905-1913, 1925-1938, 1950-1955; Austria 1905-1913, 1924-1937, 1948-1955; Portugal 1935 centaxgdp 0.0 with centaxtot blank.")
 P = "![Panel (a): claims on a firm"
 defn("fig", para(P), "Figure caption; 100 of sales is the normalisation, 0.05 the threshold.")
 comp("fig-rate", sub(P, "for a 25% turnover tax", "25% equity stake."), f"{W}/rate", "rate", "worked-example rate used in panel (a)", scale=100, pct=True)
 comp("fig-ncod", sub(P, "over all 128 codings"), f"{A}/alternatives/n_codings", "codings", "all codings")
-interp("wars-interp", para("The wars did not liquidate the tax state."), "Interpretation of the recorded check against the proposition.")
-P = "The seed of this paper contained"
-interp("seed", para(P), "Description of the seed table and of our search for its source (research.md); the comparison values come from the recorded run.")
-s = sub(P, "In the Andersson-Brambor series", "against 11.2.")
-comp("seed-uk70", s, "/seed_table_vs_ab/United Kingdom/0/ab_mean", "percent of GDP", "UK, 1870s decade mean", decimals=1, pct=True)
-comp("seed-uk20", s, "/seed_table_vs_ab/United Kingdom/5/ab_mean", "percent of GDP", "UK, 1920s decade mean", decimals=1, pct=True)
-comp("seed-uk70s", s, "/seed_table_vs_ab/United Kingdom/0/seed", "percent of national income", "seed table, UK 1870s", decimals=1)
-comp("seed-uk20s", s, "/seed_table_vs_ab/United Kingdom/5/seed", "percent of national income", "seed table, UK 1920s", decimals=1)
-comp("seed-us20", s, "/seed_table_vs_ab/United States/5/ab_mean", "percent of GDP", "US, 1920s decade mean", decimals=1, pct=True)
-comp("seed-us20s", s, "/seed_table_vs_ab/United States/5/seed", "percent of national income", "seed table, US 1920s", decimals=1)
-
+interp("wars-interp", para("The wars did not shrink the tax state."), "Interpretation of the recorded check against the proposition.")
 # ---------------------------------------------------------------- model
 P = "*Ownership* compares two ways"
 interp("own", para(P), "Framing of the model against prior work.")
 src("own-pw", sub(P, "@przeworski1988structural show", "not yet in force."), "przeworski1988structural", "abstract", "abstract", "Crossref abstract read.",
     "in a static sense the theory is false: virtually any distribution of consumption between wage earners and owners of capital is compatible with continual private investment once an appropriate set of taxes and transfers is in place")
-src("own-meade", sub(P, "@meade1964efficiency proposed", "social spending,"), "meade1964efficiency", "book", "identity", "Identity only (OpenLibrary record); summary of the book's best-known proposal.")
-src("own-mus", sub(P, "@musacchio2014reinventing analyse", "minority investor,"), "musacchio2014reinventing", "book", "identity", "Identity only; summary of the book's framework.")
-src("own-det", sub(P, "@detter2015public argue", "portfolio."), "detter2015public", "book", "identity", "Identity only; summary of the book's argument.")
+src("own-mus", sub(P, "@musacchio2014reinventing, for example, analyse", "minority investor."), "musacchio2014reinventing", "book", "identity", "Identity only; summary of the book's framework.")
 defn("model-setup", para("Let a firm have sales $S$"), "Model notation; the subscripts are labels.")
 defn("model-eq1", para("tS - \\pi = S\\,(t - m),"), "First identity, verified symbolically in the recorded run.")
 P = "so a turnover tax exceeds the firm's whole"
@@ -285,7 +341,6 @@ interp("model-cap", para("The question of capacity concerns"), "Definitions for 
 defn("model-eq2", para("G = \\underbrace{(aV_0 - P)}"), "Gain decomposition, verified symbolically in the recorded run.")
 P = "At a fair price, $P = aV_0$"
 interp("model-fair", para(P), "Consequence of the identity; analogy with the cited result.")
-src("model-mm", sub(P, "This is the public-finance counterpart", "debt and equity."), "modigliani1958cost", "article", "identity", "Cited for its well-known irrelevance result; identity only.")
 P = "A worked case shows where the apparent gain"
 interp("fp", para(P), "Fair-price example; numerals bound individually.")
 s = sub(P, "Suppose the firm pays after-tax dividends of 15", "costs 62.5.")
@@ -300,14 +355,13 @@ comp("fp-dv", s, f"{FP}/annual_dividend_on_stake", "currency units per year", "d
 comp("fp-int", s, f"{FP}/annual_interest_on_purchase_debt", "currency units per year", "interest on the purchase debt", decimals=3)
 comp("fp-app", sub(P, "values the stake at 62.5 more", "price."), f"{FP}/apparent_gain_at_borrowing_rate", "currency units", "value at the borrowing rate minus price", decimals=1)
 comp("fp-zero", sub(P, "At the market's valuation of the risk the gain is 0."), f"{FP}/net_gain_at_market_valuation", "currency units", "net gain at market valuation")
-src("fp-al", sub(P, "@arrow1970uncertainty showed", "may ignore it."), "arrow1970uncertainty", "article", "identity", "Cited for its well-known result on public risk-bearing; identity only.")
+src("fp-lucas", sub(P, "for this reason @lucas2014rebutting argues", "market rates."), "lucas2014rebutting", "article", "identity", "Crossref record; the title states the argument; full text not inspected.")
 interp("terms", para("Each of the four terms identifies"), "Introduces the four terms of the decomposition.")
 for k, pre in [("price", "- Price:"), ("valuation", "- Valuation:"), ("control-eq", "- Control, equity:"), ("control-tax", "- Control, tax base:")]:
     interp(f"term-{k}", para(pre), "Reading of one term of the identity.")
 P = "The resource case also shows"
 interp("brown", para(P), "Summary of prior results.")
 src("brown-src", sub(P, "@brown1948business showed", "every investment."), "brown1948business", "chapter", "identity", "Not inspected; cited for the well-known cash-flow tax equivalence.")
-src("garnaut-src", sub(P, "@garnaut1975uncertainty turned", "a threshold."), "garnaut1975uncertainty", "article", "identity", "Identity only.")
 P = "Ownership also has a scale limit."
 interp("endow", para(P), "Endowment arithmetic; inputs are assumptions of the illustration.")
 assume("endow-in", sub(P, "To finance spending of 30% of GDP", "equal to 1 times GDP."), "Illustrative spending shares (30% and 3% of GDP) and payout rate (3%).")
@@ -315,7 +369,7 @@ comp("endow-10", sub(P, "requires assets of 10 times GDP"), f"{OF}/endowment/ass
 comp("endow-1", sub(P, "requires assets equal to 1 times GDP."), f"{OF}/endowment/assets_for_3pct_at_3pct", "multiples of GDP", "spending 3% of GDP, payout 3%")
 
 # ---------------------------------------------------------------- investor states
-interp("inv", para("The model predicts where public ownership"), "Prediction from the model.")
+interp("inv", para("The decomposition is an identity, so it predicts"), "Scope of the illustrations.")
 P = "Singapore's constitution allows"
 interp("sg", para(P), "Official figures frozen in simulation/data/official_figures.json; ratios from the recorded run.")
 src("sg-const", sub(P, "Singapore's constitution allows", "art. 142(1A)]."), "sgconstitution", "art. 142(1A)", "fulltext",
@@ -350,26 +404,29 @@ src("cn-soe", s, "mof2026soe", "web page of 30 January 2026", "fulltext", "Minis
 comp("cn-margin", s, f"{OF}/china/profit_over_revenue", "share of revenue", "total profit over operating revenue", scale=100, decimals=1, pct=True)
 comp("cn-tp", s, f"{OF}/china/taxes_payable_over_profit", "ratio", "taxes payable over total profit", decimals=2)
 s = sub(P, "The state capital operating budget", "[@mof2026capital].")
-src("cn-cap", s, "mof2026capital", "final accounts tables of 16 September 2026", "fulltext", "Revenue and expenditure tables read; general budget revenue from the March 2026 report summary.", "全国国有资本经营收入 | 6328.04 | 8546.39")
-comp("cn-capshare", s, f"{OF}/china/state_capital_revenue_over_soe_profit", "share of SOE profit", "state capital revenue over SOE total profit", scale=100, pct=True)
+src("cn-cap", s, "mof2026capital", "final accounts tables of 16 September 2026", "fulltext", "Revenue table read again on 2026-12-09: profit income 6088.06, dividends 554.18, property-rights transfers 984.88, total 8546.39 (100 million yuan); profit income 148.0% of budget and 138.6% of 2024; transfer from the expenditure table; general budget revenue from the March 2026 report summary.", "一、利润收入 | 4112.98 | 6088.06 | 148.0 | 138.6")
+comp("cn-owner", s, f"{OF}/china/owner_share_rmb_billion", "RMB billion", "profit remittances plus dividends", decimals=1)
+comp("cn-ownshare", s, f"{OF}/china/owner_share_over_soe_profit", "share of SOE profit", "owner's share over SOE total profit", scale=100, pct=True)
+comp("cn-sales", s, f"{OF}/china/asset_sales_share_of_state_capital_revenue", "share of state capital revenue", "property-rights transfers over total", scale=100, decimals=1, pct=True)
 comp("cn-transfer", s, f"{OF}/china/transfer_share_of_general_budget_revenue", "share of general budget revenue", "transfer over general public budget revenue", scale=100, decimals=1, pct=True)
-comp("cn-ratio", sub(P, "the taxes payable by these firms are 6.88 times", "capital budget."), f"{OF}/china/taxes_payable_over_state_capital_revenue", "ratio", "SOE taxes payable over state capital revenue", decimals=2)
+comp("cn-ratio", sub(P, "the taxes payable by these firms are 8.85 times", "owner's share."), f"{OF}/china/taxes_payable_over_owner_share", "ratio", "SOE taxes payable over profit remittances plus dividends", decimals=2)
 comp("cn-margin2", sub(P, "At the aggregate margin of 4.8%", "several times over."), f"{OF}/china/profit_over_revenue", "share of revenue", "aggregate SOE margin", scale=100, decimals=1, pct=True)
 P = "Two counterexamples show"
 interp("cx", para(P), "Counterexamples; figures bound below.")
 src("cx-iri", sub(P, "After the banking crisis of the early 1930s", "[@bancaditalia_history]."), "bancaditalia_history", "web page", "fulltext", "Banca d'Italia history page read.")
 src("cx-eskom", sub(P, "Eskom, South Africa's state-owned electricity company", "[@eskom2025afs]."), "eskom2025afs", "PDF pp. 4, 10, 41", "fulltext",
-    "Income statements and directors' report read.", "Eskom received R64 billion of debt relief support from government during the year")
+    "Income statements (group profit R16,047 million; company loss R12,317 million) and directors' report ('the first profit recorded by the group since 2017'; debt relief) read.", "This is the first profit recorded by the group since 2017")
 
 # ---------------------------------------------------------------- verdicts
+comp("v-rs-8", sub("| *Revolution*, strong", "8 states broke down"), f"{A}/by_code/N/breakdowns", "states", "non-R breakdowns: N breakdowns, with no S breakdowns")
 for k, pre in [("v-imp", "| *Impossibility*"), ("v-rs", "| *Revolution*, strong"), ("v-care", "| *Care*"), ("v-debt", "| *Debt*"), ("v-own", "| *Ownership*")]:
     interp(k, para(pre), "Verdict drawn from the evidence bound in the body.")
 P = "| *Revolution*, weak"
 interp("v-rw", para(P), "Verdict drawn from the recorded check.")
-s = sub(P, "Breakdown in 3 of 5", "no episode.")
+s = sub(P, "Breakdown in 3 of 5", "no episode")
 comp("v-r-bd", s, f"{A}/by_code/R/breakdowns", "states", "primary coding")
 comp("v-r-n", s, f"{A}/by_code/R/n", "states", "primary coding")
 comp("v-n-bd", s, f"{A}/by_code/N/breakdowns", "states", "primary coding")
 comp("v-n-n", s, f"{A}/by_code/N/n", "states", "primary coding")
 interp("conditional", para("A conditional version of the historical thesis"), "Statement of what would be needed; years refer to periods named in the body.")
-defn("availability", para("The code, the frozen Boix-Miller-Rosato file"), "Data availability; version numbers and licences as recorded in sources.md.")
+defn("availability", para("The repository https://github.com"), "Data availability; version numbers and licences as recorded in sources.md.")

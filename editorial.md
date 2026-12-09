@@ -38,3 +38,27 @@ Interwar conditions explain fascism without 1848: the war of 1914 to 1918 and th
 - Satyanath et al. 2017, Sperber 2005, Meade 1964, Musacchio and Lazzarini 2014, Detter and Fölster 2015, Brown 1948, Garnaut and Clunies Ross 1975, Modigliani and Miller 1958 and Arrow and Lind 1970 are bound at identity depth only.
 - Executed: recorded run `main` (verification/main.json), 7 unit tests, numeral audit with 0 unbound occurrences, page inspection of the built PDF at 80 dpi.
 - Still needed: an independent referee read, verification of source claims against the cited pages, and the coverage review.
+
+## Revision round 1 (2026-12-09)
+
+- The constitution's ranking of claims is restated exactly: work within resources, relief failing the family, and the art. 13 assistance clause quoted (F1); both aims of preamble I quoted (F12).
+- The 45 centimes are set in their Treasury crisis, with the minister's report, the decree's recitals, Renard's yield figures and Gossez's study of the resistance; the Impossibility verdict now names the political cost (F2).
+- The 1848 check reports pairwise contrasts and exact power, and a legacy-stratified test, run under a protocol addendum, replaces the claim that the pattern fits the comparative literature. Result: legacy explains the S association; neither 1848 code adds anything within legacy strata (F3, F7).
+- Debt: the shrinkage reading is stated as the paper's operationalisation, the competing reading is given, and the verdict is narrowed to "Not supported" (F4); European neutrals are reported next to the pooled comparison (F5); Portugal 1935 is treated as missing (F8).
+- The thesis is presented as a composite and set against the Sonderweg debate and Polanyi (F6, F18); the seed-table paragraph is moved to sources.md.
+- Coined terms: none. The proposition names (Impossibility, Revolution, Care, Debt, Ownership) and the R/S/N codes are labels for this paper's tests, not new concepts, so `coined_terms` stays empty.
+- Reference budget: eight added; Corneo 2017 left out (F16 answered with Lucas 2014).
+
+## Revision round 2 (2026-12-09)
+
+- The legacy check is reported as a confound the data cannot resolve, not as an explanation: all 5 S states are legacy states, the stratified test has almost no power, legacy may carry part of any 1848 effect, and the check was not blind (N1, F3).
+- The abstract states the main limit again (N2).
+- Claims resting on works nobody could read were removed or rewritten to claim only what the paper shows (Sperber, Meade, Detter and Fölster, Modigliani and Miller, Arrow and Lind, Garnaut and Clunies Ross). Corneo stays uncited for the same reason (F16).
+- Figure 1(a): y-axis headroom so the legend clears the dashed profit line; the run was re-recorded.
+
+## Revision round 3 (2026-12-09)
+
+- Modigliani and Miller, Arrow and Lind, Meade and Corneo are cited in prose for their well-known content, without source claims, as standards.md allows; the gaps are listed in sources.md (NP1, F16).
+- The legacy measure is said to separate outcomes more sharply than the S code, not "far better than any 1848 code" (NP2).
+- Finland is flagged in the First World War comparison and the result without it is given (NP3).
+- Layout: chapter pages print through a vendored CSL; the verdict table's evidence column is wider; the download script path no longer breaks.

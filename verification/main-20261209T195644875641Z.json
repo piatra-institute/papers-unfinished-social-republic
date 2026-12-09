@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "main",
+  "started": "2026-12-09T19:15:31.919642+00:00",
+  "finished": "2026-12-09T19:15:44.881807+00:00",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "run_all.py"
+  ],
+  "cwd": "simulation",
+  "runtime": {
+    "scope": "recorder",
+    "python": "3.14.3 (main, Mar 25 2026, 03:28:18) [Clang 22.1.1 ]",
+    "platform": "macOS-15.1-arm64-arm-64bit-Mach-O"
+  },
+  "execution_result": null,
+  "execution": {
+    "status": "PASS",
+    "exit_code": 0,
+    "detail": "command completed"
+  },
+  "input_scope": "execution-v1",
+  "additional_inputs": [
+    "simulation/data/bmr_democracy_v4.0.tab",
+    "simulation/data/raw/SND1148-001-V1.0.csv",
+    "simulation/data/official_figures.json"
+  ],
+  "inputs": {
+    "simulation/analysis.py": "ade1313bed1a4f55c8be0944172c4e0b9b46ae32bddb29f47dff1315aa16baf9",
+    "simulation/codes.py": "c31b36b98d8a79dccd6cd27bcf7bd19b89c42cb6324f27c355189cbb57f78185",
+    "simulation/data/bmr_democracy_v4.0.tab": "d9aee971c354e0299c02689c5941c2b9128b78fafc50ea1ffb8961aec16f2ca3",
+    "simulation/data/official_figures.json": "ad12f234fadc1b626a82170d8988e88823db9452eb65f3e28925c8bb21d1342e",
+    "simulation/data/raw/SND1148-001-V1.0.csv": "22c53a6906663fd811bf6bcaf78f3df45fe6ec8fad82c323c49bd80c2af6a564",
+    "simulation/fetch_data.py": "ba62ae77b03f5a57278e9368efda01ee2f36081a57c2e3eab199e9662c811049",
+    "simulation/model.py": "8ac1bd7eed4621ab3a40dacb1b44c6ad9019d9722ee7e819f54abcc3de5a7768",
+    "simulation/pyproject.toml": "3480bd3a1120bd9c51bc34a1a9fd7eccbe5350920b441755a62d52d4b6df19b2",
+    "simulation/run_all.py": "dbd050609d8cac8b7aef6f90b51797d5661627a92c05b137f3af2743bd7aae16",
+    "simulation/test_study.py": "995bf0cb11bb2d8590f0136f844fd8ae039cec5abe46c5266ff49ae17d3d5721",
+    "simulation/uv.lock": "055b6a8ecc6bcc8b5fd7213c9ea148e005f0843a5742eaf4ffac19703ecbb880"
+  },
+  "artifacts": {
+    "simulation/output/results.json": "a5e8d69a7e602d1d347a532ac7f78ee16197177923bf13ddd2b8bcf4a8f7cf13"
+  }
+}

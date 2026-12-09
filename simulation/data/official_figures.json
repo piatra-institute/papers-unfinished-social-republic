@@ -91,8 +91,23 @@
     "budget_verbatim": [
       "全国国有资本经营收入 | 6328.04 | 8546.39 | 135.1 | 125.8",
       "国有资本经营预算调出资金 | 3559.16 | 5652.83 | 158.8 | 153.7",
-      "全国一般公共预算收入216044.88亿元"
-    ]
+      "全国一般公共预算收入216044.88亿元",
+      "一、利润收入 | 4112.98 | 6088.06 | 148.0 | 138.6",
+      "二、股息红利收入 | 577.29 | 554.18 | 96.0 | 92.8",
+      "三、产权转让收入 | 760.67 | 984.88 | 129.5 | 120.3",
+      "四、清算收入 | 15.23 | 9.66 | 63.4 | 77.3",
+      "五、其他国有资本经营预算收入 | 861.87 | 909.61 | 105.5 | 93.7"
+    ],
+    "state_capital_revenue_components_rmb_billion": {
+      "profit_income": 608.806,
+      "dividend_income": 55.418,
+      "property_rights_transfer": 98.488,
+      "liquidation": 0.966,
+      "other": 90.961
+    },
+    "profit_income_pct_of_budget": 148.0,
+    "profit_income_pct_of_previous_year": 138.6,
+    "components_note": "Components of national state capital operating revenue (亿元 in the source, converted to RMB billion), from the final-accounts revenue table retrieved again on 2026-12-09; columns are budget, final, final as % of budget, final as % of previous year's final."
   },
   "eskom": {
     "source": "Eskom Holdings SOC Ltd, Annual Financial Statements 2025, year ended 31 March 2025: income statements PDF p. 41; directors' report PDF pp. 4 and 10",

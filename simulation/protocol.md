@@ -44,3 +44,15 @@ Windows. War 1: change from 1913 to 1918 (in-war change), and displacement from 
 Groups. Belligerents with mass mobilisation, or occupied belligerents. War 1: Austria, Belgium, France, Germany, Italy, Portugal, United Kingdom, United States, Canada, Australia, New Zealand. War 2: Australia, Belgium, Canada, Denmark, Finland, France, Germany, Italy, Japan, Netherlands, New Zealand, Norway, United Kingdom, United States. Austria is excluded from War 2 (annexed 1938 to 1945). All other countries in the data are the comparison group (neutrals and token belligerents).
 
 Tests. For each war and measure: the count of countries whose share rose, an exact two-sided sign test within belligerents, and an exact permutation test (all splits enumerated) of the difference in mean change between belligerents and the comparison group.
+
+## Addendum of 9 December 2026, after review
+
+Written before the following computations were run. The referee reported an exploratory pass of the legacy split below, with the 10-year threshold, so these checks are not blind; they are fixed here so that they can be reproduced and are reported whatever their outcome.
+
+Check A, democratic legacy. A coded state has a pre-1914 democratic legacy if the polity that governed its capital in 1880 to 1913 (the territorial rule of the primary coding) has at least 10 years with `democracy == 1` in the Boix-Miller-Rosato data in 1880 to 1913. Polities: each state's own BMR record where it existed; Czechoslovakia from Austria; Poland, Estonia, Latvia, Lithuania, Finland and the Soviet Union from Russia; Yugoslavia from Serbia; Ireland from the United Kingdom; Albania from the Ottoman Empire (no European record, so no legacy). Tests on the primary risk set: (1) a two-sided Fisher exact test of breakdown by legacy; (2) exact stratified tests of the `S` code and of the `R` code within legacy strata (the conditional distribution of the number of coded breakdowns given each stratum's margins, a convolution of hypergeometric distributions): two-sided for `S`, one-sided (excess) for `R`, both enumerated over the 128 codings. Two further primary-coding contrasts: `R` against `S` alone and `R` against `N` alone (one-sided Fisher). Exact power of the one-sided `R` test at the 0.05 level, given the primary group sizes and the observed breakdown rate outside `R`, for true `R` breakdown rates of 0.8 and 1.
+
+Check B. (1) A value of `centaxgdp` equal to 0 with `centaxtot` missing is treated as missing (Portugal 1935). (2) Each displacement comparison is repeated with the comparison group restricted to European countries (Denmark, Finland, Ireland, the Netherlands, Norway, Portugal, Spain, Sweden and Switzerland, as available in each window), as an exact permutation test.
+
+## Note of 9 December 2026, closure review round 2
+
+Finland was a grand duchy of the Russian Empire until December 1917, so it was not a sovereign neutral in the First World War. The European comparison fixed above is kept as specified, and the same comparison without Finland is reported beside it (`displacement_europe_sovereign`). This variant was added after the result with Finland was known.

@@ -72,3 +72,32 @@ All retrieved on 2026-12-09; the figures used are frozen with verbatim rows in `
 ## Seed table
 
 The seed's table of tax revenue as a share of national income (United Kingdom, France, United States, 1870s to 1930s), attributed to the European Review of Economic History, could not be traced: two Crossref queries filtered to the journal's ISSNs (1361-4916, 1474-0044) returned no matching article. The paper compares it with the Andersson-Brambor central-government series and does not use it.
+
+## Added in revision (2026-12-09)
+
+- Actes officiels, printed pp. 107-109: the finance minister's report preceding the 16 March decree and the decree's recitals, read in the archive.org OCR (not checked against the page images).
+- Renard, La République de 1848 (Histoire socialiste, vol. IX, Paris, Rouff, 1905; archive.org histoiresocialis09jauruoft): read in the Wikisource transcription, djvu pages 381-382 (printed pp. 369-370): expected yield of the 45 centimes (190 million francs, calculated at 160 million), rural discontent.
+- Gossez 1953, doi:10.3406/r1848.1953.2406: Crossref record and Persée landing page; the PDF was refused (HTTP 403). Cited for its subject only.
+- Cornell, Møller and Skaaning 2020, doi:10.1093/oso/9780198858249.001.0001: Crossref abstract read. Ertman 1998, doi:10.1017/S0043887100012880: Crossref abstract read. Lucas 2014, doi:10.1080/19390459.2013.874106: Crossref record only.
+- Blackbourn and Eley 1984 (OpenLibrary OL2700233W), Polanyi 1944 (OL3617884W; Farrar & Rinehart edition), Binion 1976 (OL2622267W): identity only; cited for their well-known theses.
+- Corneo, Is Capitalism Obsolete? (doi:10.4159/9780674982550), suggested by the referee, was checked in Crossref but not added, to keep within the limit of eight new references.
+- China, state capital operating revenue 2025 (final-accounts revenue table, read again): profit income 6088.06, dividends 554.18, property-rights transfers 984.88, liquidation 9.66, other 909.61, total 8546.39 (100 million yuan). The owner's share used in the paper is profit income plus dividends; v1 used the total, which includes asset sales.
+- Eskom AFS 2025, directors' report (PDF p. 4): "This is the first profit recorded by the group since 2017"; group profit R16,047 million, company loss R12,317 million (PDF p. 41).
+- Andersson-Brambor: Portugal 1935 has `centaxgdp` 0.0 with `centaxtot` blank, treated as missing from this revision on.
+- The seed table comparison is no longer in the paper; the note above and `seed_table_vs_ab` in the results keep the record.
+
+## Revision round 2 (2026-12-09)
+
+- Removed from the paper because no one could read them through a legitimate route: Sperber 2005 (the 1849 refusal of the crown, the dispersal of the rump parliament and the March 1849 dissolution of the Austrian Reichstag are no longer stated), Meade 1964, Detter and Fölster 2015, Modigliani and Miller 1958, Arrow and Lind 1970, Garnaut and Clunies Ross 1975. The passages now claim only what the cited texts or the paper's own algebra show. The notes on these works above are kept as a record.
+- Corneo 2017 (doi:10.4159/9780674982550) is still not cited: Crossref has no abstract and no legitimate full-text route was found, so a citation would rest on a work nobody has read.
+- Actes officiels: the first report (pp. 107-108) reads « Les deux grandes nécessités de la situation sont : le travail, l'armée »; the « Deuxième rapport » after the decree (pp. 109-110) names the savings banks and the Treasury bills.
+- Bloch 1941: the 1908 dating and the remark on the lost records are on p. 39. Longerich 2019: the fee passage is cited as pp. 20-21, since the page break could not be fixed exactly.
+- Goldscheid 1917: quotations verified in the "Zweite und dritte verbesserte Auflage" (BSB bsb11124275). Brown 1948: pp. 300-316; the editor is no longer named.
+- Galofré-Vilà et al. 2021: the summary follows the Crossref abstract (districts and cities; "localities").
+
+## Revision round 3 (2026-12-09)
+
+- Cited in prose for their well-known content, with no source claims in `claims.yaml`, because no legitimate full-text route was found (standards.md): Modigliani and Miller 1958 (the irrelevance result), Arrow and Lind 1970 (the risk-spreading condition), Meade 1964 (the post-war case for large public holdings of national wealth), Corneo 2017 (doi:10.4159/9780674982550; the proposal of a public shareholder that borrows to buy equity). These are gaps: none of the four was read.
+- Finland is kept in the protocol's European comparison for the First World War and flagged; the result without it is reported beside it (protocol note of 9 December 2026).
+- Actes officiels: the first recital of the 16 March decree is on p. 108, the second recital and the operative text on p. 109.
+- Bibliography style: `chicago-author-date-chapter-pages.csl` is pandoc's default Chicago author-date (18th edition) with one condition removed so that chapter page ranges print.

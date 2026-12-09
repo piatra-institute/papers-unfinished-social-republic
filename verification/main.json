@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "id": "main",
-  "started": "2026-12-09T18:46:52.714659+00:00",
-  "finished": "2026-12-09T18:46:56.235817+00:00",
+  "started": "2026-12-09T20:24:04.000960+00:00",
+  "finished": "2026-12-09T20:24:11.187451+00:00",
   "command": [
     "uv",
     "run",
@@ -28,19 +28,19 @@
     "simulation/data/official_figures.json"
   ],
   "inputs": {
-    "simulation/analysis.py": "34210f471378666d55f2a40396e10fca106848afbebac1f05e08b781ce5ffa2f",
-    "simulation/codes.py": "cd4cffca05af7e1bdcda26e238d3ebd0d249963ed1521ddd27d14d3ccfba452e",
+    "simulation/analysis.py": "7e4c61169605a3672cf4ddf96c552a78bd14a9267bc27d6da8a7232d7b0f05ae",
+    "simulation/codes.py": "c31b36b98d8a79dccd6cd27bcf7bd19b89c42cb6324f27c355189cbb57f78185",
     "simulation/data/bmr_democracy_v4.0.tab": "d9aee971c354e0299c02689c5941c2b9128b78fafc50ea1ffb8961aec16f2ca3",
-    "simulation/data/official_figures.json": "3d4425e92b43ed1c304def2ea834c0c10c0b6a62ba994bdc1864f19d06308958",
+    "simulation/data/official_figures.json": "ad12f234fadc1b626a82170d8988e88823db9452eb65f3e28925c8bb21d1342e",
     "simulation/data/raw/SND1148-001-V1.0.csv": "22c53a6906663fd811bf6bcaf78f3df45fe6ec8fad82c323c49bd80c2af6a564",
     "simulation/fetch_data.py": "ba62ae77b03f5a57278e9368efda01ee2f36081a57c2e3eab199e9662c811049",
     "simulation/model.py": "8ac1bd7eed4621ab3a40dacb1b44c6ad9019d9722ee7e819f54abcc3de5a7768",
     "simulation/pyproject.toml": "3480bd3a1120bd9c51bc34a1a9fd7eccbe5350920b441755a62d52d4b6df19b2",
-    "simulation/run_all.py": "25fd3a345157c5817ac55e85d92fb09d5c20e9bd8faf81157f38868e7f169905",
-    "simulation/test_study.py": "27ace66e53ad81b2801b2a9578bd8a21a5a21764fc1cd8bc8fd73046185bdd68",
+    "simulation/run_all.py": "66dc13867b3e1cffff65c2ae7f5fa0c93c69b995e38dcd2fa87b31381b586aa7",
+    "simulation/test_study.py": "995bf0cb11bb2d8590f0136f844fd8ae039cec5abe46c5266ff49ae17d3d5721",
     "simulation/uv.lock": "055b6a8ecc6bcc8b5fd7213c9ea148e005f0843a5742eaf4ffac19703ecbb880"
   },
   "artifacts": {
-    "simulation/output/results.json": "fb0fde8a7039af071d8b2d7cc0cbba3f9f66c6281aaafbb7b4ddeb90887e9b6d"
+    "simulation/output/results.json": "ff7d06b47e5d10146a23e4f8b1a5c68b9f5998d9cc546a1d36685f951ca30557"
   }
 }

@@ -59,6 +59,11 @@ def official() -> dict:
             "transfer_over_soe_profit": cn["state_capital_transfer_to_general_budget_rmb_billion"] / (1000 * cn["soe_total_profit_rmb_trillion"]),
             "transfer_share_of_general_budget_revenue": cn["state_capital_transfer_to_general_budget_rmb_billion"] / (1000 * cn["general_public_budget_revenue_rmb_trillion"]),
             "taxes_payable_over_state_capital_revenue": (1000 * cn["soe_taxes_payable_rmb_trillion"]) / cn["state_capital_budget_revenue_rmb_billion"],
+            # owner's share: profit remittances plus dividends; asset sales and other revenue excluded
+            "owner_share_rmb_billion": cn["state_capital_revenue_components_rmb_billion"]["profit_income"] + cn["state_capital_revenue_components_rmb_billion"]["dividend_income"],
+            "owner_share_over_soe_profit": (cn["state_capital_revenue_components_rmb_billion"]["profit_income"] + cn["state_capital_revenue_components_rmb_billion"]["dividend_income"]) / (1000 * cn["soe_total_profit_rmb_trillion"]),
+            "taxes_payable_over_owner_share": (1000 * cn["soe_taxes_payable_rmb_trillion"]) / (cn["state_capital_revenue_components_rmb_billion"]["profit_income"] + cn["state_capital_revenue_components_rmb_billion"]["dividend_income"]),
+            "asset_sales_share_of_state_capital_revenue": cn["state_capital_revenue_components_rmb_billion"]["property_rights_transfer"] / cn["state_capital_budget_revenue_rmb_billion"],
         },
     }
     out["endowment"] = {
@@ -81,11 +86,12 @@ def figure(curve, a, b) -> None:
     p.set_xlabel("profit margin (% of sales)")
     p.set_ylabel("per 100 of sales")
     p.set_title("(a) Claims on one firm")
-    p.legend(fontsize=15, frameon=False)
+    p.set_ylim(0, 60)  # headroom so the legend clears the dashed profit line
+    p.legend(fontsize=15, frameon=False, loc="upper left")
 
     p = ax[0, 1]
     vals = sorted(float(v) for v in a["alternatives"]["p_greater_values"])
-    p.hist(vals, bins=20, color="#1f4e79")
+    p.hist(vals, bins=[i / 20 for i in range(21)], color="#1f4e79", edgecolor="white")  # a bin edge at 0.05
     p.axvline(0.05, color="#c0504d", ls="--", lw=2)
     p.set_xlabel("one-sided Fisher p\n(defeated 1848, breakdown)")
     p.set_ylabel("codings")

@@ -50,3 +50,10 @@ Findings, tiered by source proximity (T1 primary, T2 authoritative secondary, T3
 - [T1] China: MOF SOE performance 2025; national state capital operating revenue and expenditure final accounts 2025; budget execution report summary, March 2026.
 - [T1] Banca d'Italia history page on IMI and IRI; Eskom AFS 2025.
 - [T4] The seed's chat and draft: leads only; its tax-share table could not be traced and is not used.
+
+## Added in revision (2026-12-09)
+
+- [T1] Finance minister's report of 16 March 1848 (Actes officiels, pp. 107-108): "deux grandes nécessités de la situation : le travail, l'armée"; the 250-million loan not subscribed; the floating debt (savings banks, Treasury bills) the source of the Treasury's difficulties; an income tax set aside because its rolls needed three or four months. Decree recitals (pp. 108-109): aid to work, industry and commerce; reorganisation of the army.
+- [T2] Renard 1905, pp. 369-370: expected yield 190 million francs, calculated at 160 million; rural discontent; "s'il sauva les finances de la République, il contribua certainement à tuer la République". [T2, identity] Gossez 1953, the study of the resistance to the tax.
+- [T1, recorded run] Pre-1914 democratic legacy (at least 10 BMR democracy years in 1880-1913, capital-city rule): 1 of 10 legacy states broke down against 10 of 13 others; all 5 S states are legacy states; exact stratified tests leave no S or R effect within strata. Within Europe, the war-time tax-share excess over neutrals is 1.30 points for WWI (p = 0.43) and 5.83 for WWII (p = 0.097).
+- [T2] Cornell, Møller and Skaaning 2020 (abstract): democratic legacies and associational strength decide interwar survival. Ertman 1998 (abstract): parties shaping associational life.

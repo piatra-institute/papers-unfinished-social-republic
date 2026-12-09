@@ -76,3 +76,17 @@ WINDOWS = {
     "ww2": {"in_war": (1938, 1944), "pre": (1934, 1938), "post": (1947, 1951)},
 }
 MIN_YEARS_IN_WINDOW = 3
+
+# Addendum after review (protocol.md): pre-1914 democratic legacy, capital-city rule, BMR names.
+LEGACY_YEARS = (1880, 1913)
+LEGACY_MIN_DEMOCRACY_YEARS = 10
+LEGACY_POLITY = {
+    "ALBANIA": None,  # Ottoman Empire: no European BMR record
+    "CZECHOSLOVAKIA": "AUSTRIA", "POLAND": "RUSSIA", "ESTONIA": "RUSSIA", "LATVIA": "RUSSIA",
+    "LITHUANIA": "RUSSIA", "FINLAND": "RUSSIA", "USSR": "RUSSIA", "YUGOSLAVIA": "SERBIA",
+    "IRELAND": "UNITED KINGDOM",
+}
+EUROPE_AB = {
+    "Austria", "Belgium", "Denmark", "Finland", "France", "Germany", "Ireland", "Italy", "Netherlands",
+    "Norway", "Portugal", "Spain", "Sweden", "Switzerland", "United Kingdom",
+}

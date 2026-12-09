@@ -2,6 +2,36 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-12-09 · revision round 3
+
+Scope: closure review of round 2 (NP1-NP5, F16, N6, four visual notes).
+Changes:
+  - Manuscript: four prose citations restored or added without claims; NP2 narrowed; Finland flagged with a without-Finland result; decree locator pp. 108-109; "Figure 1" reference; table widths; availability sentence reworded; `csl` set in the front matter.
+  - Simulation: European comparison without Finland added to check_b; protocol note; recorded run `main` re-run.
+Verification:
+  - numeral audit: 0 unbound; claims, standards, refs --verify and check: no FAIL
+
+## 2026-12-09 · revision round 2
+
+Scope: closure review of round 1 (N1-N6, F3, F16, seven identity-only source claims, three visual notes).
+Changes:
+  - Manuscript: legacy check narrowed and disclosed as not blind; abstract limit restored; minister's reports separated; "Three quantitative studies"; Galofré-Vilà and Cornell et al. summaries narrowed; six unread works removed with their claims; in-text citations for Brown and Gossez; repository sentence reordered.
+  - References: six removed, four amended (Goldscheid edition, Brown pages, Luebbert and Musacchio subtitles).
+  - Simulation: figure legend position only; recorded run `main` re-run.
+Verification:
+  - numeral audit: 0 unbound; claims, standards, refs --verify and check: no FAIL
+
+## 2026-12-09 · revision round 1
+
+Scope: answer the 19 findings of the referee report (7 major, 12 minor).
+Changes:
+  - Manuscript: France section (constitution reading, 45-centime context), Revolution section (Sonderweg, Ertman, Cornell et al., pairwise contrasts, power, legacy test), Care (Binion), wars (operationalisation, European neutrals, coverage, Portugal 1935), model (Lucas), investor states (illustrations, China owner's share, Eskom group profit), verdicts, abstract; seed paragraph removed.
+  - Simulation: protocol addendum written before the new checks; legacy loader, exact stratified test and exact power in analysis.py; Portugal 1935 zero treated as missing; European comparison; China revenue components in official_figures.json; figure panel (b) with a bin edge at 0.05; 2 new tests (9 pass). Recorded run `main` re-run.
+  - References: 8 added, each checked in Crossref or OpenLibrary.
+Verification:
+  - numeral audit: 0 unbound; claims: no FAIL
+  - build, standards, refs --verify and check: see the revision report fix-round1.json
+
 ## 2026-12-09 · first version
 
 Scope: research, simulation, draft and checks for v1.

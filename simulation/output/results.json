@@ -767,6 +767,59 @@
             "value": 0.0
           }
         }
+      },
+      "R_vs_S": {
+        "table": [
+          [
+            3,
+            2
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "p_greater": {
+          "exact": "1/12",
+          "value": 0.08333333333333333
+        },
+        "p_less": {
+          "exact": "1/1",
+          "value": 1.0
+        },
+        "p_two_sided": {
+          "exact": "1/6",
+          "value": 0.16666666666666666
+        },
+        "odds_ratio": null
+      },
+      "R_vs_N": {
+        "table": [
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "p_greater": {
+          "exact": "99/136",
+          "value": 0.7279411764705882
+        },
+        "p_less": {
+          "exact": "23/34",
+          "value": 0.6764705882352942
+        },
+        "p_two_sided": {
+          "exact": "1/1",
+          "value": 1.0
+        },
+        "odds_ratio": {
+          "exact": "15/16",
+          "value": 0.9375
+        }
       }
     },
     "by_code": {
@@ -1411,6 +1464,194 @@
         "value": 0.3707093821510298
       },
       "S_breakdown_codings_p_two_sided_below_005": 32
+    },
+    "power_R_one_sided": {
+      "n_R": 5,
+      "n_rest": 18,
+      "rest_breakdown_rate": {
+        "exact": "4/9",
+        "value": 0.4444444444444444
+      },
+      "true_R_rate_0.8": {
+        "exact": "32219291760100000/150094635296999121",
+        "value": 0.21465984907685884
+      },
+      "true_R_rate_1": {
+        "exact": "89545601494140625/150094635296999121",
+        "value": 0.5965942841125044
+      }
+    },
+    "legacy": {
+      "years": [
+        1880,
+        1913
+      ],
+      "min_democracy_years": 10,
+      "democracy_years_by_unit": {
+        "ALBANIA": 0,
+        "AUSTRIA": 0,
+        "BELGIUM": 20,
+        "BULGARIA": 0,
+        "CZECHOSLOVAKIA": 0,
+        "DENMARK": 13,
+        "ESTONIA": 0,
+        "FINLAND": 0,
+        "FRANCE": 34,
+        "GERMANY": 0,
+        "GREECE": 34,
+        "HUNGARY": 0,
+        "IRELAND": 29,
+        "ITALY": 0,
+        "LATVIA": 0,
+        "LITHUANIA": 0,
+        "LUXEMBOURG": 24,
+        "NETHERLANDS": 17,
+        "NORWAY": 14,
+        "POLAND": 0,
+        "PORTUGAL": 3,
+        "ROMANIA": 0,
+        "SPAIN": 0,
+        "SWEDEN": 3,
+        "SWITZERLAND": 34,
+        "UNITED KINGDOM": 29,
+        "USSR": 0,
+        "YUGOSLAVIA": 0
+      },
+      "legacy_units_in_risk_set": [
+        "BELGIUM",
+        "DENMARK",
+        "FRANCE",
+        "GREECE",
+        "IRELAND",
+        "LUXEMBOURG",
+        "NETHERLANDS",
+        "NORWAY",
+        "SWITZERLAND",
+        "UNITED KINGDOM"
+      ],
+      "legacy": {
+        "n": 10,
+        "breakdowns": 1,
+        "breakdown_units": [
+          "GREECE"
+        ]
+      },
+      "no_legacy": {
+        "n": 13,
+        "breakdowns": 10
+      },
+      "legacy_test": {
+        "table": [
+          [
+            1,
+            9
+          ],
+          [
+            10,
+            3
+          ]
+        ],
+        "p_greater": {
+          "exact": "52000/52003",
+          "value": 0.999942311020518
+        },
+        "p_less": {
+          "exact": "113/52003",
+          "value": 0.002172951560486895
+        },
+        "p_two_sided": {
+          "exact": "41/14858",
+          "value": 0.0027594561852200836
+        },
+        "odds_ratio": {
+          "exact": "1/30",
+          "value": 0.03333333333333333
+        }
+      },
+      "S_within_legacy_primary": {
+        "observed": 0,
+        "expected": {
+          "exact": "1/2",
+          "value": 0.5
+        },
+        "p_greater": {
+          "exact": "1/1",
+          "value": 1.0
+        },
+        "p_less": {
+          "exact": "1/2",
+          "value": 0.5
+        },
+        "p_two_sided": {
+          "exact": "1/1",
+          "value": 1.0
+        }
+      },
+      "S_strata_primary": [
+        [
+          10,
+          5,
+          1,
+          0
+        ],
+        [
+          13,
+          0,
+          10,
+          0
+        ]
+      ],
+      "R_within_legacy_primary": {
+        "observed": 3,
+        "expected": {
+          "exact": "413/130",
+          "value": 3.1769230769230767
+        },
+        "p_greater": {
+          "exact": "1167/1430",
+          "value": 0.8160839160839161
+        },
+        "p_less": {
+          "exact": "469/715",
+          "value": 0.6559440559440559
+        },
+        "p_two_sided": {
+          "exact": "1/1",
+          "value": 1.0
+        }
+      },
+      "R_strata_primary": [
+        [
+          10,
+          1,
+          1,
+          0
+        ],
+        [
+          13,
+          4,
+          10,
+          3
+        ]
+      ],
+      "S_stratified_p_two_sided_min": {
+        "exact": "2/5",
+        "value": 0.4
+      },
+      "S_stratified_p_two_sided_max": {
+        "exact": "1/1",
+        "value": 1.0
+      },
+      "S_stratified_codings_below_005": 0,
+      "R_stratified_p_greater_min": {
+        "exact": "125/286",
+        "value": 0.4370629370629371
+      },
+      "R_stratified_p_greater_max": {
+        "exact": "63/65",
+        "value": 0.9692307692307692
+      },
+      "R_stratified_codings_below_005": 0
     }
   },
   "check_b": {
@@ -1745,6 +1986,40 @@
         }
       },
       "summary": {
+        "in_war_change_europe": {
+          "comparison_n": 6,
+          "comparison_rises": 4,
+          "comparison_mean_change": 1.8773362789705381,
+          "comparison_countries": [
+            "Denmark",
+            "Finland",
+            "Netherlands",
+            "Norway",
+            "Spain",
+            "Sweden"
+          ],
+          "permutation": {
+            "difference": 0.12761552949774546,
+            "p_two_sided": {
+              "exact": "31/33",
+              "value": 0.9393939393939394
+            },
+            "splits": 1716
+          }
+        },
+        "in_war_change_europe_sovereign": {
+          "comparison_n": 5,
+          "comparison_rises": 4,
+          "comparison_mean_change": 2.7745635216420874,
+          "permutation": {
+            "difference": -0.7696117131738038,
+            "p_two_sided": {
+              "exact": "131/198",
+              "value": 0.6616161616161617
+            },
+            "splits": 792
+          }
+        },
         "in_war_change": {
           "belligerent_n": 7,
           "belligerent_rises": 6,
@@ -1789,6 +2064,40 @@
               "value": 0.10492306970635144
             },
             "splits": 170544
+          }
+        },
+        "displacement_europe": {
+          "comparison_n": 6,
+          "comparison_rises": 6,
+          "comparison_mean_change": 2.4203701566199487,
+          "comparison_countries": [
+            "Denmark",
+            "Finland",
+            "Netherlands",
+            "Norway",
+            "Spain",
+            "Sweden"
+          ],
+          "permutation": {
+            "difference": 1.2989675786556902,
+            "p_two_sided": {
+              "exact": "2141/5005",
+              "value": 0.4277722277722278
+            },
+            "splits": 5005
+          }
+        },
+        "displacement_europe_sovereign": {
+          "comparison_n": 5,
+          "comparison_rises": 5,
+          "comparison_mean_change": 2.2088881576705006,
+          "permutation": {
+            "difference": 1.5104495776051383,
+            "p_two_sided": {
+              "exact": "107/286",
+              "value": 0.3741258741258741
+            },
+            "splits": 2002
           }
         },
         "displacement": {
@@ -2060,9 +2369,9 @@
           "in_war_start": 8.782673000643275,
           "in_war_end": 8.651766374797178,
           "in_war_change": -0.13090662584609625,
-          "pre_mean": 7.043276627483351,
+          "pre_mean": 8.804095784354189,
           "post_mean": 8.554036292338187,
-          "displacement": 1.5107596648548363
+          "displacement": -0.25005949201600153
         },
         "Spain": {
           "group": "comparison",
@@ -2129,6 +2438,38 @@
         }
       },
       "summary": {
+        "in_war_change_europe": {
+          "comparison_n": 4,
+          "comparison_rises": 2,
+          "comparison_mean_change": 1.347796026149584,
+          "comparison_countries": [
+            "Ireland",
+            "Portugal",
+            "Sweden",
+            "Switzerland"
+          ],
+          "permutation": {
+            "difference": 6.700285296747333,
+            "p_two_sided": {
+              "exact": "18/77",
+              "value": 0.23376623376623376
+            },
+            "splits": 1001
+          }
+        },
+        "in_war_change_europe_sovereign": {
+          "comparison_n": 4,
+          "comparison_rises": 2,
+          "comparison_mean_change": 1.347796026149584,
+          "permutation": {
+            "difference": 6.700285296747333,
+            "p_two_sided": {
+              "exact": "18/77",
+              "value": 0.23376623376623376
+            },
+            "splits": 1001
+          }
+        },
         "in_war_change": {
           "belligerent_n": 10,
           "belligerent_rises": 8,
@@ -2176,6 +2517,38 @@
             "splits": 1144066
           }
         },
+        "displacement_europe": {
+          "comparison_n": 4,
+          "comparison_rises": 3,
+          "comparison_mean_change": 2.822429828667117,
+          "comparison_countries": [
+            "Ireland",
+            "Portugal",
+            "Sweden",
+            "Switzerland"
+          ],
+          "permutation": {
+            "difference": 5.833392604602253,
+            "p_two_sided": {
+              "exact": "33/340",
+              "value": 0.09705882352941177
+            },
+            "splits": 2380
+          }
+        },
+        "displacement_europe_sovereign": {
+          "comparison_n": 4,
+          "comparison_rises": 3,
+          "comparison_mean_change": 2.822429828667117,
+          "permutation": {
+            "difference": 5.833392604602253,
+            "p_two_sided": {
+              "exact": "33/340",
+              "value": 0.09705882352941177
+            },
+            "splits": 2380
+          }
+        },
         "displacement": {
           "belligerent_n": 13,
           "belligerent_rises": 11,
@@ -2185,8 +2558,8 @@
           },
           "belligerent_mean_change": 8.65582243326937,
           "comparison_n": 12,
-          "comparison_rises": 11,
-          "comparison_mean_change": 2.0765076119937436,
+          "comparison_rises": 10,
+          "comparison_mean_change": 1.929772682254507,
           "belligerent_countries": [
             "Australia",
             "Belgium",
@@ -2217,10 +2590,10 @@
             "Venezuela"
           ],
           "permutation": {
-            "difference": 6.579314821275625,
+            "difference": 6.7260497510148625,
             "p_two_sided": {
-              "exact": "11329/5200300",
-              "value": 0.0021785281618368173
+              "exact": "9893/5200300",
+              "value": 0.0019023902467165356
             },
             "splits": 5200300
           }
@@ -2381,7 +2754,11 @@
       "state_capital_revenue_over_soe_profit": 0.21164646302051732,
       "transfer_over_soe_profit": 0.13998910365151496,
       "transfer_share_of_general_budget_revenue": 0.02616507273859024,
-      "taxes_payable_over_state_capital_revenue": 6.878097067884803
+      "taxes_payable_over_state_capital_revenue": 6.878097067884803,
+      "owner_share_rmb_billion": 664.224,
+      "owner_share_over_soe_profit": 0.16449127673010489,
+      "taxes_payable_over_owner_share": 8.849860890302066,
+      "asset_sales_share_of_state_capital_revenue": 0.11523929986813146
     },
     "endowment": {
       "assets_for_30pct_at_3pct": 10.0,

@@ -40,3 +40,16 @@ def test_worked_example():
 
 def test_endowment():
     assert model.endowment_assets_needed(F(30, 100), F(3, 100)) == 10
+
+
+def test_stratified_single_stratum_matches_fisher():
+    # one stratum: the conditional test is Fisher's test
+    f = analysis.fisher_exact(3, 2, 8, 10)
+    s = analysis.stratified_exact([(23, 5, 11, 3)])
+    assert s["p_greater"] == f["p_greater"] and s["p_less"] == f["p_less"]
+
+
+def test_power_bounds():
+    from fractions import Fraction as F
+    assert analysis.fisher_power(5, 18, F(4, 9), F(4, 9)) <= F(5, 100)
+    assert analysis.fisher_power(5, 18, F(1), F(4, 9)) > analysis.fisher_power(5, 18, F(4, 5), F(4, 9))

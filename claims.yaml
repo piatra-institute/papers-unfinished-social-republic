@@ -4,11 +4,11 @@ reviewed_manuscript_sha256: null
 claims:
 - id: abstract
   kind: interpretation
-  passage: 'A thesis about the long nineteenth century holds that the tax-financed state became impossible around 1848, that the defeat of that year''s social revolution produced fascism, that the world wars paid the resulting debt, and that owning firms beats taxing them. We test five separate propositions. The French texts of 1848 show a republic that raised direct taxes by 45% and wrote taxation into its constitution, guaranteeing property and public debt without condition and assistance only within its resources: a ranking of claims, not an impossibility. In a recorded check with coding rules fixed before loading the outcome data, interwar democratic breakdown struck 3 of 5 European states whose 1848 revolution was defeated and 8 of 13 with no 1848 episode (one-sided Fisher $p = 0.455$; from 0.024 to 0.944 across all 128 alternative codings). Klara Hitler received surgery and medical care in 1907; the counterfactual about her son is untestable. Central tax shares of GDP rose across the First World War in all 9 belligerents with data, and across the Second in 11 of 13. An exact accounting decomposition shows that a stake bought at a fair price adds no expected fiscal capacity; ownership adds capacity through acquisition below value, cheaper risk-bearing or control, and Singapore, Norway and China all tax as well as own. The main limit is the coarse 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades.'
+  passage: 'A composite thesis holds that the tax-financed state became impossible around 1848, that the defeat of that year''s social revolution produced fascism, that the world wars paid the resulting debt, and that owning firms beats taxing them. We test five propositions. The French republic of 1848 raised direct taxes by 45% to meet a Treasury crisis, at a political cost; its constitution guaranteed property and public debt without condition, but work only within the republic''s resources and relief only where the family failed: a ranking of claims, not an impossibility. Under a coding fixed in advance, interwar democratic breakdown struck 3 of 5 European states whose 1848 revolution was defeated and 8 of 13 with no 1848 episode (one-sided Fisher $p = 0.455$). States whose 1848 reforms lasted all survived, but all had a pre-1914 democratic legacy, and a check run after review cannot separate the two. Klara Hitler received surgery and medical care in 1907; the counterfactual about her son is untestable. Central tax shares of GDP rose across the First World War in all 9 belligerents with data, but also in all 6 European non-belligerents with data: the wars did not shrink the tax state. A fairly priced stake adds no expected fiscal capacity; gains come from acquisition below value, cheaper risk-bearing or control, and Singapore, Norway and China tax as well as own. The main limit is the 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades.'
   rationale: Summary of results that are bound individually below and in the body.
 - id: abstract-45
   kind: source
-  passage: The French texts of 1848 show a republic that raised direct taxes by 45%
+  passage: The French republic of 1848 raised direct taxes by 45%
   evidence:
     citation_id: actes1848
     locator: p. 109
@@ -66,7 +66,7 @@ claims:
     conditions: primary coding; N states in the risk set
 - id: abs-p
   kind: computation
-  passage: (one-sided Fisher $p = 0.455$; from 0.024 to 0.944 across all 128 alternative codings)
+  passage: (one-sided Fisher $p = 0.455$)
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -76,81 +76,9 @@ claims:
     decimals: 3
     units: p-value
     conditions: one-sided Fisher exact test, R against S and N, breakdown; exact value 1392/3059
-- id: abs-pmin
-  kind: computation
-  passage: (one-sided Fisher $p = 0.455$; from 0.024 to 0.944 across all 128 alternative codings)
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_a/alternatives/R_breakdown_p_greater_min/value
-    reported: '0.024'
-    scale: 1
-    decimals: 3
-    units: p-value
-    conditions: minimum over the 128 codings; exact value 178/7429
-- id: abs-pmax
-  kind: computation
-  passage: (one-sided Fisher $p = 0.455$; from 0.024 to 0.944 across all 128 alternative codings)
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_a/alternatives/R_breakdown_p_greater_max/value
-    reported: '0.944'
-    scale: 1
-    decimals: 3
-    units: p-value
-    conditions: maximum over the 128 codings; exact value 152/161
-- id: abs-ncod
-  kind: computation
-  passage: (one-sided Fisher $p = 0.455$; from 0.024 to 0.944 across all 128 alternative codings)
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_a/alternatives/n_codings
-    reported: '128'
-    scale: 1
-    decimals: 0
-    units: codings
-    conditions: all combinations of the seven alternative codes
-- id: abs-ww1-n
-  kind: computation
-  passage: Central tax shares of GDP rose across the First World War in all 9 belligerents with data, and across the Second in 11 of 13
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_b/ww1/summary/displacement/belligerent_rises
-    reported: '9'
-    scale: 1
-    decimals: 0
-    units: countries
-    conditions: WWI belligerents whose 1920-24 mean exceeds the 1909-13 mean; equals belligerent_n (9)
-- id: abs-ww2-r
-  kind: computation
-  passage: Central tax shares of GDP rose across the First World War in all 9 belligerents with data, and across the Second in 11 of 13
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_b/ww2/summary/displacement/belligerent_rises
-    reported: '11'
-    scale: 1
-    decimals: 0
-    units: countries
-    conditions: WWII belligerents whose 1947-51 mean exceeds the 1934-38 mean
-- id: abs-ww2-n
-  kind: computation
-  passage: Central tax shares of GDP rose across the First World War in all 9 belligerents with data, and across the Second in 11 of 13
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /check_b/ww2/summary/displacement/belligerent_n
-    reported: '13'
-    scale: 1
-    decimals: 0
-    units: countries
-    conditions: WWII belligerents with data in both windows
 - id: abs-23
   kind: computation
-  passage: 'the coarse 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades.'
+  passage: 'The main limit is the 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades.'
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -160,10 +88,56 @@ claims:
     decimals: 0
     units: states
     conditions: states democratic in at least one year 1919-1938
+- id: abs-limit
+  kind: interpretation
+  passage: 'The main limit is the 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades.'
+  rationale: Limit statement; 'seven decades' is the span from 1848 to the interwar breakdowns of the 1920s and 1930s.
+- id: abs-ww1-n
+  kind: computation
+  passage: Central tax shares of GDP rose across the First World War in all 9 belligerents with data, but also in all 6 European non-belligerents
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement/belligerent_rises
+    reported: '9'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: WWI belligerents whose 1920-24 mean exceeds the 1909-13 mean; equals belligerent_n (9)
+- id: abs-ww1-eu
+  kind: computation
+  passage: Central tax shares of GDP rose across the First World War in all 9 belligerents with data, but also in all 6 European non-belligerents
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe/comparison_rises
+    reported: '6'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: European comparison countries that rose; equals comparison_n (6)
 - id: thesis
   kind: interpretation
-  passage: 'A thesis about the long nineteenth century connects several claims. Around 1848, a state financed by taxing private wealth became impossible. The European revolutions of that year failed to found a social state, and fascism, Nazism included, was the delayed consequence. The world wars of 1914 to 1945 were the price paid for forcing the impossible arrangement on reality. A state that owns and runs enterprises can do what a state that taxes them cannot. An individual case is offered as an illustration: had a social state existed, Klara Hitler would have received proper care in 1907 and her son would not have become what he became.'
-  rationale: Restatement of the owner's thesis under test, as recorded in brief.md; dates are those the thesis names.
+  passage: 'The thesis tested here is a composite of several claims. Around 1848, a state financed by taxing private wealth became impossible. The European revolutions of that year failed to found a social state, and fascism, Nazism included, was the delayed consequence. The world wars of 1914 to 1945 were the price paid for forcing the impossible arrangement on reality. A state that owns and runs enterprises can do what a state that taxes them cannot. An individual case is offered as an illustration: had a social state existed, Klara Hitler would have received proper care in 1907 and her son would not have become what he became. Two parts have scholarly versions. The claim that a failed revolution of 1848 set Germany on a path to Nazism is the Sonderweg thesis, which @blackbourn1984peculiarities criticised by denying that a missing bourgeois revolution explains the German road to 1933. The claim that the contradictions of the nineteenth-century liberal settlement issued in fascism and world war is close to @polanyi1944great, who traced both to the collapse of the self-regulating market and the international order built on it.'
+  rationale: Restatement of the composite thesis under test, as recorded in brief.md; dates are those the thesis names.
+- id: thesis-be
+  kind: source
+  passage: The claim that a failed revolution of 1848 set Germany on a path to Nazism is the Sonderweg thesis, which @blackbourn1984peculiarities criticised by denying that a missing bourgeois revolution explains the German road to 1933.
+  evidence:
+    citation_id: blackbourn1984peculiarities
+    locator: book
+    depth: identity
+    verified: false
+    verification_note: OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.
+- id: thesis-pol
+  kind: source
+  passage: The claim that the contradictions of the nineteenth-century liberal settlement issued in fascism and world war is close to @polanyi1944great, who traced both to the collapse of the self-regulating market and the international order built on it.
+  evidence:
+    citation_id: polanyi1944great
+    locator: book
+    depth: identity
+    verified: false
+    verification_note: OpenLibrary record; summary of the book's well-known argument; not inspected.
 - id: props
   kind: definition
   passage: 'These claims differ in kind, and each needs its own test. We separate them into five propositions and refer to them by name:'
@@ -194,8 +168,8 @@ claims:
   rationale: Describes the design of the paper.
 - id: contribution
   kind: interpretation
-  passage: The contribution is the separation itself and a test that gives each proposition a verdict. The conceptual pieces are not new. Fiscal sociology since Goldscheid and Schumpeter has asked whether the tax state can carry the obligations placed on it [@goldscheid1917staatssozialismus; @schumpeter1918krise]; comparative historical sociology has explained interwar regimes by class coalitions and elite strategies [@moore1966social; @luebbert1991liberalism; @ziblatt2017conservative]; the equivalence between a tax on cash flow and a public equity share goes back to Brown [@brown1948business]. Our search found no study that tests these propositions together, with the 1848 coding fixed in advance and the fiscal comparison stated as identities.
-  rationale: Statement of contribution against the named prior work; the absence refers to our search, described in research.md.
+  passage: The contribution is the separation itself and a test that gives each proposition a verdict. The conceptual pieces are not new. Fiscal sociology since Goldscheid and Schumpeter has asked whether the tax state can carry the obligations placed on it [@goldscheid1917staatssozialismus; @schumpeter1918krise]; comparative historical sociology has explained interwar regimes by class coalitions and elite strategies [@moore1966social; @luebbert1991liberalism; @ziblatt2017conservative]; the equivalence between a tax on cash flow and a public equity share goes back to @brown1948business, discussed below. For the interwar outcomes the closest quantitative work is @cornell2020democratic, who emphasise democratic legacies and the strength of associational life, and @ertman1998democracy, who explains Western European outcomes by the way parties shaped associational life. What the paper adds is a test of each proposition against primary texts and public data, with the 1848 coding fixed in advance, a check of whether that coding adds anything to pre-1914 democratic experience, and the fiscal comparison stated as identities.
+  rationale: Statement of contribution against the named prior work, including the closest quantitative studies of interwar survival.
 - id: fr1
   kind: interpretation
   passage: 'Louis-Philippe abdicated on 24 February 1848 [@potton2011cour, p. 1], and the fall of the French monarchy set off the revolutionary wave across Europe [@weyland2009diffusion]. On 25 February the Provisional Government declared: « Le Gouvernement provisoire de la République française s''engage à garantir l''existence de l''ouvrier par le travail; Il s''engage à garantir du travail à tous les citoyens; Il reconnaît que les ouvriers doivent s''associer entre eux pour jouir du bénéfice légitime de leur travail » [@actes1848, p. 9]. A decree in the same days ordered « l''établissement immédiat d''ateliers nationaux » under the minister of public works [@actes1848, p. 11]. The workshops opened on 6 March in a form unrelated to Louis Blanc''s project of producer cooperatives by trade: in the words of the Cour des comptes'' historical committee, « le gouvernement met en place l''équivalent des « ateliers de charité » de l''Ancien régime », with earthworks paid at two francs a day [@potton2011cour, p. 1]. The report that magistrates of the Cour des comptes delivered on the workshops in 1848, reproduced by Potton, puts the Treasury''s payments to them, women''s workshops and emergency payments after 23 June included, at 14,171,987 francs; the accounts note annexed to it counts 117,310 men enrolled between 9 March and mid-June and gives a total of 14,174,987 francs [@potton2011cour, pp. 8, 17]. The workshops were emergency relief work, so their failure says nothing about the cooperative economy that Blanc proposed and the government did not try.'
@@ -261,11 +235,70 @@ claims:
     quote: le chiffre total des fonds versés par le Trésor aux ateliers nationaux, en y comprenant les ateliers de femmes et les paiements d'urgence effectués depuis le 23 juin, s'est élevé à la somme de 14 171 987 francs
 - id: fr2
   kind: interpretation
-  passage: 'The Provisional Government financed its commitments by taxation. Its decree of 16 March 1848 reads: « Il sera perçu temporairement, et pour l''année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année », with the surcharge on the land tax « à la charge du propriétaire seul » and immediately payable [@actes1848, p. 109]. The text levies 45 centimes on each franc of the existing direct-tax rolls, a surcharge of 45% for one year. Within three weeks of its proclamation, a republic that would make every adult man a voter raised its direct taxes by almost half; the burden fell on every payer of the four direct taxes, the land-tax surcharge on owners alone, while the workshops employed men in Paris. The closure of the workshops was voted on 20 June; on 21 June the Executive Commission announced that workers from outside Paris would be sent back to their communes and the youngest enlisted in the army; the insurrection that began on 23 June was crushed after three days by General Cavaignac; on 3 July the workshops were formally dissolved [@potton2011cour, pp. 1-2]. The official texts of 21 June and 3 July were not accessible to this search, and these events are given as the Cour''s committee reports them.'
-  rationale: The 45% follows from 45 centimes per franc; three weeks is 25 February to 16 March; the absence of the June and July texts is a fact about our search (research.md).
+  passage: 'The Provisional Government turned to taxation because it could not borrow. The finance minister''s report that precedes the decree states that « Les deux grandes nécessités de la situation sont : le travail, l''armée », that the floating debt « crée tous nos embarras financiers » and that « L''emprunt de 250 millions ne se couvre pas », and concludes that « le Gouvernement provisoire doit demander à l''impôt les ressources dont il a besoin »; an income tax was set aside because its rolls would take three or four months to draw up [@actes1848, pp. 107-108]. The decree''s recitals ask for « de puissants secours » to « travail », « industrie » and « commerce » and the reorganisation of « les forces militaires de la République », and its text reads: « Il sera perçu temporairement, et pour l''année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année », with the surcharge on the land tax « à la charge du propriétaire seul » and immediately payable [@actes1848, pp. 108-109]. A second report, printed after the decree, names the savings banks and the Treasury bills as the parts of the floating debt that weighed most on the Treasury [@actes1848, pp. 109-110]. The text levies 45 centimes on each franc of the existing direct-tax rolls, a surcharge of 45% for one year. According to @renard1905republique [pp. 369-370], the surcharge was expected to yield 190 million francs, reduced to 160 million when the minister promised that collectors would spare the poorest; it raised « de graves mécontentements » in the countryside, and « s''il sauva les finances de la République, il contribua certainement à tuer la République ». @gossez1953resistance studies the resistance to its collection. The surcharge served the Treasury and the army as much as relief: its expected yield was more than ten times the 14.2 million francs that the workshops cost in all. The closure of the workshops was voted on 20 June; on 21 June the Executive Commission announced that workers from outside Paris would be sent back to their communes and the youngest enlisted in the army; the insurrection that began on 23 June was crushed after three days by General Cavaignac; on 3 July the workshops were formally dissolved [@potton2011cour, pp. 1-2]. The official texts of 21 June and 3 July were not accessible to this search, and these events are given as the Cour''s committee reports them.'
+  rationale: The 45% follows from 45 centimes per franc; 'more than ten times' compares the expected yield of 160 to 190 million with 14.2 million; the absence of the June and July texts is a fact about our search (research.md).
+- id: fr2-report
+  kind: source
+  passage: 'The finance minister''s report that precedes the decree states that « Les deux grandes nécessités de la situation sont : le travail, l''armée », that the floating debt « crée tous nos embarras financiers » and that « L''emprunt de 250 millions ne se couvre pas », and concludes that « le Gouvernement provisoire doit demander à l''impôt les ressources dont il a besoin »; an income tax was set aside because its rolls would take three or four months to draw up [@actes1848, pp. 107-108].'
+  evidence:
+    citation_id: actes1848
+    locator: pp. 107-108
+    depth: fulltext
+    verified: false
+    verification_note: 'Garnier-Pagès''s first report preceding the decree, archive.org OCR of printed pp. 107-108: ''Les deux grandes nécessités de la situation sont : le travail, l''armée''; the floating debt ''crée tous nos embarras financiers''; the 250-million loan; income tax rolls would need three or four months.'
+    quote: le Gouvernement provisoire doit demander à l'impôt les ressources dont il a besoin
+- id: fr2-recitals
+  kind: source
+  passage: 'The decree''s recitals ask for « de puissants secours » to « travail », « industrie » and « commerce » and the reorganisation of « les forces militaires de la République », and its text reads:'
+  evidence:
+    citation_id: actes1848
+    locator: pp. 108-109
+    depth: fulltext
+    verified: false
+    verification_note: Recitals of the decree of 16 March 1848, archive.org OCR.
+    quote: réorganiser les forces militaires de la République
+- id: fr2-report2
+  kind: source
+  passage: A second report, printed after the decree, names the savings banks and the Treasury bills as the parts of the floating debt that weighed most on the Treasury [@actes1848, pp. 109-110].
+  evidence:
+    citation_id: actes1848
+    locator: pp. 109-110
+    depth: fulltext
+    verified: false
+    verification_note: 'Deuxième rapport following the decree of 16 March 1848, archive.org OCR: the savings banks and the Treasury bills (''les caisses d''épargne et les bons de la caisse de service'') as the parts of the floating debt that most burdened the Treasury.'
+    quote: c'étaient les caisses d'épargne et les bons de la caisse de service, les bons royaux
+- id: fr2-renard
+  kind: source
+  passage: According to @renard1905republique [pp. 369-370], the surcharge was expected to yield 190 million francs, reduced to 160 million when the minister promised that collectors would spare the poorest; it raised « de graves mécontentements » in the countryside, and « s'il sauva les finances de la République, il contribua certainement à tuer la République ».
+  evidence:
+    citation_id: renard1905republique
+    locator: pp. 369-370
+    depth: fulltext
+    verified: false
+    verification_note: 'Wikisource transcription of Histoire socialiste vol. IX, djvu pages 381-382 (printed pp. 369-370): expected yield 190 million, calculated at 160 million after the promise to spare the poor; discontent in the countryside.'
+    quote: s'il sauva les finances de la République, il contribua certainement à tuer la République
+- id: fr2-gossez
+  kind: source
+  passage: '@gossez1953resistance studies the resistance to its collection.'
+  evidence:
+    citation_id: gossez1953resistance
+    locator: article
+    depth: identity
+    verified: false
+    verification_note: Crossref record and Persée landing page only; the full text was refused, so the paper cites the study for its subject alone.
+- id: fr2-cost
+  kind: source
+  passage: 'The surcharge served the Treasury and the army as much as relief: its expected yield was more than ten times the 14.2 million francs that the workshops cost in all.'
+  evidence:
+    citation_id: potton2011cour
+    locator: p. 17
+    depth: fulltext
+    verified: false
+    verification_note: 14,174,987 francs, the itemised total in the accounts note, rounded to 14.2 million.
+    quote: 'Total : 14 174 987 francs'
 - id: fr2-45c
   kind: source
-  passage: 'Its decree of 16 March 1848 reads: « Il sera perçu temporairement, et pour l''année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année », with the surcharge on the land tax « à la charge du propriétaire seul » and immediately payable [@actes1848, p. 109]'
+  passage: 'and its text reads: « Il sera perçu temporairement, et pour l''année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année », with the surcharge on the land tax « à la charge du propriétaire seul » and immediately payable [@actes1848, pp. 108-109]'
   evidence:
     citation_id: actes1848
     locator: p. 109
@@ -295,18 +328,18 @@ claims:
     quote: elle est votée le 20 juin. Le 21 juin, la commission exécutive annonce le renvoi des ouvriers non parisiens dans leurs communes
 - id: fr3
   kind: interpretation
-  passage: The Constitution of 4 November 1848 records the settlement that followed [@constitution1848]. Its preamble sets the republic the aim « d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts » (I) and gives it as base « la Famille, le Travail, la Propriété, l'Ordre public » (IV). Citizens must « participer aux charges de l'Etat en proportion de leur fortune ; ils doivent s'assurer, par le travail, des moyens d'existence » (VII). The republic, for its part, « doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler » (VIII). The articles keep the same order of priority. « Toutes les propriétés sont inviolables » (art. 11), with expropriation only against « une juste et préalable indemnité ». « La Constitution garantit aux citoyens la liberté du travail et de l'industrie » (art. 13), and society encourages work through education, credit, voluntary associations and public works « propres à employer les bras inoccupés ». « La dette publique est garantie. - Toute espèce d'engagement pris par l'Etat avec ses créanciers est inviolable » (art. 14). « Tout impôt est établi pour l'utilité commune. - Chacun y contribue en proportion de ses facultés et de sa fortune » (art. 15), no tax may be levied except by law (art. 16), and direct taxes are voted for one year at a time (art. 17). Article 25 gives the vote, « sans condition de cens », to all Frenchmen aged twenty-one.
+  passage: The Constitution of 4 November 1848 records the settlement that followed [@constitution1848]. Its preamble sets the republic two aims in one clause, « d'assurer une répartition de plus en plus équitable des charges et des avantages de la société, d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts » (I), and gives it as base « la Famille, le Travail, la Propriété, l'Ordre public » (IV). Citizens must « participer aux charges de l'Etat en proportion de leur fortune ; ils doivent s'assurer, par le travail, des moyens d'existence » (VII). The republic, for its part, « doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler » (VIII). The articles keep the same order of priority. « Toutes les propriétés sont inviolables » (art. 11), with expropriation only against « une juste et préalable indemnité ». « La Constitution garantit aux citoyens la liberté du travail et de l'industrie » (art. 13), and society encourages work through education, credit, voluntary associations and public works « propres à employer les bras inoccupés », and it « fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir ». « La dette publique est garantie. - Toute espèce d'engagement pris par l'Etat avec ses créanciers est inviolable » (art. 14). « Tout impôt est établi pour l'utilité commune. - Chacun y contribue en proportion de ses facultés et de sa fortune » (art. 15), no tax may be levied except by law (art. 16), and direct taxes are voted for one year at a time (art. 17). Article 25 gives the vote, « sans condition de cens », to all Frenchmen aged twenty-one.
   rationale: Quotations from the constitution with their article numbers; bound to the text below.
 - id: fr3-pre
   kind: source
-  passage: The Constitution of 4 November 1848 records the settlement that followed [@constitution1848]. Its preamble sets the republic the aim « d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts » (I) and gives it as base « la Famille, le Travail, la Propriété, l'Ordre public » (IV). Citizens must « participer aux charges de l'Etat en proportion de leur fortune ; ils doivent s'assurer, par le travail, des moyens d'existence » (VII). The republic, for its part, « doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler » (VIII).
+  passage: The Constitution of 4 November 1848 records the settlement that followed [@constitution1848]. Its preamble sets the republic two aims in one clause, « d'assurer une répartition de plus en plus équitable des charges et des avantages de la société, d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts » (I), and gives it as base « la Famille, le Travail, la Propriété, l'Ordre public » (IV). Citizens must « participer aux charges de l'Etat en proportion de leur fortune ; ils doivent s'assurer, par le travail, des moyens d'existence » (VII). The republic, for its part, « doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler » (VIII).
   evidence:
     citation_id: constitution1848
     locator: Préambule, I, IV, VII and VIII
     depth: fulltext
     verified: false
-    verification_note: Conseil constitutionnel text; that page prints Etat without the accent.
-    quote: elle doit, par une assistance fraternelle, assurer l'existence des citoyens nécessiteux, soit en leur procurant du travail dans les limites de ses ressources
+    verification_note: Conseil constitutionnel text; that page prints Etat without the accent. In VIII the resource limit qualifies the provision of work; relief is owed failing the family.
+    quote: soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler
 - id: fr3-11
   kind: source
   passage: « Toutes les propriétés sont inviolables » (art. 11), with expropriation only against « une juste et préalable indemnité ».
@@ -319,14 +352,14 @@ claims:
     quote: Toutes les propriétés sont inviolables.
 - id: fr3-13
   kind: source
-  passage: « La Constitution garantit aux citoyens la liberté du travail et de l'industrie » (art. 13), and society encourages work through education, credit, voluntary associations and public works « propres à employer les bras inoccupés ».
+  passage: « La Constitution garantit aux citoyens la liberté du travail et de l'industrie » (art. 13), and society encourages work through education, credit, voluntary associations and public works « propres à employer les bras inoccupés », and it « fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir ».
   evidence:
     citation_id: constitution1848
     locator: art. 13
     depth: fulltext
     verified: false
-    verification_note: Article 13 as published by the Conseil constitutionnel.
-    quote: La Constitution garantit aux citoyens la liberté du travail et de l'industrie.
+    verification_note: Article 13 as published by the Conseil constitutionnel, including its final assistance clause.
+    quote: elle fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir
 - id: fr3-14
   kind: source
   passage: « La dette publique est garantie. - Toute espèce d'engagement pris par l'Etat avec ses créanciers est inviolable » (art. 14).
@@ -359,7 +392,7 @@ claims:
     quote: Sont électeurs, sans condition de cens, tous les Français âgés de vingt et un ans
 - id: fr4
   kind: interpretation
-  passage: 'These texts answer *Impossibility* directly. A republic founded on universal male suffrage wrote the tax state into its constitution and had already levied a new direct tax by decree. The tension that the texts record lies elsewhere, in the ranking of claims: property and the state''s creditors are guaranteed without condition, while assistance to the needy is owed within the limits of the republic''s resources, the guaranteed work of February has become the freedom to work, and the preamble promises lower spending and lower taxes. @boscarello2024pacifying attributes the rejection of the broader demands of 1848 for cooperative production and mutual assistance to the reluctance of moderate republicans. The record supports a narrower proposition than impossibility: in 1848 the French state could tax, and chose to rank the claims of owners and creditors above the claims of those without work.'
+  passage: 'These texts answer *Impossibility* directly. A republic founded on universal male suffrage wrote the tax state into its constitution and had already levied a new direct tax by decree. The tension that the texts record lies elsewhere, in the ranking of claims: property and the state''s creditors are guaranteed without condition; work is owed only within the limits of the republic''s resources; relief to those unable to work, and assistance to abandoned children, the infirm and the destitute elderly, is owed where the family cannot provide; the guaranteed work of February has become the freedom to work, and the preamble pairs a fairer sharing of burdens with lower spending and lower taxes. @boscarello2024pacifying attributes the rejection of the broader demands of 1848 for cooperative production and mutual assistance to the reluctance of moderate republicans. The record supports a narrower proposition than impossibility. In 1848 the French state could legally levy a large direct tax at once, and it ranked the claims of owners and creditors above the claims of those without work; levying the tax on every holder of property to meet a Treasury crisis carried a political cost in the countryside, which bears on whether a tax-financed social programme was sustainable, though these sources do not show that it made one impossible.'
   rationale: Verdict drawn from the texts bound above.
 - id: fr4-bosc
   kind: source
@@ -372,7 +405,7 @@ claims:
     verification_note: 'Crossref abstract read: the article attributes the rejection of broader demands to moderate republicans.'
 - id: de
   kind: interpretation
-  passage: 'The Frankfurt National Assembly enacted the Basic Rights of the German People by the imperial law of 27 December 1848 and incorporated them as the sixth section of the constitution of 28 March 1849. The constitution placed citizens on an equal footing ("Die Deutschen sind vor dem Gesetze gleich", § 137), guaranteed property in the words "Das Eigenthum ist unverletzlich. Eine Enteignung kann nur aus Rücksichten des gemeinen Besten, nur auf Grund eines Gesetzes und gegen gerechte Entschädigung vorgenommen werden" (§ 164), and ended personal subjection: "Jeder Unterthänigkeits- und Hörigkeitsverband hört für immer auf" [@frankfurt1849verfassung, § 166]. Personal seigneurial dues were abolished without compensation (§ 167), while dues attached to land, tithes included, were made redeemable (§ 168). Its one social provision concerns schooling: elementary schooling without fees, and free instruction in all public institutions for the "Unbemittelten" (§ 157). A search of the constitution and of the Basic Rights for work, assistance and the poor found no right to work and no right to assistance. The electoral law of 12 April 1849 gave the vote to every "unbescholtene Deutsche, welcher das fünfundzwanzigste Lebensjahr zurückgelegt hat" (§ 1), and excluded "Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen oder im letzten der Wahl vorhergegangenen Jahre bezogen haben" [@frankfurt1849wahlgesetz, § 2, no. 3]. Under the Frankfurt franchise, receiving public assistance cost a man his vote. The constitution never took effect: the King of Prussia refused the imperial crown and the Assembly''s remnant was dispersed in 1849 [@sperber2005european].'
+  passage: 'The Frankfurt National Assembly enacted the Basic Rights of the German People by the imperial law of 27 December 1848 and incorporated them as the sixth section of the constitution of 28 March 1849. The constitution placed citizens on an equal footing ("Die Deutschen sind vor dem Gesetze gleich", § 137), guaranteed property in the words "Das Eigenthum ist unverletzlich. Eine Enteignung kann nur aus Rücksichten des gemeinen Besten, nur auf Grund eines Gesetzes und gegen gerechte Entschädigung vorgenommen werden" (§ 164), and ended personal subjection: "Jeder Unterthänigkeits- und Hörigkeitsverband hört für immer auf" [@frankfurt1849verfassung, § 166]. Personal seigneurial dues were abolished without compensation (§ 167), while dues attached to land, tithes included, were made redeemable (§ 168). Its one social provision concerns schooling: elementary schooling without fees, and free instruction in all public institutions for the "Unbemittelten" (§ 157). A search of the constitution and of the Basic Rights for work, assistance and the poor found no right to work and no right to assistance. The electoral law of 12 April 1849 gave the vote to every "unbescholtene Deutsche, welcher das fünfundzwanzigste Lebensjahr zurückgelegt hat" (§ 1), and excluded "Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen oder im letzten der Wahl vorhergegangenen Jahre bezogen haben" [@frankfurt1849wahlgesetz, § 2, no. 3]. Under the Frankfurt franchise, receiving public assistance cost a man his vote.'
   rationale: Quotations from the constitution and electoral law with section numbers; bound below.
 - id: de-dates
   kind: source
@@ -414,18 +447,9 @@ claims:
     verified: false
     verification_note: Read in the Hessian reprint; dated Frankfurt, 12 April 1849.
     quote: Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen
-- id: de-end
-  kind: source
-  passage: 'The constitution never took effect: the King of Prussia refused the imperial crown and the Assembly''s remnant was dispersed in 1849 [@sperber2005european].'
-  evidence:
-    citation_id: sperber2005european
-    locator: whole work
-    depth: identity
-    verified: false
-    verification_note: Standard chronology; not checked against a page of the book.
 - id: at
   kind: interpretation
-  passage: 'The Austrian constituent Reichstag produced the most durable law of the revolution. Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [@austria1848aufhebung, § 4]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8). The Reichstag was dissolved in March 1849 and the constitutional order of the revolution was withdrawn by 1851, but the abolition of subjection stood. The revolution was defeated as a political project and lasted as an agrarian settlement, and the settlement was a fiscal operation: the state organised the buying out of seigneurial claims through public funds.'
+  passage: 'The Austrian constituent Reichstag produced the most durable law of the revolution. Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [@austria1848aufhebung, § 4]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8). Whatever became of the revolution as a political project, its agrarian settlement was a fiscal operation: the state organised the buying out of seigneurial claims through public funds.'
   rationale: Quotations from the patent with its paragraph numbers; bound below.
 - id: at-1
   kind: source
@@ -437,15 +461,6 @@ claims:
     verified: false
     verification_note: Galician provincial collection 1848, no. 88, pp. 318-320; the patent numbers its points and refers to them as §.
     quote: Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht.
-- id: at-end
-  kind: source
-  passage: The Reichstag was dissolved in March 1849 and the constitutional order of the revolution was withdrawn by 1851, but the abolition of subjection stood.
-  evidence:
-    citation_id: sperber2005european
-    locator: whole work
-    depth: identity
-    verified: false
-    verification_note: Standard chronology (Kremsier March 1849; withdrawal of the constitution by 1851); the sentence carries no citation and is bound here to the cited survey; not checked against a page.
 - id: ch
   kind: interpretation
   passage: Switzerland is the comparative challenge. After the civil war of 1847 the federal constitution of 12 September 1848 created a federal state that endured. Its text, inspected here in an 1848 print with poor optical character recognition, declares all Swiss equal before the law without subject relations or privileges of place, birth, family or person (Art. 4); grants freedom of settlement to Swiss of the Christian confessions who can support themselves and their families, and allows a settler to be expelled if impoverishment makes him a public burden (Art. 41); and gives the vote for the National Council to every Swiss aged 20 not excluded from active citizenship by cantonal law [@swiss1848bundesverfassung, Art. 63]. Freedom of settlement excluded Jewish Swiss, and proposals for a right to work were rejected in 1894, 1946 and 1947 [@kley2023bundesverfassung]. The Swiss settlement of 1848 was a political success with no social rights. Swiss democracy survived the interwar years, so the absence of a social state in 1848 cannot by itself be the cause that the *Revolution* proposition requires.
@@ -470,11 +485,20 @@ claims:
     verification_note: 'HLS article read: settlement freedom for Christians only; right to work rejected 1894, 1946 and 1947.'
 - id: rev-forms
   kind: definition
-  passage: '*Revolution* has a strong form and a weak form. The strong form says that the defeat of 1848 produced fascism. The weak form says that where the social and political demands of 1848 were defeated, democracy later proved more fragile. Neither form is the same as the claim that interwar fascism had roots in the nineteenth century, which almost every historian accepts in some version.'
+  passage: '*Revolution* has a strong form and a weak form. The strong form says that the defeat of 1848 produced fascism. The weak form says that where the social and political demands of 1848 were defeated, democracy later proved more fragile. The strong form generalises the Sonderweg thesis to Europe, and the critique of @blackbourn1984peculiarities applies to it: the German case does not show that 1848 was the decisive break. Neither form is the same as the looser claim that interwar fascism had roots in the nineteenth century.'
   rationale: Defines the two forms of the proposition.
+- id: rev-be
+  kind: source
+  passage: 'The strong form generalises the Sonderweg thesis to Europe, and the critique of @blackbourn1984peculiarities applies to it: the German case does not show that 1848 was the decisive break.'
+  evidence:
+    citation_id: blackbourn1984peculiarities
+    locator: book
+    depth: identity
+    verified: false
+    verification_note: OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.
 - id: lit
   kind: interpretation
-  passage: 'The comparative literature points to mechanisms that run through the period after 1848 without depending on its outcome. @moore1966social traces dictatorship and democracy to the relation between landed upper classes, peasants and the bourgeoisie in the course of commercialising agriculture. @luebbert1991liberalism explains the interwar regimes of Western Europe by the class alliances available before and after 1914: liberal hegemony before the war in Britain, France and Switzerland, social democracy built on alliances with the family peasantry in Scandinavia and Czechoslovakia, and fascism where the urban middle class joined a peasantry hostile to socialism, as in Spain, Italy and Germany. @ziblatt2017conservative locates the decisive variable in the organisation of conservative parties: where old elites built strong parties they could contain their own radical right. @capoccia2005defending shows that democracies under attack between the wars survived or fell partly through the defensive choices of their political elites. @riley2010civic argues that dense associational life helped fascist movements in Italy, Spain and Romania when it developed before hegemonic political parties.'
+  passage: 'The comparative literature points to mechanisms that run through the period after 1848 without depending on its outcome. @moore1966social traces dictatorship and democracy to the relation between landed upper classes, peasants and the bourgeoisie in the course of commercialising agriculture. @luebbert1991liberalism explains the interwar regimes of Western Europe by the class alliances available before and after 1914: liberal hegemony before the war in Britain, France and Switzerland, social democracy built on alliances with the family peasantry in Scandinavia and Czechoslovakia, and fascism where the urban middle class joined a peasantry hostile to socialism, as in Spain, Italy and Germany. @ziblatt2017conservative locates the decisive variable in the organisation of conservative parties: where old elites built strong parties they could contain their own radical right. @capoccia2005defending shows that democracies under attack between the wars survived or fell partly through the defensive choices of their political elites. @riley2010civic argues that dense associational life helped fascist movements in Italy, Spain and Romania when it developed before hegemonic political parties. @ertman1998democracy explains interwar Western European outcomes by how political parties shaped associational life, and @cornell2020democratic, across Europe, the settler colonies and Latin America, emphasise democratic legacies and the strength of organised civil society and institutionalised parties for the chances of survival, with both rooted in conditions that predated the interwar years.'
   rationale: Summary of prior work; source depth recorded in sources.md.
 - id: lit-luebbert
   kind: source
@@ -485,6 +509,25 @@ claims:
     depth: abstract
     verified: false
     verification_note: Oxford abstract read via Crossref.
+- id: lit-ertman
+  kind: source
+  passage: '@ertman1998democracy explains interwar Western European outcomes by how political parties shaped associational life,'
+  evidence:
+    citation_id: ertman1998democracy
+    locator: abstract
+    depth: abstract
+    verified: false
+    verification_note: Crossref abstract read.
+- id: lit-cms
+  kind: source
+  passage: and @cornell2020democratic, across Europe, the settler colonies and Latin America, emphasise democratic legacies and the strength of organised civil society and institutionalised parties for the chances of survival, with both rooted in conditions that predated the interwar years.
+  evidence:
+    citation_id: cornell2020democratic
+    locator: abstract
+    depth: abstract
+    verified: false
+    verification_note: Crossref abstract read.
+    quote: the book emphasizes the importance of democratic legacies and the strength of the associational landscape (i.e., organized civil society and institutionalized political parties) for the chances of democratic survival
 - id: lit-ziblatt
   kind: source
   passage: '@ziblatt2017conservative locates the decisive variable in the organisation of conservative parties: where old elites built strong parties they could contain their own radical right.'
@@ -496,7 +539,7 @@ claims:
     verification_note: Crossref record and publisher description read.
 - id: quant
   kind: interpretation
-  passage: Two quantitative studies identify mechanisms inside the interwar period. @acemoglu2022war use the variation in war casualties across Italian municipalities to show that a war-induced surge in socialist support in 1919 led to more fascist branches, more fascist violence and higher fascist vote shares in 1921 and 1924, with landowner associations and local elites playing a role. Fascism in this account is a response to a revolutionary threat that had not yet been defeated. @satyanath2017bowling show that German towns with denser networks of clubs and associations saw faster entry into the Nazi party. @galofrevila2021austerity find that districts more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that these districts also had higher mortality. None of these studies needs 1848 to explain its result.
+  passage: Three quantitative studies identify mechanisms inside the interwar period. @acemoglu2022war use the variation in war casualties across Italian municipalities to show that a war-induced surge in socialist support in 1919 led to more fascist branches, more fascist violence and higher fascist vote shares in 1921 and 1924, with landowner associations and local elites playing a role. Fascism in this account is a response to a revolutionary threat that had not yet been defeated. @satyanath2017bowling show that German towns with denser networks of clubs and associations saw faster entry into the Nazi party. @galofrevila2021austerity find that places more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that localities with more austerity also had higher mortality. None of these studies needs 1848 to explain its result.
   rationale: Summary of prior work; source depth recorded in sources.md.
 - id: q-acemoglu
   kind: source
@@ -518,20 +561,20 @@ claims:
     verification_note: Identity only; the abstract could not be retrieved, so the summary rests on the title and the article's well-known finding.
 - id: q-galofre
   kind: source
-  passage: '@galofrevila2021austerity find that districts more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that these districts also had higher mortality.'
+  passage: '@galofrevila2021austerity find that places more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that localities with more austerity also had higher mortality.'
   evidence:
     citation_id: galofrevila2021austerity
     locator: abstract
     depth: abstract
     verified: false
-    verification_note: Crossref abstract read.
+    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''.'
 - id: protocol
   kind: definition
   passage: 'We add a discriminating check. If *Revolution* holds even in its weak form, states whose 1848 revolution was defeated should show more interwar democratic breakdowns than states that reformed in 1848 or had no episode. The protocol fixed three codes before the European data were loaded: R (an insurrection forced an assembly, a constitution or a change of government, and the gains were withdrawn by force or decree by the end of 1851), S (a constitutional or electoral reform enacted in 1848 or 1849 remained in force at the end of 1851) and N (neither). Each interwar state receives the code of the polity that governed its capital in 1848. The outcome is a democratic breakdown recorded by the Boix-Miller-Rosato data between 1919 and 1938, among states coded democratic in at least one of those years. The author knew the main interwar outcomes before writing the rules, so the protocol fixes the rules without making the coding blind. Seven codings are contestable; each has a stated alternative, and all combinations are computed.'
   rationale: Protocol fixed in simulation/protocol.md before the outcome data were loaded; the seven contested codes are listed there.
 - id: a-res
   kind: interpretation
-  passage: 'Of the 28 coded European states present in the data between 1919 and 1938, 23 were democratic in at least one of those years; Iceland, present in the data but absent from the coding table, is excluded as the protocol requires. Under the primary coding, 3 of the 5 R states broke down (Austria, Germany and Italy; Czechoslovakia and France did not), as did 8 of the 13 N states (Estonia, Greece, Latvia, Lithuania, Poland, Portugal, Spain and Yugoslavia) and 0 of the 5 S states (Belgium, Denmark, Luxembourg, the Netherlands and Switzerland). The one-sided Fisher exact test for an excess of breakdowns among R states gives $p = 0.455$. Across all 128 codings this p-value ranges from 0.024 to 0.944, and it falls below 0.05 in 1 coding: the one that moves Poland, Spain and Yugoslavia into R and France into S, which places 6 of the 7 R states among the breakdowns. Using autocracy in 1938 as the outcome for all 28 states gives the same picture: 5 of the 7 R states were autocracies in 1938, and the one-sided test gives $p = 0.334$. Panel (b) of the figure in the next section shows the distribution of the p-value over the codings.'
+  passage: 'Of the 28 coded European states present in the data between 1919 and 1938, 23 were democratic in at least one of those years; Iceland, present in the data but absent from the coding table, is excluded as the protocol requires. Under the primary coding, 3 of the 5 R states broke down (Austria, Germany and Italy; Czechoslovakia and France did not), as did 8 of the 13 N states (Estonia, Greece, Latvia, Lithuania, Poland, Portugal, Spain and Yugoslavia) and 0 of the 5 S states (Belgium, Denmark, Luxembourg, the Netherlands and Switzerland). The one-sided Fisher exact test for an excess of breakdowns among R states gives $p = 0.455$. Across all 128 codings this p-value ranges from 0.024 to 0.944, and it falls below 0.05 in 1 coding: the one that moves Poland, Spain and Yugoslavia into R and France into S, which places 6 of the 7 R states among the breakdowns. Using autocracy in 1938 as the outcome for all 28 states gives the same picture: 5 of the 7 R states were autocracies in 1938, and the one-sided test gives $p = 0.334$. Panel (b) of Figure 1 shows the distribution of the p-value over the codings.'
   rationale: Results of the recorded check; numerals bound individually.
 - id: a-28
   kind: computation
@@ -547,7 +590,7 @@ claims:
     conditions: coded European states present in BMR 1919-1938
 - id: a-23
   kind: computation
-  passage: '1938, 23 were democratic in at least one of those years; Iceland, present in the data but absent from the coding table, is excluded as the protocol requires. Under the primary coding, 3 of the 5 R states broke down (Austria, Germany and Italy; Czechoslovakia and France did not), as did 8 of the 13 N states (Estonia, Greece, Latvia, Lithuania, Poland, Portugal, Spain and Yugoslavia) and 0 of the 5 S states (Belgium, Denmark, Luxembourg, the Netherlands and Switzerland). The one-sided Fisher exact test for an excess of breakdowns among R states gives $p = 0.455$. Across all 128 codings this p-value ranges from 0.024 to 0.944, and it falls below 0.05 in 1 coding: the one that moves Poland, Spain and Yugoslavia into R and France into S, which places 6 of the 7 R states among the breakdowns. Using autocracy in 1938 as the outcome for all 28 states gives the same picture: 5 of the 7 R states were autocracies in 1938, and the one-sided test gives $p = 0.334$. Panel (b) of the figure in the next section shows the distribution of the p-value over the codings.'
+  passage: '1938, 23 were democratic in at least one of those years; Iceland, present in the data but absent from the coding table, is excluded as the protocol requires. Under the primary coding, 3 of the 5 R states broke down (Austria, Germany and Italy; Czechoslovakia and France did not), as did 8 of the 13 N states (Estonia, Greece, Latvia, Lithuania, Poland, Portugal, Spain and Yugoslavia) and 0 of the 5 S states (Belgium, Denmark, Luxembourg, the Netherlands and Switzerland). The one-sided Fisher exact test for an excess of breakdowns among R states gives $p = 0.455$. Across all 128 codings this p-value ranges from 0.024 to 0.944, and it falls below 0.05 in 1 coding: the one that moves Poland, Spain and Yugoslavia into R and France into S, which places 6 of the 7 R states among the breakdowns. Using autocracy in 1938 as the outcome for all 28 states gives the same picture: 5 of the 7 R states were autocracies in 1938, and the one-sided test gives $p = 0.334$. Panel (b) of Figure 1 shows the distribution of the p-value over the codings.'
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -759,7 +802,7 @@ claims:
     conditions: one-sided Fisher exact test, autocracy in 1938; exact value 346/1035
 - id: s-res
   kind: interpretation
-  passage: The contrast that does appear runs through the other code. No S state broke down. The two-sided Fisher test of S against the other two codes gives $p = 0.037$ under the primary coding; across the 128 codings it ranges from 0.014 to 0.371 and is below 0.05 in 32 of them.
+  passage: 'The contrast that does appear runs through the other code. No S state broke down. The two-sided Fisher test of S against the other two codes gives $p = 0.037$ under the primary coding; across the 128 codings it ranges from 0.014 to 0.371 and is below 0.05 in 32 of them. Taken pairwise, R against S alone gives a one-sided $p = 0.083$ and R against N alone $p = 0.728$. The R test is weak by construction: with these group sizes and the breakdown rate of 0.44 outside R, its exact power at the 0.05 level is 0.21 if the true R breakdown rate is 0.8 and 0.60 even if every R state was bound to break down.'
   rationale: Result for the S code; numerals bound individually.
 - id: s-p
   kind: computation
@@ -825,25 +868,77 @@ claims:
   kind: definition
   passage: across the 128 codings it ranges from 0.014 to 0.371 and is below 0.05 in 32 of them.
   rationale: 0.05 is the conventional significance threshold.
-- id: a-interp
-  kind: interpretation
-  passage: 'The defeated revolution does not distinguish the states whose democracy failed: the breakdown rate among R states is close to the rate among states with no 1848 episode at all, a group that includes old monarchies such as Portugal and Spain and new states carved from the Russian Empire after 1918. The weak form of *Revolution* is not supported by this check, and the strong form, which needs more than an association, has no support from it either. A test with 23 units detects only large differences, so the R result is weak evidence of the absence of an effect; it is direct evidence that the defeated revolution of 1848 is neither necessary nor sufficient for interwar breakdown, since Czechoslovakia and France survived with an R code and 8 states broke down without one. The S result is the stronger association in these data, but the five S states are small states of north-western Europe whose constitutional traditions predate 1848, and the check cannot separate the lasting reform of 1848 from those traits, from wealth or from the class coalitions that @luebbert1991liberalism describes. The pattern fits the comparative literature better than it fits *Revolution*: the survivors in these data are marked by an early settlement that lasted, close to the liberal and social-democratic paths that Luebbert describes, and coding a defeated revolution does not improve the prediction.'
-  rationale: Interpretation of the recorded check.
-- id: a-23b
+- id: s-rs
   kind: computation
-  passage: 'A test with 23 units detects only large differences, so the R result is weak evidence of the absence of an effect; it is direct evidence that the defeated revolution of 1848 is neither necessary nor sufficient for interwar breakdown, since Czechoslovakia and France survived with an R code and 8 states broke down without one. The S result is the stronger association in these data, but the five S states are small states of north-western Europe whose constitutional traditions predate 1848, and the check cannot separate the lasting reform of 1848 from those traits, from wealth or from the class coalitions that @luebbert1991liberalism describes. The pattern fits the comparative literature better than it fits *Revolution*: the survivors in these data are marked by an early settlement that lasted, close to the liberal and social-democratic paths that Luebbert describes, and coding a defeated revolution does not improve the prediction.'
+  passage: Taken pairwise, R against S alone gives a one-sided $p = 0.083$ and R against N alone $p = 0.728$.
   evidence:
     file: simulation/output/results.json
     run_id: main
-    pointer: /check_a/n_risk_set
-    reported: '23'
+    pointer: /check_a/primary/R_vs_S/p_greater/value
+    reported: '0.083'
     scale: 1
-    decimals: 0
-    units: states
-    conditions: risk set
+    decimals: 3
+    units: p-value
+    conditions: one-sided Fisher exact test, R against S only, primary coding; exact value 1/12
+- id: s-rn
+  kind: computation
+  passage: Taken pairwise, R against S alone gives a one-sided $p = 0.083$ and R against N alone $p = 0.728$.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/primary/R_vs_N/p_greater/value
+    reported: '0.728'
+    scale: 1
+    decimals: 3
+    units: p-value
+    conditions: one-sided Fisher exact test, R against N only, primary coding; exact value 99/136
+- id: pow-rate
+  kind: computation
+  passage: 'The R test is weak by construction: with these group sizes and the breakdown rate of 0.44 outside R, its exact power at the 0.05 level is 0.21 if the true R breakdown rate is 0.8 and 0.60 even if every R state was bound to break down.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/power_R_one_sided/rest_breakdown_rate/value
+    reported: '0.44'
+    scale: 1
+    decimals: 2
+    units: rate
+    conditions: breakdown rate outside R, 8 of 18; exact value 4/9
+- id: pow-08
+  kind: computation
+  passage: 'The R test is weak by construction: with these group sizes and the breakdown rate of 0.44 outside R, its exact power at the 0.05 level is 0.21 if the true R breakdown rate is 0.8 and 0.60 even if every R state was bound to break down.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/power_R_one_sided/true_R_rate_0.8/value
+    reported: '0.21'
+    scale: 1
+    decimals: 2
+    units: probability
+    conditions: exact power, one-sided Fisher at 0.05, 5 R and 18 other states, true R rate 0.8; exact value 32219291760100000/150094635296999121
+- id: pow-1
+  kind: computation
+  passage: 'The R test is weak by construction: with these group sizes and the breakdown rate of 0.44 outside R, its exact power at the 0.05 level is 0.21 if the true R breakdown rate is 0.8 and 0.60 even if every R state was bound to break down.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/power_R_one_sided/true_R_rate_1/value
+    reported: '0.60'
+    scale: 1
+    decimals: 2
+    units: probability
+    conditions: exact power, true R rate 1; exact value 89545601494140625/150094635296999121
+- id: pow-in
+  kind: assumption
+  passage: 'The R test is weak by construction: with these group sizes and the breakdown rate of 0.44 outside R, its exact power at the 0.05 level is 0.21 if the true R breakdown rate is 0.8 and 0.60 even if every R state was bound to break down.'
+  rationale: Alternative R breakdown rates of 0.8 and 1 and the 0.05 level are inputs of the power calculation (protocol addendum).
+- id: a-interp
+  kind: interpretation
+  passage: 'The defeated revolution does not distinguish the states whose democracy failed: the breakdown rate among R states is close to the rate among states with no 1848 episode, a mixed group that includes old monarchies such as Portugal and Spain, Britain and Scandinavia, and new states carved from the Russian Empire after 1918. The R contrast gives the weak form of *Revolution* no support, and given the power of the test that is weak evidence of no effect. It is direct evidence against the strong form: the defeated revolution of 1848 is neither necessary nor sufficient for interwar breakdown, since Czechoslovakia and France survived with an R code and 8 states broke down without one. The S contrast is consistent with the weak form, since the states where the demands of 1848 were met all survived, but the five S states are small states of north-western Europe with long parliamentary records, and the S contrast alone cannot separate the reform of 1848 from that record.'
+  rationale: Interpretation of the recorded check.
 - id: a-8
   kind: computation
-  passage: 'and 8 states broke down without one. The S result is the stronger association in these data, but the five S states are small states of north-western Europe whose constitutional traditions predate 1848, and the check cannot separate the lasting reform of 1848 from those traits, from wealth or from the class coalitions that @luebbert1991liberalism describes. The pattern fits the comparative literature better than it fits *Revolution*: the survivors in these data are marked by an early settlement that lasted, close to the liberal and social-democratic paths that Luebbert describes, and coding a defeated revolution does not improve the prediction.'
+  passage: and 8 states broke down without one. The S contrast is consistent with the weak form, since the states where the demands of 1848 were met all survived, but the five S states are small states of north-western Europe with long parliamentary records, and the S contrast alone cannot separate the reform of 1848 from that record.
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -853,16 +948,213 @@ claims:
     decimals: 0
     units: states
     conditions: N states that broke down; with S breakdowns at 0 these are all non-R breakdowns
+- id: leg
+  kind: definition
+  passage: 'A further check, run after review, conditions on pre-1914 democratic experience, a simple stand-in for the democratic legacies that @cornell2020democratic emphasise, not their own measure. A state has a legacy if the polity governing its capital had at least 10 years of democracy in the Boix-Miller-Rosato data between 1880 and 1913. The check is not blind: the referee had already run it with the same threshold before a protocol addendum fixed its rules, and the addendum''s choice to give Ireland the United Kingdom''s record strengthens the split. Of the 10 legacy states in the risk set, 1 broke down (Greece); of the 13 others, 10 did (two-sided Fisher $p = 0.0028$). All 5 S states belong to the legacy group, so these data cannot separate the lasting reform of 1848 from pre-1914 democratic experience: within legacy strata the exact stratified test expects only 0.5 S breakdowns, has almost no power, and gives two-sided $p = 1$ under the primary coding and no lower than 0.4 across the 128 codings. The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings. Pre-1914 democratic experience, a measure chosen after review, separates the interwar outcomes more sharply than the S code, and the 1848 codes add nothing these data can detect beyond it. Legacy may itself carry part of any effect of 1848, since the lasting reforms that define the S code may be among the sources of that experience, so the check does not show that 1848 played no part in the interwar result.'
+  rationale: Legacy rule fixed in the protocol addendum (simulation/protocol.md) before the run; numerals bound individually.
+- id: leg-n
+  kind: computation
+  passage: Of the 10 legacy states in the risk set, 1 broke down (Greece);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/legacy/n
+    reported: '10'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: legacy states in the risk set
+- id: leg-bd
+  kind: computation
+  passage: in the risk set, 1 broke down
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/legacy/breakdowns
+    reported: '1'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: legacy breakdowns (Greece)
+- id: nl-n
+  kind: computation
+  passage: of the 13 others, 10 did (two-sided Fisher $p = 0.0028$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/no_legacy/n
+    reported: '13'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: risk-set states without legacy
+- id: nl-bd
+  kind: computation
+  passage: of the 13 others, 10 did (two-sided Fisher $p = 0.0028$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/no_legacy/breakdowns
+    reported: '10'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: breakdowns without legacy
+- id: leg-p
+  kind: computation
+  passage: of the 13 others, 10 did (two-sided Fisher $p = 0.0028$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/legacy_test/p_two_sided/value
+    reported: '0.0028'
+    scale: 1
+    decimals: 4
+    units: p-value
+    conditions: two-sided Fisher exact test of breakdown by legacy; exact value 41/14858
+- id: leg-s5
+  kind: computation
+  passage: All 5 S states belong to the legacy group,
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/S_strata_primary/0/1
+    reported: '5'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: S states in the legacy stratum
+- id: leg-sexp
+  kind: computation
+  passage: the exact stratified test expects only 0.5 S breakdowns, has almost no power, and gives two-sided $p = 1$ under the primary coding and no lower than 0.4 across the 128 codings.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/S_within_legacy_primary/expected/value
+    reported: '0.5'
+    scale: 1
+    decimals: 1
+    units: breakdowns
+    conditions: expected S breakdowns given stratum margins; exact value 1/2
+- id: leg-sp
+  kind: computation
+  passage: the exact stratified test expects only 0.5 S breakdowns, has almost no power, and gives two-sided $p = 1$ under the primary coding and no lower than 0.4 across the 128 codings.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/S_within_legacy_primary/p_two_sided/value
+    reported: '1'
+    scale: 1
+    decimals: 0
+    units: p-value
+    conditions: exact stratified test of S, two-sided, primary coding; exact value 1/1
+- id: leg-smin
+  kind: computation
+  passage: the exact stratified test expects only 0.5 S breakdowns, has almost no power, and gives two-sided $p = 1$ under the primary coding and no lower than 0.4 across the 128 codings.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/S_stratified_p_two_sided_min/value
+    reported: '0.4'
+    scale: 1
+    decimals: 1
+    units: p-value
+    conditions: minimum over the 128 codings; exact value 2/5
+- id: leg-ncod
+  kind: computation
+  passage: the exact stratified test expects only 0.5 S breakdowns, has almost no power, and gives two-sided $p = 1$ under the primary coding and no lower than 0.4 across the 128 codings.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/alternatives/n_codings
+    reported: '128'
+    scale: 1
+    decimals: 0
+    units: codings
+    conditions: all codings
+- id: leg-robs
+  kind: computation
+  passage: 'The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/R_within_legacy_primary/observed
+    reported: '3'
+    scale: 1
+    decimals: 0
+    units: breakdowns
+    conditions: observed R breakdowns
+- id: leg-rexp
+  kind: computation
+  passage: 'The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/R_within_legacy_primary/expected/value
+    reported: '3.18'
+    scale: 1
+    decimals: 2
+    units: breakdowns
+    conditions: expected R breakdowns given stratum margins; exact value 413/130
+- id: leg-rp
+  kind: computation
+  passage: 'The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/R_within_legacy_primary/p_greater/value
+    reported: '0.816'
+    scale: 1
+    decimals: 3
+    units: p-value
+    conditions: exact stratified test of R, one-sided, primary coding; exact value 1167/1430
+- id: leg-rmin
+  kind: computation
+  passage: 'The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/R_stratified_p_greater_min/value
+    reported: '0.437'
+    scale: 1
+    decimals: 3
+    units: p-value
+    conditions: minimum over the 128 codings; exact value 125/286
+- id: leg-rmax
+  kind: computation
+  passage: 'The R code shows nothing either: 3 breakdowns against 3.18 expected, one-sided $p = 0.816$, and between 0.437 and 0.969 across the codings.'
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/legacy/R_stratified_p_greater_max/value
+    reported: '0.969'
+    scale: 1
+    decimals: 3
+    units: p-value
+    conditions: maximum over the 128 codings; exact value 63/65
+- id: leg-cms
+  kind: source
+  passage: conditions on pre-1914 democratic experience, a simple stand-in for the democratic legacies that @cornell2020democratic emphasise, not their own measure.
+  evidence:
+    citation_id: cornell2020democratic
+    locator: abstract
+    depth: abstract
+    verified: false
+    verification_note: Crossref abstract read; the book's own measure of legacy was not checked, so the BMR threshold is called a stand-in.
+- id: leg-blind
+  kind: interpretation
+  passage: 'The check is not blind: the referee had already run it with the same threshold before a protocol addendum fixed its rules, and the addendum''s choice to give Ireland the United Kingdom''s record strengthens the split.'
+  rationale: 'simulation/protocol.md addendum: the referee reported an exploratory pass with the same 10-year threshold before the addendum; the closure review reports the split without Ireland''s inherited record as 1 of 9 against 10 of 14.'
 - id: care
   kind: interpretation
-  passage: '*Care* is a question of fact before it is a counterfactual. According to @longerich2019hitler [p. 20], "In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907"; she died on 21 December 1907. The family''s general practitioner, Eduard Bloch, treated her through the final stage; Longerich adds that "given the state of medical expertise at the time, she was a hopeless case", that Bloch tried to reduce her pain, and that he "had charged only a small fee". The household was not destitute. Alois Hitler had been a customs official with the status of a civil servant and had retired on a pension [@longerich2019hitler, pp. 8-9]; Hitler and his sister Paula then obtained an orphans'' pension of 50 Kronen a month, which they shared [@longerich2019hitler, pp. 20-21]. Bloch''s own account, published in 1941, says that he referred her to Karl Urban, chief of the surgical staff at the Hospital of the Sisters of Mercy in Linz, who agreed to operate on whatever basis Bloch suggested, and estimates the family''s income from government pensions at about 25 dollars a month [@bloch1941patient]. Bloch dates the illness a year late, to 1908, and says he could not give exact dates without his records; on the dates, the biography is the better guide.'
+  passage: '*Care* is a question of fact before it is a counterfactual. According to @longerich2019hitler [pp. 20-21], "In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907"; she died on 21 December 1907. The family''s general practitioner, Eduard Bloch, treated her through the final stage; Longerich adds that "given the state of medical expertise at the time, she was a hopeless case", that Bloch tried to reduce her pain, and that he "had charged only a small fee". The household was not destitute. Alois Hitler had been a customs official with the status of a civil servant and had retired on a pension [@longerich2019hitler, pp. 8-9]; Hitler and his sister Paula then obtained an orphans'' pension of 50 Kronen a month, which they shared [@longerich2019hitler, pp. 20-21]. Bloch''s own account, published in 1941, says that he referred her to Karl Urban, chief of the surgical staff at the Hospital of the Sisters of Mercy in Linz, who agreed to operate on whatever basis Bloch suggested, and estimates the family''s income from government pensions at about 25 dollars a month [@bloch1941patient]. Bloch dates the illness a year late, to 1908, and says he could not give exact dates without his records; on the dates, the biography is the better guide.'
   rationale: Biographical facts bound below; the closing judgement on dates is ours.
 - id: care-l20
   kind: source
-  passage: According to @longerich2019hitler [p. 20], "In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907"; she died on 21 December 1907. The family's general practitioner, Eduard Bloch, treated her through the final stage; Longerich adds that "given the state of medical expertise at the time, she was a hopeless case", that Bloch tried to reduce her pain, and that he "had charged only a small fee".
+  passage: According to @longerich2019hitler [pp. 20-21], "In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907"; she died on 21 December 1907. The family's general practitioner, Eduard Bloch, treated her through the final stage; Longerich adds that "given the state of medical expertise at the time, she was a hopeless case", that Bloch tried to reduce her pain, and that he "had charged only a small fee".
   evidence:
     citation_id: longerich2019hitler
-    locator: p. 20
+    locator: pp. 20-21
     depth: fulltext
     verified: false
     verification_note: 'Publisher preview read: operation January 1907, death 21 December 1907, hopeless case, small fee.'
@@ -881,26 +1173,35 @@ claims:
   passage: Bloch's own account, published in 1941, says that he referred her to Karl Urban, chief of the surgical staff at the Hospital of the Sisters of Mercy in Linz, who agreed to operate on whatever basis Bloch suggested, and estimates the family's income from government pensions at about 25 dollars a month [@bloch1941patient]. Bloch dates the illness a year late, to 1908, and says he could not give exact dates without his records; on the dates, the biography is the better guide.
   evidence:
     citation_id: bloch1941patient
-    locator: pp. 35-36
+    locator: pp. 35-36, 39
     depth: fulltext
     verified: false
-    verification_note: 'Collier''s 15 March 1941, pp. 35-36 in the archive.org scan: Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased.'
+    verification_note: 'Collier''s 15 March 1941, pp. 35-36 and 39 in the archive.org scan (the 1908 dating and the lost records are on p. 39): Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased.'
 - id: care2
   kind: interpretation
-  passage: 'The sources therefore show a patient who received surgery from one of the best-known surgeons of the province and treatment from a physician who charged little, in a household supported by public pensions. Her death resulted from a cancer that the medicine of 1907 could not cure, and nothing in these sources indicates that any financing arrangement would have changed it. The counterfactual would need three links: that a different settlement in 1848 would have changed her care in 1907, that different care would have saved her, and that her survival would have changed her son''s political career and the events of 1933. The second link is contradicted by the record, and the third cannot be tested. Even a complete chain would explain one biography; it would leave untouched the question of why millions voted for the Nazi party and why conservative elites handed it power. The sociological version of the intuition concerns populations, and it has evidence for the interwar years: the districts where austerity raised mortality gave the Nazi party more votes [@galofrevila2021austerity].'
+  passage: 'The sources therefore show a patient who received surgery from one of the best-known surgeons of the province and treatment from a physician who charged little, in a household supported by public pensions. Her death resulted from a cancer that the medicine of 1907 could not cure, and nothing in these sources indicates that any financing arrangement would have changed it. The counterfactual would need three links: that a different settlement in 1848 would have changed her care in 1907, that different care would have saved her, and that her survival would have changed her son''s political career and the events of 1933. The second link is contradicted by the record, and the third cannot be tested. The best-known scholarly argument about the case runs the other way: @binion1976hitler held that Bloch''s iodoform treatment and Klara Hitler''s death left her son with a trauma that shaped his later course, a psychohistorical inference that cannot be tested either. Even a complete chain would explain one biography; it would leave untouched the question of why millions voted for the Nazi party and why conservative elites handed it power. The sociological version of the intuition concerns populations, and it has some evidence for the interwar years: the localities that austerity hit hardest had higher mortality and gave the Nazi party more votes [@galofrevila2021austerity].'
   rationale: Inference from the facts bound in the previous paragraph.
+- id: care2-binion
+  kind: source
+  passage: 'The best-known scholarly argument about the case runs the other way: @binion1976hitler held that Bloch''s iodoform treatment and Klara Hitler''s death left her son with a trauma that shaped his later course, a psychohistorical inference that cannot be tested either.'
+  evidence:
+    citation_id: binion1976hitler
+    locator: book
+    depth: identity
+    verified: false
+    verification_note: OpenLibrary record; summary of the book's well-known psychohistorical thesis; not inspected.
 - id: care2-galofre
   kind: source
-  passage: 'The sociological version of the intuition concerns populations, and it has evidence for the interwar years: the districts where austerity raised mortality gave the Nazi party more votes [@galofrevila2021austerity].'
+  passage: 'The sociological version of the intuition concerns populations, and it has some evidence for the interwar years: the localities that austerity hit hardest had higher mortality and gave the Nazi party more votes [@galofrevila2021austerity].'
   evidence:
     citation_id: galofrevila2021austerity
     locator: abstract
     depth: abstract
     verified: false
-    verification_note: Crossref abstract read.
+    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''.'
 - id: debt
   kind: interpretation
-  passage: '*Debt* treats the world wars as the payment of a debt owed by a contradictory fiscal arrangement. Taken as a historical hypothesis, it predicts that the wars should have ended or reduced the tax state. The fiscal sociology that first posed the question in wartime expected something else. @goldscheid1917staatssozialismus described the indebted state of the war years as the "expropriierten Steuerstaat der Gegenwart" [@goldscheid1917staatssozialismus, p. 63] and drew the conclusion that "der Staat muß zumindestens soviel nationales Privateigentum in seinen Besitz überzuführen trachten, als für vollwertige materielle Deckung seiner Schuldenlast erforderlich ist" [@goldscheid1917staatssozialismus, p. 15]; for him "der verschuldete Steuerstaat ist nichts als eine historische Kategorie" [@goldscheid1917staatssozialismus, p. 63]. This is the closest antecedent of the *Ownership* proposition, formulated in 1917. @schumpeter1918krise replied that the tax state had been born of the fiscal needs of princes at war ("Aus der ‚gemeinen Not'' wurde der Staat geboren", p. 16), conceded that "der Steuerstaat kann zusammenbrechen" (p. 34), and concluded that it could carry the post-war burden: "Möglich ist es. Und nur das war hier zu zeigen" (p. 51). @peacock1961growth observed that "people will accept, in a period of crisis, tax levels and methods of raising revenue that in quieter times they would have thought intolerable, and this acceptance remains when the disturbance itself has disappeared" (p. 27), and called the resulting step in public spending the displacement effect. @scheve2010conscription and @scheve2016taxing show that mass mobilisation produced demands to conscript wealth as well as men, so that tax progressivity rose in the participants of the First World War relative to non-participants.'
+  passage: '*Debt* treats the world wars as the payment of a debt owed by a contradictory fiscal arrangement. The proposition does not say what the payment consisted of. The reading that can be tested against fiscal data is ours: if the wars settled a debt owed by the tax state, they should have ended or reduced it. On another reading the wars were simply the occasion on which a fiscal bill was paid, and a larger post-war tax state, partly servicing war debt, would fit it as well as it fits the displacement account; fiscal data cannot separate those two. The fiscal sociology that first posed the question in wartime expected something else. @goldscheid1917staatssozialismus described the indebted state of the war years as the "expropriierten Steuerstaat der Gegenwart" [@goldscheid1917staatssozialismus, p. 63] and drew the conclusion that "der Staat muß zumindestens soviel nationales Privateigentum in seinen Besitz überzuführen trachten, als für vollwertige materielle Deckung seiner Schuldenlast erforderlich ist" [@goldscheid1917staatssozialismus, p. 15]; for him "der verschuldete Steuerstaat ist nichts als eine historische Kategorie" [@goldscheid1917staatssozialismus, p. 63]. This is the closest antecedent of the *Ownership* proposition, formulated in 1917. @schumpeter1918krise replied that the tax state had been born of the fiscal needs of princes at war ("Aus der ‚gemeinen Not'' wurde der Staat geboren", p. 16), conceded that "der Steuerstaat kann zusammenbrechen" (p. 34), and concluded that it could carry the post-war burden: "Möglich ist es. Und nur das war hier zu zeigen" (p. 51). @peacock1961growth observed that "people will accept, in a period of crisis, tax levels and methods of raising revenue that in quieter times they would have thought intolerable, and this acceptance remains when the disturbance itself has disappeared" (p. 27), and called the resulting step in public spending the displacement effect. @scheve2010conscription and @scheve2016taxing show that mass mobilisation produced demands to conscript wealth as well as men, so that tax progressivity rose in the participants of the First World War relative to non-participants.'
   rationale: Prior work quoted with page locators; bound below.
 - id: debt-gold
   kind: source
@@ -943,7 +1244,7 @@ claims:
     verification_note: Crossref abstract read.
 - id: b-res
   kind: definition
-  passage: Of the 9 belligerents of the First World War with data for both windows, 9 had a higher central tax share of GDP in 1920 to 1924 than in 1909 to 1913, and the mean rise was 3.72 percentage points. In the comparison group 9 of 15 rose, by 0.69 points on average. The exact permutation test of the difference of 3.02 points, over all 1,307,504 splits, gives $p = 0.0032$. During the war itself, from 1913 to 1918, the share rose in 6 of the 7 belligerents with data, Portugal being the exception, and in 5 of the 15 comparison countries. The Second World War repeats the pattern at a larger scale. From 1934 to 1938 against 1947 to 1951 the share rose in 11 of 13 belligerents, by 8.66 points on average, against 2.08 points in the comparison group, where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$. France and Italy are the two belligerents whose post-war share was below the pre-war share. From 1938 to 1944 the share rose in 8 of the 10 belligerents with data. Germany has no values in the windows of either war and Austria none after 1918, and the series cover central government only, so shifts between central and local taxation are outside the test.
+  passage: Of the 9 belligerents of the First World War with data for both windows, 9 had a higher central tax share of GDP in 1920 to 1924 than in 1909 to 1913 (sign test $p = 0.0039$), and the mean rise was 3.72 percentage points. In the comparison group 9 of 15 rose, by 0.69 points on average. The exact permutation test of the difference of 3.02 points, over all 1,307,504 splits, gives $p = 0.0032$. During the war itself, from 1913 to 1918, the share rose in 6 of the 7 belligerents with data, Portugal being the exception, and in 5 of the 15 comparison countries. The Second World War repeats the pattern at a larger scale. From 1934 to 1938 against 1947 to 1951 the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group, where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$. France and Italy are the two belligerents whose post-war share was below the pre-war share. From 1938 to 1944 the share rose in 8 of the 10 belligerents with data. The pooled comparison group is mostly Latin American, and the excess shrinks against European neutrals alone. All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$); without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$); for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$). Germany drops out of both comparisons because it has no values for 1920 to 1924 and only two for 1947 to 1951, and Austria has none from 1914 to 1923; one value for Portugal in 1935, recorded as zero where the underlying total is missing, is treated as missing. The series cover central government only, so shifts between central and local taxation are outside the test.
   rationale: Windows and groups fixed in simulation/protocol.md; numerals bound individually.
 - id: b1-n
   kind: computation
@@ -959,7 +1260,7 @@ claims:
     conditions: WWI belligerents with data in 1909-13 and 1920-24
 - id: b1-r
   kind: computation
-  passage: 9 had a higher central tax share of GDP in 1920 to 1924 than in 1909 to 1913,
+  passage: 9 had a higher central tax share of GDP in 1920 to 1924 than in 1909 to 1913
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -969,6 +1270,18 @@ claims:
     decimals: 0
     units: countries
     conditions: WWI belligerents with a higher post-war mean
+- id: b1-sign
+  kind: computation
+  passage: (sign test $p = 0.0039$), and the mean rise was 3.72 percentage points. In the comparison group 9 of 15 rose, by 0.69 points on average. The exact permutation test of the difference of 3.02 points, over all 1,307,504 splits, gives $p = 0.0032$. During the war itself, from 1913 to 1918, the share rose in 6 of the 7 belligerents with data, Portugal being the exception, and in 5 of the 15 comparison countries. The Second World War repeats the pattern at a larger scale. From 1934 to 1938 against 1947 to 1951 the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group, where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$. France and Italy are the two belligerents whose post-war share was below the pre-war share. From 1938 to 1944 the share rose in 8 of the 10 belligerents with data. The pooled comparison group is mostly Latin American, and the excess shrinks against European neutrals alone. All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$); without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$); for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$). Germany drops out of both comparisons because it has no values for 1920 to 1924 and only two for 1947 to 1951, and Austria has none from 1914 to 1923; one value for Portugal in 1935, recorded as zero where the underlying total is missing, is treated as missing. The series cover central government only, so shifts between central and local taxation are outside the test.
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement/belligerent_sign_p/value
+    reported: '0.0039'
+    scale: 1
+    decimals: 4
+    units: p-value
+    conditions: exact two-sided sign test, 9 of 9; exact value 1/256
 - id: b1-mean
   kind: computation
   passage: and the mean rise was 3.72 percentage points.
@@ -1103,7 +1416,7 @@ claims:
     conditions: WWI comparison group with data
 - id: b2-r
   kind: computation
-  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 2.08 points in the comparison group,
+  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group,
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1115,7 +1428,7 @@ claims:
     conditions: WWII belligerents with a higher post-war mean
 - id: b2-n
   kind: computation
-  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 2.08 points in the comparison group,
+  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group,
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1127,7 +1440,7 @@ claims:
     conditions: WWII belligerents with data
 - id: b2-mean
   kind: computation
-  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 2.08 points in the comparison group,
+  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group,
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1139,31 +1452,31 @@ claims:
     conditions: mean change, WWII belligerents
 - id: b2-cm
   kind: computation
-  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 2.08 points in the comparison group,
+  passage: the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group,
   evidence:
     file: simulation/output/results.json
     run_id: main
     pointer: /check_b/ww2/summary/displacement/comparison_mean_change
-    reported: '2.08'
+    reported: '1.93'
     scale: 1
     decimals: 2
     units: percentage points of GDP
     conditions: mean change, WWII comparison group
 - id: b2-cr
   kind: computation
-  passage: where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$.
+  passage: where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$.
   evidence:
     file: simulation/output/results.json
     run_id: main
     pointer: /check_b/ww2/summary/displacement/comparison_rises
-    reported: '11'
+    reported: '10'
     scale: 1
     decimals: 0
     units: countries
     conditions: WWII comparison group
 - id: b2-cn
   kind: computation
-  passage: where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$.
+  passage: where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$.
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1175,28 +1488,28 @@ claims:
     conditions: WWII comparison group
 - id: b2-d
   kind: computation
-  passage: where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$.
+  passage: where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$.
   evidence:
     file: simulation/output/results.json
     run_id: main
     pointer: /check_b/ww2/summary/displacement/permutation/difference
-    reported: '6.58'
+    reported: '6.73'
     scale: 1
     decimals: 2
     units: percentage points of GDP
     conditions: difference of mean changes
 - id: b2-p
   kind: computation
-  passage: where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$.
+  passage: where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$.
   evidence:
     file: simulation/output/results.json
     run_id: main
     pointer: /check_b/ww2/summary/displacement/permutation/p_two_sided/value
-    reported: '0.0022'
+    reported: '0.0019'
     scale: 1
     decimals: 4
     units: p-value
-    conditions: two-sided exact permutation test; exact value 11329/5200300
+    conditions: two-sided exact permutation test; exact value 9893/5200300
 - id: b2-iw-r
   kind: computation
   passage: From 1938 to 1944 the share rose in 8 of the 10 belligerents with data.
@@ -1225,9 +1538,169 @@ claims:
   kind: interpretation
   passage: France and Italy are the two belligerents whose post-war share was below the pre-war share.
   rationale: 'From /check_b/ww2/countries: France and Italy have negative displacement; all other belligerents with data are positive.'
+- id: eu1-n
+  kind: computation
+  passage: All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe/comparison_n
+    reported: '6'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: European comparison countries, WWI displacement
+- id: eu1-m
+  kind: computation
+  passage: All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe/comparison_mean_change
+    reported: '2.42'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: mean change, European comparison
+- id: eu1-d
+  kind: computation
+  passage: All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe/permutation/difference
+    reported: '1.30'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: belligerents minus European comparison
+- id: eu1-p
+  kind: computation
+  passage: All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe/permutation/p_two_sided/value
+    reported: '0.43'
+    scale: 1
+    decimals: 2
+    units: p-value
+    conditions: two-sided exact permutation test over 5,005 splits; exact value 2141/5005
+- id: eu1s-n
+  kind: computation
+  passage: without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe_sovereign/comparison_n
+    reported: '5'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: European comparison without Finland, WWI; all rose (comparison_rises = 5)
+- id: eu1s-m
+  kind: computation
+  passage: without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe_sovereign/comparison_mean_change
+    reported: '2.21'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: mean change, European comparison without Finland
+- id: eu1s-d
+  kind: computation
+  passage: without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe_sovereign/permutation/difference
+    reported: '1.51'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: belligerents minus European comparison without Finland
+- id: eu1s-p
+  kind: computation
+  passage: without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$);
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww1/summary/displacement_europe_sovereign/permutation/p_two_sided/value
+    reported: '0.37'
+    scale: 1
+    decimals: 2
+    units: p-value
+    conditions: two-sided exact permutation test over 2,002 splits; exact value 107/286
+- id: eu2-r
+  kind: computation
+  passage: for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww2/summary/displacement_europe/comparison_rises
+    reported: '3'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: European comparison countries that rose, WWII
+- id: eu2-n
+  kind: computation
+  passage: for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww2/summary/displacement_europe/comparison_n
+    reported: '4'
+    scale: 1
+    decimals: 0
+    units: countries
+    conditions: European comparison countries, WWII
+- id: eu2-m
+  kind: computation
+  passage: for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww2/summary/displacement_europe/comparison_mean_change
+    reported: '2.82'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: mean change, European comparison
+- id: eu2-d
+  kind: computation
+  passage: for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww2/summary/displacement_europe/permutation/difference
+    reported: '5.83'
+    scale: 1
+    decimals: 2
+    units: percentage points of GDP
+    conditions: belligerents minus European comparison
+- id: eu2-p
+  kind: computation
+  passage: for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$).
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_b/ww2/summary/displacement_europe/permutation/p_two_sided/value
+    reported: '0.097'
+    scale: 1
+    decimals: 3
+    units: p-value
+    conditions: two-sided exact permutation test over 2,380 splits; exact value 33/340
+- id: b-cover
+  kind: interpretation
+  passage: Germany drops out of both comparisons because it has no values for 1920 to 1924 and only two for 1947 to 1951, and Austria has none from 1914 to 1923; one value for Portugal in 1935, recorded as zero where the underlying total is missing, is treated as missing.
+  rationale: 'Coverage read from the raw file: Germany 1905-1913, 1925-1938, 1950-1955; Austria 1905-1913, 1924-1937, 1948-1955; Portugal 1935 centaxgdp 0.0 with centaxtot blank.'
 - id: fig
   kind: definition
-  passage: '![Panel (a): claims on a firm per 100 of sales, by profit margin, for a 25% turnover tax, a 25% profit tax, and a 25% profit tax combined with a 25% equity stake. Panel (b): one-sided Fisher p-values for an excess of interwar breakdowns among states whose 1848 revolution was defeated, over all 128 codings; the dashed line marks 0.05. Panels (c) and (d): central government tax revenue as a share of GDP, mean of the pre-war and post-war windows, for belligerents and the comparison group [@andersson2020financing].](figures/results.png){width=100%}'
+  passage: '![Panel (a): claims on a firm per 100 of sales, by profit margin, for a 25% turnover tax, a 25% profit tax, and a 25% profit tax combined with a 25% equity stake. Panel (b): one-sided Fisher p-values for an excess of interwar breakdowns among states whose 1848 revolution was defeated, over all 128 codings, in bins of width 0.05; the dashed line marks 0.05. Panels (c) and (d): central government tax revenue as a share of GDP, mean of the pre-war and post-war windows, for belligerents and the comparison group [@andersson2020financing].](figures/results.png){width=100%}'
   rationale: Figure caption; 100 of sales is the normalisation, 0.05 the threshold.
 - id: fig-rate
   kind: computation
@@ -1243,7 +1716,7 @@ claims:
     conditions: worked-example rate used in panel (a)
 - id: fig-ncod
   kind: computation
-  passage: 'over all 128 codings; the dashed line marks 0.05. Panels (c) and (d): central government tax revenue as a share of GDP, mean of the pre-war and post-war windows, for belligerents and the comparison group [@andersson2020financing].](figures/results.png){width=100%}'
+  passage: 'over all 128 codings, in bins of width 0.05; the dashed line marks 0.05. Panels (c) and (d): central government tax revenue as a share of GDP, mean of the pre-war and post-war windows, for belligerents and the comparison group [@andersson2020financing].](figures/results.png){width=100%}'
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1255,87 +1728,11 @@ claims:
     conditions: all codings
 - id: wars-interp
   kind: interpretation
-  passage: The wars did not liquidate the tax state. They were the occasions on which it grew most, in belligerents more than in others, and the growth persisted after the fighting stopped, as the displacement account predicts. If the wars paid a debt, the payment took the form of a larger tax state, which is the opposite of what *Debt* asserts. The test does not show that fiscal pressures were irrelevant to the outbreak of either war; it shows that the measurable fiscal consequence of the wars contradicts the proposition.
+  passage: The wars did not shrink the tax state. Tax shares rose in almost every belligerent and stayed higher after the fighting stopped, as the displacement account predicts; whether they rose more than they would have without war is less certain, since against European neutrals the excess is not established for the first war and is weak for the second. *Debt* read as a claim that the wars liquidated the tax state fails this test. Read as a claim that the wars were the occasion on which a fiscal bill fell due, it makes no prediction that these data can check, and the test says nothing about whether fiscal pressures contributed to the outbreak of either war.
   rationale: Interpretation of the recorded check against the proposition.
-- id: seed
-  kind: interpretation
-  passage: The seed of this paper contained a table of tax revenue as a percentage of national income for the United Kingdom, France and the United States from the 1870s to the 1930s, attributed to the European Review of Economic History. Two Crossref searches restricted to that journal did not identify the article. In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2. Differences of this size would arise if state and local taxes were included and national income replaced GDP as the denominator, but without the source that explanation is a conjecture, and the paper does not use the seed's figures.
-  rationale: Description of the seed table and of our search for its source (research.md); the comparison values come from the recorded run.
-- id: seed-uk70
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United Kingdom/0/ab_mean
-    reported: 5.5%
-    scale: 1
-    decimals: 1
-    units: percent of GDP
-    conditions: UK, 1870s decade mean
-- id: seed-uk20
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United Kingdom/5/ab_mean
-    reported: 16.4%
-    scale: 1
-    decimals: 1
-    units: percent of GDP
-    conditions: UK, 1920s decade mean
-- id: seed-uk70s
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United Kingdom/0/seed
-    reported: '7.5'
-    scale: 1
-    decimals: 1
-    units: percent of national income
-    conditions: seed table, UK 1870s
-- id: seed-uk20s
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United Kingdom/5/seed
-    reported: '21.4'
-    scale: 1
-    decimals: 1
-    units: percent of national income
-    conditions: seed table, UK 1920s
-- id: seed-us20
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United States/5/ab_mean
-    reported: 4.9%
-    scale: 1
-    decimals: 1
-    units: percent of GDP
-    conditions: US, 1920s decade mean
-- id: seed-us20s
-  kind: computation
-  passage: In the Andersson-Brambor series the British central government's tax share of GDP was 5.5% in the 1870s and 16.4% in the 1920s, against 7.5 and 21.4 in the seed table; for the United States the series gives 4.9% in the 1920s against 11.2.
-  evidence:
-    file: simulation/output/results.json
-    run_id: main
-    pointer: /seed_table_vs_ab/United States/5/seed
-    reported: '11.2'
-    scale: 1
-    decimals: 1
-    units: percent of national income
-    conditions: seed table, US 1920s
 - id: own
   kind: interpretation
-  passage: '*Ownership* compares two ways in which a state can claim part of what a firm produces. Its claim that taxation must lose has a formal counterpart in the theory of the structural dependence of the state on capital. @przeworski1988structural show that in a static sense that theory is false: almost any distribution of consumption between wage earners and owners is compatible with continued private investment once suitable taxes and transfers are in place, and the dependence arises in the period when redistributive policies are anticipated but not yet in force. The state as owner has its own literature. @meade1964efficiency proposed that the state hold a large share of national wealth so that its income could finance social spending, @musacchio2014reinventing analyse the modern state as majority and minority investor, and @detter2015public argue for managing public commercial assets as a portfolio. The comparison between taxing and owning is often made with mismatched quantities, such as a tax of a quarter of turnover against a quarter of the equity. We state the three claims on the same firm exactly.'
+  passage: '*Ownership* compares two ways in which a state can claim part of what a firm produces. Its claim that taxation must lose has a formal counterpart in the theory of the structural dependence of the state on capital. @przeworski1988structural show that in a static sense that theory is false: almost any distribution of consumption between wage earners and owners is compatible with continued private investment once suitable taxes and transfers are in place, and the dependence arises in the period when redistributive policies are anticipated but not yet in force. The state as owner has its own literature. @meade1964efficiency is the best-known post-war case for a state that holds a large share of national wealth, @corneo2017capitalism proposes a public shareholder that borrows to buy equity and pays out its returns, and @musacchio2014reinventing, for example, analyse the modern state as majority and minority investor. The comparison between taxing and owning is often made with mismatched quantities, such as a tax of a quarter of turnover against a quarter of the equity. We state the three claims on the same firm exactly.'
   rationale: Framing of the model against prior work.
 - id: own-pw
   kind: source
@@ -1347,33 +1744,15 @@ claims:
     verified: false
     verification_note: Crossref abstract read.
     quote: 'in a static sense the theory is false: virtually any distribution of consumption between wage earners and owners of capital is compatible with continual private investment once an appropriate set of taxes and transfers is in place'
-- id: own-meade
-  kind: source
-  passage: '@meade1964efficiency proposed that the state hold a large share of national wealth so that its income could finance social spending,'
-  evidence:
-    citation_id: meade1964efficiency
-    locator: book
-    depth: identity
-    verified: false
-    verification_note: Identity only (OpenLibrary record); summary of the book's best-known proposal.
 - id: own-mus
   kind: source
-  passage: '@musacchio2014reinventing analyse the modern state as majority and minority investor,'
+  passage: '@musacchio2014reinventing, for example, analyse the modern state as majority and minority investor.'
   evidence:
     citation_id: musacchio2014reinventing
     locator: book
     depth: identity
     verified: false
     verification_note: Identity only; summary of the book's framework.
-- id: own-det
-  kind: source
-  passage: '@detter2015public argue for managing public commercial assets as a portfolio.'
-  evidence:
-    citation_id: detter2015public
-    locator: book
-    depth: identity
-    verified: false
-    verification_note: Identity only; summary of the book's argument.
 - id: model-setup
   kind: definition
   passage: Let a firm have sales $S$, costs $C$ and pre-tax profit $\pi = S - C$, with margin $m = \pi/S$. A turnover tax at rate $t$ collects $tS$. A profit tax at rate $\tau$ collects $\tau\pi$. An equity share $a$, with all after-tax profit paid out, receives $a(1-\tau)\pi$. The first identity is
@@ -1540,20 +1919,11 @@ claims:
   rationale: Gain decomposition, verified symbolically in the recorded run.
 - id: model-fair
   kind: interpretation
-  passage: 'At a fair price, $P = aV_0$, with no change of conduct and with the state valuing risk as the market does, each term is zero and $G = 0$. A stake bought at a fair price adds no expected net fiscal capacity: the state exchanges a sum of money, raised by taxation or borrowing, for an asset of the same value. This is the public-finance counterpart of the irrelevance result of @modigliani1958cost, applied to the identity of the holder of a claim instead of the mix of debt and equity. The recorded run confirms the decomposition and the zero-gain case symbolically.'
+  passage: 'At a fair price, $P = aV_0$, with no change of conduct and with the state valuing risk as the market does, each term is zero and $G = 0$. A stake bought at a fair price adds no expected net fiscal capacity: the state exchanges a sum of money, raised by taxation or borrowing, for an asset of the same value. Who holds a fairly priced claim does not change what it is worth; this is the public-finance counterpart of the irrelevance result of @modigliani1958cost, applied to the holder of a claim instead of the mix of debt and equity. The recorded run confirms the decomposition and the zero-gain case symbolically.'
   rationale: Consequence of the identity; analogy with the cited result.
-- id: model-mm
-  kind: source
-  passage: This is the public-finance counterpart of the irrelevance result of @modigliani1958cost, applied to the identity of the holder of a claim instead of the mix of debt and equity.
-  evidence:
-    citation_id: modigliani1958cost
-    locator: article
-    depth: identity
-    verified: false
-    verification_note: Cited for its well-known irrelevance result; identity only.
 - id: fp
   kind: interpretation
-  passage: A worked case shows where the apparent gain comes from. Suppose the firm pays after-tax dividends of 15 a year in perpetuity and investors require 6% for its risk. The equity is worth 250 and a 25% stake costs 62.5. If the state borrows at 3% to buy it, it receives dividends of 3.75 a year and pays interest of 1.875. The difference looks like a surplus, and discounting the dividends at the borrowing rate values the stake at 62.5 more than its price. At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. @arrow1970uncertainty showed that when risk is spread over many taxpayers and independent of national income, the state may ignore it. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here.
+  passage: A worked case shows where the apparent gain comes from. Suppose the firm pays after-tax dividends of 15 a year in perpetuity and investors require 6% for its risk. The equity is worth 250 and a 25% stake costs 62.5. If the state borrows at 3% to buy it, it receives dividends of 3.75 a year and pays interest of 1.875. The difference looks like a surplus, and discounting the dividends at the borrowing rate values the stake at 62.5 more than its price. At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition set out by @arrow1970uncertainty in their well-known paper. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
   rationale: Fair-price example; numerals bound individually.
 - id: fp-div
   kind: computation
@@ -1665,7 +2035,7 @@ claims:
     conditions: value at the borrowing rate minus price
 - id: fp-zero
   kind: computation
-  passage: At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. @arrow1970uncertainty showed that when risk is spread over many taxpayers and independent of national income, the state may ignore it. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here.
+  passage: At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition set out by @arrow1970uncertainty in their well-known paper. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1675,15 +2045,15 @@ claims:
     decimals: 0
     units: currency units
     conditions: net gain at market valuation
-- id: fp-al
+- id: fp-lucas
   kind: source
-  passage: '@arrow1970uncertainty showed that when risk is spread over many taxpayers and independent of national income, the state may ignore it.'
+  passage: for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
   evidence:
-    citation_id: arrow1970uncertainty
+    citation_id: lucas2014rebutting
     locator: article
     depth: identity
     verified: false
-    verification_note: Cited for its well-known result on public risk-bearing; identity only.
+    verification_note: Crossref record; the title states the argument; full text not inspected.
 - id: terms
   kind: interpretation
   passage: Each of the four terms identifies a condition under which ownership does add capacity.
@@ -1706,7 +2076,7 @@ claims:
   rationale: Reading of one term of the identity.
 - id: brown
   kind: interpretation
-  passage: The resource case also shows that a tax can reproduce ownership. @brown1948business showed that a tax at rate $\theta$ on a project's net cash flow, with full refund of negative cash flow, leaves the investor $(1-\theta)$ of every flow, so the sign of the project's present value and the investment decision are unchanged. The state's position is identical to that of a partner holding share $\theta$ who pays $\theta$ of every investment. @garnaut1975uncertainty turned the idea into a resource rent tax that collects only returns above a threshold. A state can therefore take a share of rents through the tax system without owning the firm, and the choice between the two contracts turns on risk-bearing, information and control. None of these results is new; the decomposition above only collects them in one identity so that *Ownership* can be tested term by term.
+  passage: The resource case also shows that a tax can reproduce ownership. @brown1948business showed that a tax at rate $\theta$ on a project's net cash flow, with full refund of negative cash flow, leaves the investor $(1-\theta)$ of every flow, so the sign of the project's present value and the investment decision are unchanged. The state's position is identical to that of a partner holding share $\theta$ who pays $\theta$ of every investment. A state can therefore take a share of rents through the tax system without owning the firm, and the choice between the two contracts turns on risk-bearing, information and control. None of these results is new; the decomposition above only collects them in one identity so that *Ownership* can be tested term by term.
   rationale: Summary of prior results.
 - id: brown-src
   kind: source
@@ -1717,15 +2087,6 @@ claims:
     depth: identity
     verified: false
     verification_note: Not inspected; cited for the well-known cash-flow tax equivalence.
-- id: garnaut-src
-  kind: source
-  passage: '@garnaut1975uncertainty turned the idea into a resource rent tax that collects only returns above a threshold.'
-  evidence:
-    citation_id: garnaut1975uncertainty
-    locator: article
-    depth: identity
-    verified: false
-    verification_note: Identity only.
 - id: endow
   kind: interpretation
   passage: Ownership also has a scale limit. An endowment that pays out a share $\rho$ of its assets each year finances spending equal to $\rho$ times its assets. To finance spending of 30% of GDP at a payout of 3% requires assets of 10 times GDP; to finance 3% of GDP requires assets equal to 1 times GDP.
@@ -1760,11 +2121,11 @@ claims:
     conditions: spending 3% of GDP, payout 3%
 - id: inv
   kind: interpretation
-  passage: 'The model predicts where public ownership should contribute most: where the state holds assets it acquired below market value, above all resource rents and reserves the state already holds. The official accounts of Singapore, Norway and China fit this prediction, and all three tax as well as own.'
-  rationale: Prediction from the model.
+  passage: The decomposition is an identity, so it predicts nothing about particular states; it says where a gain from ownership can come from. The official accounts of the three states most often called investor states illustrate its terms without testing them, and all three tax as well as own.
+  rationale: Scope of the illustrations.
 - id: sg
   kind: interpretation
-  passage: Singapore's constitution allows the government to spend in a financial year no more than half of the expected long-term real returns on the reserves managed by GIC, the Monetary Authority and Temasek [@sgconstitution, art. 142(1A)]. For the financial year 2026 the budget estimates this Net Investment Returns Contribution at S\$28.48 billion, against S\$37.77 billion from corporate income tax alone [@sgmof2026analysis]. The contribution is 17.4% of total revenue and 75% of corporate income tax receipts. It equals 20.7% of estimated expenditure, and the other 82.5% of revenue is operating revenue, mostly taxes. In the terms of the model, the contribution is the return on a holding the state already owns, and it adds capacity relative to taxation only to the extent that the holding was not bought at market prices with taxed or borrowed money.
+  passage: Singapore's constitution allows the government to spend in a financial year no more than half of the expected long-term real returns on the reserves managed by GIC, the Monetary Authority and Temasek [@sgconstitution, art. 142(1A)]. For the financial year 2026 the budget estimates this Net Investment Returns Contribution at S\$28.48 billion, against S\$37.77 billion from corporate income tax alone [@sgmof2026analysis]. The contribution is 17.4% of total revenue and 75% of corporate income tax receipts. It equals 20.7% of estimated expenditure, and the other 82.5% of revenue is operating revenue, mostly taxes. In the terms of the model, the contribution is the return on a holding the state already owns, and it adds capacity relative to taxation only through the price or valuation terms, to the extent that the holding was not bought at market prices with taxed or borrowed money; the sources read here do not show how the reserves were accumulated, so they do not identify which term operates.
   rationale: Official figures frozen in simulation/data/official_figures.json; ratios from the recorded run.
 - id: sg-const
   kind: source
@@ -1800,7 +2161,7 @@ claims:
     conditions: FY2026 estimates; the document also states 17.4%
 - id: sg-cit
   kind: computation
-  passage: and 75% of corporate income tax receipts. It equals 20.7% of estimated expenditure, and the other 82.5% of revenue is operating revenue, mostly taxes. In the terms of the model, the contribution is the return on a holding the state already owns, and it adds capacity relative to taxation only to the extent that the holding was not bought at market prices with taxed or borrowed money.
+  passage: and 75% of corporate income tax receipts. It equals 20.7% of estimated expenditure, and the other 82.5% of revenue is operating revenue, mostly taxes. In the terms of the model, the contribution is the return on a holding the state already owns, and it adds capacity relative to taxation only through the price or valuation terms, to the extent that the holding was not bought at market prices with taxed or borrowed money; the sources read here do not show how the reserves were accumulated, so they do not identify which term operates.
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1836,7 +2197,7 @@ claims:
     conditions: FY2026 estimates
 - id: 'no'
   kind: interpretation
-  passage: Norway's fiscal rule allows the state to spend, over time, only the expected real return of the Government Pension Fund Global, estimated at 3% [@norskpetroleum2026management]. The budget for 2027 uses NOK 608.4 billion of fund money, 2.7% of the assumed fund value of NOK 22,400 billion and 12.6% of mainland trend GDP [@stortinget2026innst]; at the end of 2025 the fund was worth NOK 21,268 billion [@nbim2026annual]. Since its first capital transfer in 1996 the fund has received the state's net cash flow from petroleum each year [@norskpetroleum2026management], and that cash flow is collected mostly through taxation. Of the state's expected net cash flow from petroleum in 2027, NOK 568.4 billion, taxes provide 61%, the State's Direct Financial Interest in petroleum licences 33% and dividends from its 67% stake in Equinor 4.3%; the marginal tax rate on petroleum profit is 78%, made of the 22% company tax and a special tax of 71.8% on a base net of company tax [@norskpetroleum2026revenues]. The subsoil belongs to the state, so the rent is public whichever instrument collects it, and the instrument that collects most of it is a tax on rent of the kind Brown and Garnaut and Clunies Ross described.
+  passage: 'Norway''s fiscal rule allows the state to spend, over time, only the expected real return of the Government Pension Fund Global, estimated at 3% [@norskpetroleum2026management]. The budget for 2027 uses NOK 608.4 billion of fund money, 2.7% of the assumed fund value of NOK 22,400 billion and 12.6% of mainland trend GDP [@stortinget2026innst]; at the end of 2025 the fund was worth NOK 21,268 billion [@nbim2026annual]. Since its first capital transfer in 1996 the fund has received the state''s net cash flow from petroleum each year [@norskpetroleum2026management], and that cash flow is collected mostly through taxation. Of the state''s expected net cash flow from petroleum in 2027, NOK 568.4 billion, taxes provide 61%, the State''s Direct Financial Interest in petroleum licences 33% and dividends from its 67% stake in Equinor 4.3%; the marginal tax rate on petroleum profit is 78%, made of the 22% company tax and a special tax of 71.8% on a base net of company tax [@norskpetroleum2026revenues]. The subsoil belongs to the state, so the rent is public whichever instrument collects it: this is the price term, a right the state holds without having bought it, and the instrument that collects most of it is a tax on rent.'
   rationale: Official figures frozen in simulation/data/official_figures.json; ratios from the recorded run.
 - id: no-rule
   kind: source
@@ -1860,7 +2221,7 @@ claims:
     quote: Det foreslås en bruk av fondsmidler på 608,4 mrd. kroner i statsbudsjettet for 2027.
 - id: no-share
   kind: computation
-  passage: 2.7% of the assumed fund value of NOK 22,400 billion and 12.6% of mainland trend GDP [@stortinget2026innst]; at the end of 2025 the fund was worth NOK 21,268 billion [@nbim2026annual]. Since its first capital transfer in 1996 the fund has received the state's net cash flow from petroleum each year [@norskpetroleum2026management], and that cash flow is collected mostly through taxation. Of the state's expected net cash flow from petroleum in 2027, NOK 568.4 billion, taxes provide 61%, the State's Direct Financial Interest in petroleum licences 33% and dividends from its 67% stake in Equinor 4.3%; the marginal tax rate on petroleum profit is 78%, made of the 22% company tax and a special tax of 71.8% on a base net of company tax [@norskpetroleum2026revenues]. The subsoil belongs to the state, so the rent is public whichever instrument collects it, and the instrument that collects most of it is a tax on rent of the kind Brown and Garnaut and Clunies Ross described.
+  passage: '2.7% of the assumed fund value of NOK 22,400 billion and 12.6% of mainland trend GDP [@stortinget2026innst]; at the end of 2025 the fund was worth NOK 21,268 billion [@nbim2026annual]. Since its first capital transfer in 1996 the fund has received the state''s net cash flow from petroleum each year [@norskpetroleum2026management], and that cash flow is collected mostly through taxation. Of the state''s expected net cash flow from petroleum in 2027, NOK 568.4 billion, taxes provide 61%, the State''s Direct Financial Interest in petroleum licences 33% and dividends from its 67% stake in Equinor 4.3%; the marginal tax rate on petroleum profit is 78%, made of the 22% company tax and a special tax of 71.8% on a base net of company tax [@norskpetroleum2026revenues]. The subsoil belongs to the state, so the rent is public whichever instrument collects it: this is the price term, a right the state holds without having bought it, and the instrument that collects most of it is a tax on rent.'
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -1937,7 +2298,7 @@ claims:
     conditions: Equinor dividend 24.7 over 568.4
 - id: cn
   kind: interpretation
-  passage: 'China is the case closest to the proposition as stated, a state that owns and runs a large part of industry. In 2025 the non-financial state-owned enterprises reported operating revenue of RMB 84.89 trillion and total profit of RMB 4.04 trillion, a margin of 4.8%, and taxes payable of RMB 5.88 trillion, 1.46 times their profit [@mof2026soe]. The state capital operating budget, which collects the owner''s share of profits, received RMB 854.6 billion, 21% of that profit, and transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital]. The two series differ in coverage and the ratios are indicative, but their order of magnitude is clear: the taxes payable by these firms are 6.88 times the revenue of the state capital budget. At the aggregate margin of 4.8%, a turnover levy of a quarter of sales would exceed profit several times over.'
+  passage: 'China is the case closest to the proposition as stated, a state that owns and runs a large part of industry. In 2025 the non-financial state-owned enterprises reported operating revenue of RMB 84.89 trillion and total profit of RMB 4.04 trillion, a margin of 4.8%, and taxes payable of RMB 5.88 trillion, 1.46 times their profit [@mof2026soe]. The state capital operating budget received RMB 854.6 billion, but the owner''s share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year''s, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital]. The two series differ in coverage and the ratios are indicative, but their order of magnitude is clear: the taxes payable by these firms are 8.85 times the owner''s share. At the aggregate margin of 4.8%, a turnover levy of a quarter of sales would exceed profit several times over.'
   rationale: Official figures frozen in simulation/data/official_figures.json; ratios from the recorded run.
 - id: cn-soe
   kind: source
@@ -1975,29 +2336,53 @@ claims:
     conditions: taxes payable over total profit
 - id: cn-cap
   kind: source
-  passage: The state capital operating budget, which collects the owner's share of profits, received RMB 854.6 billion, 21% of that profit, and transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
+  passage: The state capital operating budget received RMB 854.6 billion, but the owner's share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year's, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
   evidence:
     citation_id: mof2026capital
     locator: final accounts tables of 16 September 2026
     depth: fulltext
     verified: false
-    verification_note: Revenue and expenditure tables read; general budget revenue from the March 2026 report summary.
-    quote: 全国国有资本经营收入 | 6328.04 | 8546.39
-- id: cn-capshare
+    verification_note: 'Revenue table read again on 2026-12-09: profit income 6088.06, dividends 554.18, property-rights transfers 984.88, total 8546.39 (100 million yuan); profit income 148.0% of budget and 138.6% of 2024; transfer from the expenditure table; general budget revenue from the March 2026 report summary.'
+    quote: 一、利润收入 | 4112.98 | 6088.06 | 148.0 | 138.6
+- id: cn-owner
   kind: computation
-  passage: The state capital operating budget, which collects the owner's share of profits, received RMB 854.6 billion, 21% of that profit, and transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
+  passage: The state capital operating budget received RMB 854.6 billion, but the owner's share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year's, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
   evidence:
     file: simulation/output/results.json
     run_id: main
-    pointer: /official/china/state_capital_revenue_over_soe_profit
-    reported: 21%
+    pointer: /official/china/owner_share_rmb_billion
+    reported: '664.2'
+    scale: 1
+    decimals: 1
+    units: RMB billion
+    conditions: profit remittances plus dividends
+- id: cn-ownshare
+  kind: computation
+  passage: The state capital operating budget received RMB 854.6 billion, but the owner's share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year's, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /official/china/owner_share_over_soe_profit
+    reported: 16%
     scale: 100
     decimals: 0
     units: share of SOE profit
-    conditions: state capital revenue over SOE total profit
+    conditions: owner's share over SOE total profit
+- id: cn-sales
+  kind: computation
+  passage: The state capital operating budget received RMB 854.6 billion, but the owner's share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year's, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /official/china/asset_sales_share_of_state_capital_revenue
+    reported: 11.5%
+    scale: 100
+    decimals: 1
+    units: share of state capital revenue
+    conditions: property-rights transfers over total
 - id: cn-transfer
   kind: computation
-  passage: The state capital operating budget, which collects the owner's share of profits, received RMB 854.6 billion, 21% of that profit, and transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
+  passage: The state capital operating budget received RMB 854.6 billion, but the owner's share of profits, profit remittances and dividends, came to RMB 664.2 billion, 16% of that profit; RMB 98.5 billion, 11.5% of the total, came from selling state equity and property rights. Profit remittances were 148% of the budgeted amount and 138.6% of the previous year's, so 2025 was an unusually large year. The budget transferred RMB 565.3 billion to the general public budget, 2.6% of general budget revenue [@mof2026capital].
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2009,16 +2394,16 @@ claims:
     conditions: transfer over general public budget revenue
 - id: cn-ratio
   kind: computation
-  passage: the taxes payable by these firms are 6.88 times the revenue of the state capital budget.
+  passage: the taxes payable by these firms are 8.85 times the owner's share.
   evidence:
     file: simulation/output/results.json
     run_id: main
-    pointer: /official/china/taxes_payable_over_state_capital_revenue
-    reported: '6.88'
+    pointer: /official/china/taxes_payable_over_owner_share
+    reported: '8.85'
     scale: 1
     decimals: 2
     units: ratio
-    conditions: SOE taxes payable over state capital revenue
+    conditions: SOE taxes payable over profit remittances plus dividends
 - id: cn-margin2
   kind: computation
   passage: At the aggregate margin of 4.8%, a turnover levy of a quarter of sales would exceed profit several times over.
@@ -2033,7 +2418,7 @@ claims:
     conditions: aggregate SOE margin
 - id: cx
   kind: interpretation
-  passage: Two counterexamples show that ownership settles nothing about who controls the wealth. After the banking crisis of the early 1930s, Fascist Italy created the Istituto per la Ricostruzione Industriale, which purchased the equity holdings of the ailing banks and took a controlling stake in the banks themselves [@bancaditalia_history]. An authoritarian regime thereby became the controlling owner of the major banks and of the equity they held. Eskom, South Africa's state-owned electricity company, reported a company loss of R12,317 million for the year to March 2025 and received R64 billion of debt relief from the government during that year, R140 billion since the debt relief law of 2023 [@eskom2025afs]. Here the control term of the model is negative and the public owner pays.
+  passage: 'Two counterexamples show that ownership settles nothing about who controls the wealth. After the banking crisis of the early 1930s, Fascist Italy created the Istituto per la Ricostruzione Industriale, which purchased the equity holdings of the ailing banks and took a controlling stake in the banks themselves [@bancaditalia_history]. An authoritarian regime thereby became the controlling owner of the major banks and of the equity they held. Eskom, South Africa''s state-owned electricity company, reported a group profit of R16,047 million for the year to March 2025, the group''s first profit since 2017 according to its directors, while the holding company lost R12,317 million; the government gave it R64 billion of debt relief during that year and R140 billion since the debt relief law of 2023 [@eskom2025afs]. The return to profit came with the public owner carrying its debt: here the control term of the model has been negative and the public owner pays.'
   rationale: Counterexamples; figures bound below.
 - id: cx-iri
   kind: source
@@ -2046,21 +2431,33 @@ claims:
     verification_note: Banca d'Italia history page read.
 - id: cx-eskom
   kind: source
-  passage: Eskom, South Africa's state-owned electricity company, reported a company loss of R12,317 million for the year to March 2025 and received R64 billion of debt relief from the government during that year, R140 billion since the debt relief law of 2023 [@eskom2025afs].
+  passage: Eskom, South Africa's state-owned electricity company, reported a group profit of R16,047 million for the year to March 2025, the group's first profit since 2017 according to its directors, while the holding company lost R12,317 million; the government gave it R64 billion of debt relief during that year and R140 billion since the debt relief law of 2023 [@eskom2025afs].
   evidence:
     citation_id: eskom2025afs
     locator: PDF pp. 4, 10, 41
     depth: fulltext
     verified: false
-    verification_note: Income statements and directors' report read.
-    quote: Eskom received R64 billion of debt relief support from government during the year
+    verification_note: Income statements (group profit R16,047 million; company loss R12,317 million) and directors' report ('the first profit recorded by the group since 2017'; debt relief) read.
+    quote: This is the first profit recorded by the group since 2017
+- id: v-rs-8
+  kind: computation
+  passage: 8 states broke down without one. |
+  evidence:
+    file: simulation/output/results.json
+    run_id: main
+    pointer: /check_a/by_code/N/breakdowns
+    reported: '8'
+    scale: 1
+    decimals: 0
+    units: states
+    conditions: 'non-R breakdowns: N breakdowns, with no S breakdowns'
 - id: v-imp
   kind: interpretation
-  passage: '| *Impossibility* | Not supported | The republic of 1848 levied a new direct tax, and its constitution guaranteed property and public debt while making assistance conditional on resources. |'
+  passage: '| *Impossibility* | Not supported | The republic of 1848 levied a new direct tax at once, at a political cost; its constitution guaranteed property and public debt without condition, work only within its resources and relief only failing the family. |'
   rationale: Verdict drawn from the evidence bound in the body.
 - id: v-rs
   kind: interpretation
-  passage: '| *Revolution*, strong | Not supported | Interwar mechanisms identified in Italy and Germany do not pass through 1848. |'
+  passage: '| *Revolution*, strong | Not supported | Czechoslovakia and France survived with a defeated revolution; 8 states broke down without one. |'
   rationale: Verdict drawn from the evidence bound in the body.
 - id: v-care
   kind: interpretation
@@ -2068,7 +2465,7 @@ claims:
   rationale: Verdict drawn from the evidence bound in the body.
 - id: v-debt
   kind: interpretation
-  passage: '| *Debt* | Contradicted | Central tax shares rose across both wars, more in belligerents. |'
+  passage: '| *Debt* | Not supported | The wars did not shrink the tax state; other readings make no fiscal prediction. |'
   rationale: Verdict drawn from the evidence bound in the body.
 - id: v-own
   kind: interpretation
@@ -2076,11 +2473,11 @@ claims:
   rationale: Verdict drawn from the evidence bound in the body.
 - id: v-rw
   kind: interpretation
-  passage: '| *Revolution*, weak | Not supported | Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode. |'
+  passage: '| *Revolution*, weak | Not supported | Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode; the survival of reform states coincides with a pre-1914 democratic legacy, and the data cannot separate the two. |'
   rationale: Verdict drawn from the recorded check.
 - id: v-r-bd
   kind: computation
-  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode.
+  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2092,7 +2489,7 @@ claims:
     conditions: primary coding
 - id: v-r-n
   kind: computation
-  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode.
+  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2104,7 +2501,7 @@ claims:
     conditions: primary coding
 - id: v-n-bd
   kind: computation
-  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode.
+  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2116,7 +2513,7 @@ claims:
     conditions: primary coding
 - id: v-n-n
   kind: computation
-  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode.
+  passage: Breakdown in 3 of 5 states with a defeated revolution against 8 of 13 with no episode
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2128,11 +2525,11 @@ claims:
     conditions: primary coding
 - id: conditional
   kind: interpretation
-  passage: 'A conditional version of the historical thesis remains open. It would hold that where the settlement of 1848 left mass political claims without institutions that could absorb them, later crises were more likely to end in authoritarian rule. To support it, a study would have to name the institutions created or blocked in 1848 (franchise rules, the terms of peasant emancipation, the legal status of workers'' associations, the organisation of conservatives), show that they persisted to 1918, and show that they changed the interwar mechanisms that the quantitative studies identify: the response of landowners and local elites to socialist gains, the associational networks through which Nazi membership spread, and the fiscal choices of 1930 to 1932. The check in this paper does not reach that level; it shows only that a defeated revolution, coded at the level of states, does not sort the interwar outcomes. A conditional version of the fiscal thesis is clearer. Public ownership adds fiscal capacity where the state holds rights below their market value, above all natural resource rents, and the evidence from Norway and Singapore shows such holdings financing a substantial share of spending alongside taxation. Whether democratically governed public wealth makes social rights more durable is a separate question, and the cases of Fascist Italy and of loss-making public utilities show that ownership alone settles nothing about who controls the wealth or to what end.'
+  passage: 'A conditional version of the historical thesis remains open. It would hold that where the settlement of 1848 left mass political claims without institutions that could absorb them, later crises were more likely to end in authoritarian rule. To support it, a study would have to name the institutions created or blocked in 1848 (franchise rules, the terms of peasant emancipation, the legal status of workers'' associations, the organisation of conservatives), show that they persisted to 1918, and show that they changed the interwar mechanisms that the quantitative studies identify: the response of landowners and local elites to socialist gains, the associational networks through which Nazi membership spread, and the fiscal choices of 1930 to 1932. The check in this paper does not reach that level; it shows only that a defeated revolution, coded at the level of states, does not sort the interwar outcomes. A conditional version of the fiscal thesis is clearer. Public ownership adds fiscal capacity where the state holds rights below their market value, above all natural resource rents, and the evidence from Norway shows such a holding financing a substantial share of spending alongside taxation. Whether democratically governed public wealth makes social rights more durable is a separate question, and the cases of Fascist Italy and of loss-making public utilities show that ownership alone settles nothing about who controls the wealth or to what end.'
   rationale: Statement of what would be needed; years refer to periods named in the body.
 - id: availability
   kind: definition
-  passage: 'The code, the frozen Boix-Miller-Rosato file and the execution receipts are in https://github.com/piatra-institute/papers-unfinished-social-republic. The Boix-Miller-Rosato Dichotomous Coding of Democracy, version 4.0 (Harvard Dataverse, doi:10.7910/DVN/FENWWR, file democracy-v4.0.tab) is redistributed under its CC0 1.0 dedication. Andersson and Brambor, Financing the State, version 1.0 (Swedish National Data Service, SND 1148, doi:10.5878/k4sc-by49) is openly accessible but states no licence, so the repository does not redistribute it: `simulation/fetch_data.py` downloads the archive and checks its SHA-256 hash, and only results derived from it are committed. The official figures used in the section on investor states are transcribed with their sources, dates and reference periods in `simulation/data/official_figures.json`.'
+  passage: The repository https://github.com/piatra-institute/papers-unfinished-social-republic holds the code, the frozen Boix-Miller-Rosato file and the execution receipts. The Boix-Miller-Rosato Dichotomous Coding of Democracy, version 4.0 (Harvard Dataverse, doi:10.7910/DVN/FENWWR, file democracy-v4.0.tab) is redistributed under its CC0 1.0 dedication. Andersson and Brambor, Financing the State, version 1.0 (Swedish National Data Service, SND 1148, doi:10.5878/k4sc-by49) is openly accessible but states no licence, so the repository does not redistribute it. A download script fetches the archive and checks its SHA-256 hash, and only results derived from it are committed; the script is `simulation/fetch_data.py`. The official figures used in the section on investor states are transcribed with their sources, dates and reference periods in `simulation/data/official_figures.json`.
   rationale: Data availability; version numbers and licences as recorded in sources.md.
 runs:
 - id: main
