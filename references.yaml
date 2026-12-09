@@ -93,7 +93,8 @@ references:
     author: [{family: Miller, given: Michael}, {family: Boix, given: Carles}, {family: Rosato, given: Sebastian}]
     title: Boix-Miller-Rosato Dichotomous Coding of Democracy, 1800-2020
     publisher: Harvard Dataverse
-    version: '1 (data version 4.0)'
+    version: '1'
+    note: data version 4.0
     issued: {date-parts: [[2022]]}
     DOI: 10.7910/DVN/FENWWR
   - id: andersson2020financing

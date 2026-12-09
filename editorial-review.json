@@ -1,0 +1,60 @@
+{
+  "manuscript_sha256": "da5b51fba5cab6016b4677dba162b6324a580277dc54cc9296814745f39d76a2",
+  "reviewed": "2026-12-09",
+  "reviewer": {
+    "tool": "claude-code",
+    "model": "claude-opus-5-5",
+    "family": "anthropic"
+  },
+  "authors": [
+    {
+      "tool": "claude-code",
+      "model": "claude-opus-5-5",
+      "family": "anthropic"
+    }
+  ],
+  "full_read": true,
+  "argument_review": true,
+  "structure_review": true,
+  "voice_review": true,
+  "source_review": true,
+  "final_read": true,
+  "open_findings": {
+    "blocker": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "notes": "All 31 expected findings are closed: the 30 that round 3 closed are untouched or kept intact by the diff, and R3-closure3-NR1 is fixed (the 'well-known' marker is gone from line 100 and its claims). The two round-3 visual defects are fixed: PDF p. 6 prints '(§ 4 of Imperial Patent ... 1848)' with a no-break space between § and 4, and the BMR entry on p. 18 prints 'Version 1.' (DataCite records version 1.0). The note 'data version 4.0' does not print in the bibliography, but the Code and data availability section on p. 16 still gives version 4.0 and the file name. No new problems. Claims coverage is complete. at-1 is supported at fulltext depth from the archive.org OCR of the patent; the other 64 source verdicts are carried forward as they were. All 20 pages were inspected, with no visual defects.",
+  "contribution": {
+    "verdict": "useful synthesis",
+    "assessment": "Unchanged by this round, which edits one citation, one clause and one bibliography field. The paper separates a composite thesis into five testable propositions and tests each against primary legal texts, an 1848 coding of interwar breakdowns fixed before the outcome data were loaded and a fiscal accounting identity; the components (Sonderweg critique, displacement effect, Brown-tax equivalence, Modigliani-Miller and Arrow-Lind) are known, and the contribution is their joint test with negative results reported as they came out, not a new result."
+  },
+  "reports": [
+    {
+      "path": "reviews/2026-11-referee-claude.json",
+      "sha256": "a0461056197c4a17b4ba4691bbaa7d48cbb89fe22dfa93c8d9f4e5fd8166df0c"
+    },
+    {
+      "path": "reviews/2026-11-closure-round1.json",
+      "sha256": "a1b2609bf93c70820c356ca013e33366e8487c6afcca0de92bf8985e536cd249"
+    },
+    {
+      "path": "reviews/2026-11-closure-round2.json",
+      "sha256": "85bd680c24280c7ddda4548cd5054f132e6456c0aec0b65bc5b8151b1aa7033f"
+    },
+    {
+      "path": "reviews/2026-11-closure-round3.json",
+      "sha256": "ed60c745ca8e24bc42d2e6af02d78f66b5014015deda81a0977c2bc92ce79725"
+    },
+    {
+      "path": "reviews/2026-11-closure-round4.json",
+      "sha256": "9e9e2597c8c4cc7979c420a42bcf7f86f41f877e9fc12bf6b9b131c555e4238a"
+    }
+  ],
+  "remaining": "No open findings recorded.",
+  "independence_exception": {
+    "authorized_by": "owner",
+    "date": "2026-12-09",
+    "reason": "The owner asked on 2026-12-09 for review by separate Claude agents instead of Codex or Gemini (Codex usage limit reached until 2026-12-10)."
+  }
+}

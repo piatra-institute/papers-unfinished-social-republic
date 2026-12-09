@@ -1,0 +1,297 @@
+{
+  "paper": "The Unfinished Social Republic: 1848, Fascism and Public Ownership",
+  "central_claims": [
+    "Impossibility is not supported: the French texts of 1848 show a republic that raised direct taxes by 45% by decree and wrote taxation into its constitution, while ranking the claims of property and creditors above those of the needy.",
+    "Revolution is not supported: in a protocol-fixed coding, interwar democratic breakdown (BMR data, 1919-1938) struck 3 of 5 states whose 1848 revolution was defeated and 8 of 13 with no 1848 episode (one-sided Fisher p = 0.455; 0.024 to 0.944 across 128 codings); the 0 of 5 breakdowns among states that kept an 1848 reform (p = 0.037) is attributed to confounders.",
+    "Care is not supported: Klara Hitler received surgery and medical care in 1907, her cancer was incurable, and the chain to 1933 is untestable.",
+    "Debt is contradicted: central government tax shares of GDP (Andersson-Brambor) rose across both world wars, in 9 of 9 and 11 of 13 belligerents, more than in the comparison group (exact permutation p = 0.0032 and 0.0022).",
+    "Ownership is false as stated: an exact four-term identity shows a stake bought at a fair price adds no expected fiscal capacity; capacity comes from below-value acquisition, cheaper risk-bearing or control; Singapore, Norway and China tax as well as own, and Fascist Italy's IRI and Eskom show that ownership settles nothing about control."
+  ],
+  "contribution": {
+    "verdict": "useful synthesis",
+    "what_is_new": "It splits an unattributed composite thesis into five propositions and gives each a separate verdict. The new empirical piece is a protocol-fixed R/S/N coding of 1848 outcomes against BMR interwar breakdowns, with all 128 alternative codings enumerated and exact tests. It is underpowered (power at most 0.61 even if every R state broke down) and its one positive association (S states survive) is not separated from democratic legacy. The war check replicates the known displacement effect on the Andersson-Brambor series. The ownership identity collects Brown, Modigliani-Miller and Arrow-Lind results, as the paper says. Reading the 1848 legal texts at primary level is useful, apart from the art. 13 omission (F1). All headline numbers reproduce exactly: rerunning run_all.py gave a byte-identical results.json (sha256 fb0fde8a...), 7 tests pass, and independent scipy recomputation of the Fisher and permutation tests matches.",
+    "closest_prior_work": [
+      {
+        "work": "Cornell, Møller and Skaaning, Democratic Stability in an Age of Crisis: Reassessing the Interwar Period (Oxford UP, 2020)",
+        "identifier": "doi:10.1093/oso/9780198858249.001.0001",
+        "how_verified": "Crossref record and abstract",
+        "relation": "Quantitative study of interwar democratic survival that finds democratic legacies and associational strength decisive; the paper's S-code result is close to this finding and is not tested against it."
+      },
+      {
+        "work": "Ertman, 'Democracy and Dictatorship in Interwar Western Europe Revisited', World Politics 50 (1998) 475-505",
+        "identifier": "doi:10.1017/S0043887100012880",
+        "how_verified": "Crossref record",
+        "relation": "Explains interwar outcomes through nineteenth-century parliamentarism and associational life; the nearest historical-sociological precedent for a nineteenth-century cause of interwar breakdown."
+      },
+      {
+        "work": "Blackbourn and Eley, The Peculiarities of German History (Oxford UP, 1984); Taylor, The Course of German History (1945)",
+        "identifier": "OpenLibrary OL2700233W; OL489527W",
+        "how_verified": "OpenLibrary search records",
+        "relation": "The Sonderweg thesis (1848 as the failed turning point leading to Nazism) and its main critique; the Revolution proposition restates the thesis, and the paper's verdict repeats parts of the critique."
+      },
+      {
+        "work": "Polanyi, The Great Transformation (1944)",
+        "identifier": "OpenLibrary OL3617884W",
+        "how_verified": "OpenLibrary search record",
+        "relation": "Classic thesis tying the contradictions of the nineteenth-century liberal settlement to fascism and the world wars; the composite thesis under test closely resembles it."
+      },
+      {
+        "work": "Scheve and Stasavage, 'The Conscription of Wealth', International Organization 64 (2010) 529-561",
+        "identifier": "doi:10.1017/S0020818310000226",
+        "how_verified": "Crossref record and abstract",
+        "relation": "Difference-in-differences of WWI participants and non-participants on tax progressivity; the paper's Debt check is a level-of-taxation analogue with a weaker comparison group."
+      },
+      {
+        "work": "Garnaut and Clunies Ross, 'Uncertainty, Risk Aversion and the Taxing of Natural Resource Projects', Economic Journal 85 (1975) 272-287",
+        "identifier": "doi:10.2307/2230992",
+        "how_verified": "Crossref record",
+        "relation": "Resource rent tax; with Brown (1948) it already contains the tax-equals-equity equivalence the decomposition collects."
+      },
+      {
+        "work": "Lucas, 'Rebutting Arrow and Lind: why governments should use market rates for discounting', Journal of Natural Resources Policy Research 6 (2014) 85-91",
+        "identifier": "doi:10.1080/19390459.2013.874106",
+        "how_verified": "Crossref record",
+        "relation": "States the paper's valuation-term argument (the equity premium is compensation for risk taxpayers bear)."
+      },
+      {
+        "work": "Corneo, Is Capitalism Obsolete? (Harvard UP, 2017)",
+        "identifier": "doi:10.4159/9780674982550",
+        "how_verified": "Crossref record",
+        "relation": "Modern proposal for a debt-financed public shareholder capturing the equity premium, the position the worked example argues against."
+      },
+      {
+        "work": "Gossez, 'La résistance à l'impôt: les quarante-cinq centimes', Bibliothèque de la Révolution de 1848 (1953)",
+        "identifier": "doi:10.3406/r1848.1953.2406",
+        "how_verified": "Crossref record",
+        "relation": "Standard study of the resistance to the 45-centime tax that the paper uses as evidence against Impossibility."
+      }
+    ],
+    "strongest_feasible_extension": "Turn the 1848 check into a test of whether 1848 adds anything to pre-1914 democratic experience. The BMR file already in simulation/data codes every state back to 1800, so one can pre-register a legacy measure (for example, BMR democracy years 1880-1913) and an exact stratified test (exact conditional logistic or Mantel-Haenszel) of the S code within legacy strata, enumerated over the same 128 codings. The falsifiable prediction: if lasting 1848 reform matters beyond democratic legacy, S states should outperform non-S states with comparable pre-1914 democratic experience (France, Greece, the United Kingdom, Norway). An exploratory pass suggests they may not: with at least 10 democracy years in 1880-1913, 1 of 9 legacy states broke down against 10 of 14 others (two-sided p = 0.0094), all 5 S states are in the legacy group, and within it S states went 0 of 5 against 1 of 4 for the rest. This would settle the paper's one positive association and set it against Cornell, Møller and Skaaning (2020)."
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "major",
+      "category": "source-support",
+      "location": "Abstract; France in 1848, paragraphs 3-4; Verdicts table, Impossibility row",
+      "passage": "property and the state's creditors are guaranteed without condition, while assistance to the needy is owed within the limits of the republic's resources, the guaranteed work of February has become the freedom to work, and the preamble promises lower spending and lower taxes.",
+      "problem": "The headline reading of the 1848 Constitution (abstract: 'assistance only within its resources'; verdict table: 'making assistance conditional on resources') misstates the text. In preamble VIII the clause 'dans les limites de ses ressources' qualifies only the provision of work; relief to those unable to work is conditioned on the absence of family ('à défaut de la famille'), not on resources. The paper's summary of art. 13 also omits that article's final clause, which provides assistance to abandoned children, the infirm and the destitute elderly with no resource limit. The 'ranking of claims' survives in weaker form (work-provision limited by resources, relief subsidiary to the family), but the specific contrast the abstract draws is not what the text says.",
+      "evidence": "Fetched the Conseil constitutionnel text cited as constitution1848 (curl of https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-de-1848-iie-republique). Preamble VIII: '...soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler.' Art. 13, final clause: '...elle fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir.' The paper's art. 13 sentence (PAPER.md line 33) stops at public works 'propres à employer les bras inoccupés'.",
+      "repair": "Restate the contrast exactly: work is owed within the limits of resources, relief is owed failing the family, and art. 13 promises assistance to abandoned children, the infirm and the destitute elderly. Quote the art. 13 assistance clause, and revise the abstract and the verdict row to match.",
+      "confidence": "high"
+    },
+    {
+      "id": "F2",
+      "severity": "major",
+      "category": "reality-check",
+      "location": "France in 1848, paragraph 2; Verdicts table, Impossibility row",
+      "passage": "Within three weeks of its proclamation, a republic that would make every adult man a voter raised its direct taxes by almost half; the burden fell on every payer of the four direct taxes, the land-tax surcharge on owners alone, while the workshops employed men in Paris.",
+      "problem": "The 45-centime surcharge is the paper's main evidence against Impossibility ('in 1848 the French state could tax'), but the paper leaves out what is best documented about it: it met widespread rural resistance, including fiscal riots, and it is the standard example of how the Second Republic turned the peasantry against itself before the December 1848 presidential election. The decree also gives its purposes as aid to work, industry and commerce and the reorganisation of the army, and the minister's report sets it against a Treasury crisis (floating debt, savings banks). Juxtaposing it with the Paris workshops (which cost about 14.2 million francs in all) suggests that it financed social relief. The episode supports 'the state could levy a tax'. Whether a tax-financed social programme was politically sustainable, which is what Impossibility is about, is left unexamined, and the omitted evidence cuts the other way.",
+      "evidence": "Actes officiels OCR (archive.org actesofficielsd00frangoog_djvu.txt, line ~7800): the decree's recitals ('que de puissants secours soient immédiatement donnés au travail, à l'industrie, au commerce'; 'réorganiser les forces militaires de la République') and the following 'Deuxième rapport' on the floating debt. Potton PDF p. 17: itemised workshop total 14,174,987 francs. Resistance: Gossez, 'La résistance à l'impôt: les quarante-cinq centimes', Bibliothèque de la Révolution de 1848, 1953 (Crossref DOI 10.3406/r1848.1953.2406); HiSCoD records of 1848 fiscal riots (for example Espalion, 5 August 1848) surfaced by a web search that cites Gossez.",
+      "repair": "Report the recitals of the 16 March decree, what the surcharge yielded and the resistance to it (cite Gossez 1953), and restate the Impossibility verdict at its scale: the state could legally levy a large direct tax, but levying it carried a political cost that bears on the proposition.",
+      "confidence": "medium"
+    },
+    {
+      "id": "F3",
+      "severity": "major",
+      "category": "statistics",
+      "location": "The 1848 experience and the interwar outcome, paragraphs 4-7; Verdicts table, Revolution weak row",
+      "passage": "The pattern fits the comparative literature better than it fits *Revolution*: the survivors in these data are marked by an early settlement that lasted, close to the liberal and social-democratic paths that Luebbert describes, and coding a defeated revolution does not improve the prediction.",
+      "problem": "The verdict on the weak form rests on one of the two pre-specified contrasts (R against S plus N). The weak form as the paper words it ('where the social and political demands of 1848 were defeated, democracy later proved more fragile') is matched at least as well by the second contrast, S against R plus N, where the 1848 demands were met rather than defeated or never raised. That contrast runs in the thesis's direction (0 of 5 against 11 of 18, two-sided p = 0.037). The N group, which the paper uses as the baseline, combines states where 1848 movements were pre-empted or repressed (the Russian Empire's territories, Spain) with Britain and Scandinavia, so it is not a clean 'no defeat' control. The paper then credits the S association to the comparative literature, a step it concedes the check cannot support ('cannot separate the lasting reform of 1848 from those traits'). No correction is made for the two contrasts, two outcomes and 128 codings. The test is also weaker than the paper's wording suggests.",
+      "evidence": "Recomputed from simulation/data/bmr_democracy_v4.0.tab with scipy.stats.fisher_exact: R vs rest [[3,2],[8,10]] one-sided p = 0.4551; S vs rest [[0,5],[11,7]] two-sided p = 0.0373, one-sided 0.0235; R vs S alone [[3,2],[0,5]] one-sided p = 0.083 (hypergeometric 21/252); R vs N only, across 128 codings, one-sided p from 0.160 to 0.981. Power of the one-sided R test at alpha 0.05 with 5 vs 18 units and a 44% baseline: 0.22 if the true R rate is 80%, 0.61 even if it is 100% (exact enumeration). Exploratory: with at least 10 BMR democracy years in 1880-1913 as a legacy indicator, 1 of 9 legacy states broke down against 10 of 14 others (two-sided p = 0.0094), and all 5 S states fall in the legacy group.",
+      "repair": "Call the weak form 'not supported by the R contrast; the S contrast is consistent with it but confounded', report the exact power, and replace the claim that the pattern 'fits the comparative literature better' with a test that conditions on pre-1914 democratic experience (see strongest_feasible_extension).",
+      "confidence": "medium"
+    },
+    {
+      "id": "F4",
+      "severity": "major",
+      "category": "correctness",
+      "location": "The wars and the tax state, paragraphs 1 and 3; Verdicts table, Debt row ('Contradicted')",
+      "passage": "*Debt* treats the world wars as the payment of a debt owed by a contradictory fiscal arrangement. Taken as a historical hypothesis, it predicts that the wars should have ended or reduced the tax state.",
+      "problem": "The verdict 'Contradicted' depends on a bridge the paper asserts without argument: that 'the wars settled a debt incurred by the tax state' implies the wars ended or shrank the tax state. Nothing in the proposition as stated (line 20) entails that. A larger post-war tax state, much of it servicing war debt, fits a reading in which the wars were the occasion on which the bill was paid. The data show a well-known fact, the wartime displacement of tax levels (Peacock and Wiseman; Scheve and Stasavage, both cited), which the paper says the displacement account predicts. They cannot tell the proposition's readings apart, so 'Contradicted' overstates what the test shows.",
+      "evidence": "PAPER.md line 20 defines Debt as 'the wars of 1914 to 1918 and 1939 to 1945 settled a debt incurred by the tax state'; line 69 adds the 'predicts... ended or reduced' operationalisation; line 75 concludes 'which is the opposite of what *Debt* asserts'. Nothing in the text or the brief derives the shrinkage prediction from the proposition.",
+      "repair": "State the operationalisation as the paper's choice, give the competing reading, and narrow the verdict to 'the wars did not shrink the tax state; the proposition makes no testable fiscal prediction beyond that', or derive a prediction that discriminates between readings.",
+      "confidence": "medium"
+    },
+    {
+      "id": "F5",
+      "severity": "major",
+      "category": "statistics",
+      "location": "The wars and the tax state, paragraphs 2 and 3; Verdicts table, Debt row",
+      "passage": "The wars did not liquidate the tax state. They were the occasions on which it grew most, in belligerents more than in others, and the growth persisted after the fighting stopped, as the displacement account predicts.",
+      "problem": "'More in belligerents' and the permutation p-values (0.0032, 0.0022) compare European, settler and (in WW2) Japanese belligerents with a comparison group that is mostly Latin American (8 of 15 countries in WW1, plus Japan; 8 of 12 in WW2), whose central tax shares depended on trade and customs and fell when trade collapsed. The groups differ in region, income and tax structure as well as in belligerency. Against European neutrals alone the WW1 excess shrinks to 1.30 points (exact permutation p = 0.43), and to 0.34 points (p = 0.61) without the United Kingdom; the WW2 excess is 5.39 points (p = 0.12). The rise within belligerents is robust (WW1 sign test 9 of 9). The war-specific excess is not established for WW1 and is weak for WW2.",
+      "evidence": "Independent exact permutation tests on the per-country displacements in simulation/output/results.json (script ran all splits): WW1 belligerents (mean 3.72) vs Denmark, Finland, Netherlands, Norway, Spain, Sweden (mean 2.42): difference 1.30, p = 0.427 over 5,005 splits; excluding the UK: 0.34, p = 0.607. WW2 belligerents (8.66) vs Ireland, Portugal, Sweden, Switzerland (3.26): 5.39, p = 0.118. Non-European comparison means: WW1 -0.46 (8 Latin American countries and Japan), WW2 1.48 (8 Latin American countries). grep of PAPER.md and references.yaml for Sonderweg, Polanyi, Taylor, Eley, Cornell, Ertman, Lucas, Corneo, Binion, Gossez: 0 matches.",
+      "repair": "Report the within-Europe comparison next to the pooled one, or control for customs dependence (the Andersson-Brambor file has centaxcustomssh); restrict 'more in belligerents' to what survives.",
+      "confidence": "high"
+    },
+    {
+      "id": "F6",
+      "severity": "major",
+      "category": "missing-literature",
+      "location": "The 1848 experience and the interwar outcome, paragraphs 1-2; Five propositions",
+      "passage": "Neither form is the same as the claim that interwar fascism had roots in the nineteenth century, which almost every historian accepts in some version.",
+      "problem": "The Revolution proposition is the German Sonderweg thesis generalised: the failure of 1848 as the 'turning point at which German history failed to turn', followed by authoritarian continuity to 1933 (A. J. P. Taylor), and the large critique of that thesis (Blackbourn and Eley). The whole five-part thesis, a nineteenth-century liberal settlement whose contradictions produced fascism and the world wars, also follows Polanyi's The Great Transformation. The paper engages neither, so it tests an unattributed thesis without the literature that has already argued over it. For the Revolution check, the Blackbourn-Eley critique of using 1848 as the decisive break is the direct precedent.",
+      "evidence": "OpenLibrary: Blackbourn and Eley, The Peculiarities of German History (Oxford UP, 1984), /works/OL2700233W; Taylor, The Course of German History (1945), /works/OL489527W; Polanyi, The Great Transformation (1944), /works/OL3617884W. references.yaml cites none of them, and grep of PAPER.md finds no 'Sonderweg', 'Polanyi', 'Taylor' or 'Eley'.",
+      "repair": "Attribute the thesis to its nearest scholarly versions (Taylor and the Sonderweg school; Polanyi), and set the R-code result against the Blackbourn-Eley critique.",
+      "confidence": "high"
+    },
+    {
+      "id": "F7",
+      "severity": "major",
+      "category": "missing-literature",
+      "location": "The 1848 experience and the interwar outcome, paragraphs 2 and 7",
+      "passage": "The S result is the stronger association in these data, but the five S states are small states of north-western Europe whose constitutional traditions predate 1848, and the check cannot separate the lasting reform of 1848 from those traits, from wealth or from the class coalitions that @luebbert1991liberalism describes.",
+      "problem": "The closest quantitative prior work on interwar democratic survival is missing. Cornell, Møller and Skaaning (2020) test interwar democratic stability across Europe and identify democratic legacies and the strength of associational life and parties as the main predictors. Ertman (1998) explains interwar Western European outcomes by nineteenth-century patterns of parliamentarism and associational life. The paper's S result (lasting early settlements survive) is close to what those works report, and its proposed reading needs them as the benchmark. Without them, the novelty claim for the 1848 check ('Our search found no study...') is not measured against the right literature.",
+      "evidence": "Crossref: Cornell, Møller, Skaaning, Democratic Stability in an Age of Crisis (OUP 2020), DOI 10.1093/oso/9780198858249.001.0001; abstract: 'the book emphasizes the importance of democratic legacies and the strength of the associational landscape... for the chances of democratic survival'. Ertman, 'Democracy and Dictatorship in Interwar Western Europe Revisited', World Politics 50 (1998) 475-505, DOI 10.1017/S0043887100012880. Neither is in references.yaml.",
+      "repair": "Cite and engage both; frame the S result as a test of whether 1848 adds to democratic legacy, and run that test with the BMR data already in the repository.",
+      "confidence": "high"
+    },
+    {
+      "id": "F8",
+      "severity": "minor",
+      "category": "reproducibility",
+      "location": "The wars and the tax state, paragraph 2",
+      "passage": "against 2.08 points in the comparison group, where 11 of 12 also rose; the permutation test of the difference of 6.58 points gives $p = 0.0022$.",
+      "problem": "The Andersson-Brambor file has centaxgdp = 0.0 for Portugal in 1935 while centaxtot is missing, which marks a missing value computed as zero. analysis.load_ab drops only blanks and Stata codes such as '.a', so the zero enters Portugal's 1934-38 mean. That turns Portugal's WW2 displacement from -0.25 to +1.51. Corrected: 10 of 12 comparison countries rose, mean 1.93, difference 6.73, p = 0.0019. The direction of the result is unchanged.",
+      "evidence": "Raw CSV row: 'Portugal 1935 centaxgdp 0.0, centaxtot NaN, gdpnom 20890' (pandas read of simulation/data/raw/SND1148-001-V1.0.csv); the only centaxgdp value <= 0.5 in 1905-1955. Recomputed exact permutation over 5,200,300 splits: with zero, 6.579 and p = 0.002179 (matches results.json); without, 6.726 and p = 0.001902.",
+      "repair": "Treat centaxgdp = 0 with missing centaxtot as missing, rerun, and rebind the numbers.",
+      "confidence": "high"
+    },
+    {
+      "id": "F9",
+      "severity": "minor",
+      "category": "correctness",
+      "location": "The wars and the tax state, paragraph 2",
+      "passage": "Germany has no values in the windows of either war and Austria none after 1918, and the series cover central government only",
+      "problem": "Inaccurate description of data coverage. Germany has complete pre-war windows for both wars (1909-1913, 1934-1938) and 2 of 5 years of the 1947-51 window (1950, 1951); it drops out because its post-war windows are missing or short. Austria has values from 1924 onwards.",
+      "evidence": "Raw CSV: Germany values 1905-1913, 1925-1938, 1950-1955; Austria 1905-1913, 1924-1937, 1948-1955. results.json: Germany ww1 pre_mean 2.98, ww2 pre_mean 16.42.",
+      "repair": "Say that Germany lacks post-war values in 1920-24 and has too few in 1947-51, and that Austria has none from 1914 to 1923.",
+      "confidence": "high"
+    },
+    {
+      "id": "F10",
+      "severity": "minor",
+      "category": "source-support",
+      "location": "Investor states in their official accounts, paragraph 5",
+      "passage": "Eskom, South Africa's state-owned electricity company, reported a company loss of R12,317 million for the year to March 2025 and received R64 billion of debt relief from the government during that year, R140 billion since the debt relief law of 2023",
+      "problem": "Selective reporting. The same statements show a group profit of R16,047 million for the year, which the directors' report calls 'the first profit recorded by the group since 2017'. The paper's own frozen data file records the group profit and the paper omits it. The debt-relief figures support the point that the public owner pays, but the loss figure alone misrepresents the year's result.",
+      "evidence": "Eskom AFS 2025 (pdftotext of the cited URL): income statement row 'Profit/(loss) for the year 16 047 (55 015) (12 317) (57 084)' (group 2025, group 2024, company 2025, company 2024); directors' report: 'profit before tax of R23.9 billion... This is the first profit recorded by the group since 2017'. simulation/data/official_figures.json: 'group_profit_zar_million': 16047.",
+      "repair": "Report both group and company results, and rest the counterexample on the debt relief and the earlier losses.",
+      "confidence": "high"
+    },
+    {
+      "id": "F11",
+      "severity": "minor",
+      "category": "correctness",
+      "location": "Investor states in their official accounts, paragraph 4",
+      "passage": "The state capital operating budget, which collects the owner's share of profits, received RMB 854.6 billion, 21% of that profit",
+      "problem": "RMB 854.6 billion is total national state-capital operating revenue. It includes RMB 98.5 billion of proceeds from selling state equity and property rights (产权转让收入) and RMB 91.0 billion of other revenue, neither of them a share of profits. Profit remittances and dividends come to about RMB 664 billion, 16% of SOE profit, and the taxes-payable ratio becomes about 8.9, not 6.88. The final accounts also show 2025 profit remittances at 148% of budget and 138.6% of 2024, so the year is atypical. These corrections strengthen the paper's point but change its numbers.",
+      "evidence": "MOF final-accounts table (curl of https://yss.mof.gov.cn/2025zyjs/202609/t20260916_3997517.htm): '利润收入 | 4112.98 | 6088.06 | 148.0 | 138.6'; '产权转让收入 | 760.67 | 984.88'; '清算收入 | 15.23 | 9.66'; '其他国有资本经营预算收入 | 861.87 | 909.61'; total '全国国有资本经营收入 | 6328.04 | 8546.39 | 135.1 | 125.8'. Remainder (dividends) about 554.2亿; 5878.29/664.2 = 8.85.",
+      "repair": "Use profit remittances plus dividends as the owner's share, report the asset-sale component separately, and note that 2025 was an unusual year.",
+      "confidence": "high"
+    },
+    {
+      "id": "F12",
+      "severity": "minor",
+      "category": "source-support",
+      "location": "France in 1848, paragraph 3",
+      "passage": "Its preamble sets the republic the aim « d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts » (I)",
+      "problem": "Selective quotation that serves the 'ranking of claims' reading. The same clause of preamble I also sets the aim 'd'assurer une répartition de plus en plus équitable des charges et des avantages de la société', a redistributive commitment the paper does not mention.",
+      "evidence": "Conseil constitutionnel text, preamble I: '...d'assurer une répartition de plus en plus équitable des charges et des avantages de la société, d'augmenter l'aisance de chacun par la réduction graduée des dépenses publiques et des impôts...'.",
+      "repair": "Quote both aims of the clause.",
+      "confidence": "high"
+    },
+    {
+      "id": "F13",
+      "severity": "minor",
+      "category": "abstract",
+      "location": "Abstract",
+      "passage": "Central tax shares of GDP rose across the First World War in all 9 belligerents with data, and across the Second in 11 of 13.",
+      "problem": "Without the comparison group the abstract implies a war-specific effect. In WW2, 11 of 12 comparison countries also rose (10 of 12 after the fix in F8), and the war-specific excess is weak against European neutrals (F5).",
+      "evidence": "results.json /check_b/ww2/summary/displacement: comparison_rises 11 of comparison_n 12.",
+      "repair": "Add the comparison-group figure to the abstract sentence.",
+      "confidence": "high"
+    },
+    {
+      "id": "F14",
+      "severity": "minor",
+      "category": "statistics",
+      "location": "Investor states in their official accounts, paragraph 1; Verdicts",
+      "passage": "The model predicts where public ownership should contribute most: where the state holds assets it acquired below market value, above all resource rents and reserves the state already holds. The official accounts of Singapore, Norway and China fit this prediction, and all three tax as well as own.",
+      "problem": "An accounting identity is presented as a predictive model, and three hand-picked cases as fitting it. 'Reserves the state already holds' is not a term of the decomposition. Singapore's reserves were accumulated largely from past surpluses, land sales and borrowing, which by the paper's own identity add capacity only through the price or valuation terms, and the paper does not show which term operates. The cases illustrate the identity; they do not test it.",
+      "evidence": "PAPER.md lines 91-97 define G only through price, control and valuation terms; line 116 concedes the Singapore contribution 'adds capacity relative to taxation only to the extent that the holding was not bought at market prices with taxed or borrowed money', without establishing that it was not.",
+      "repair": "Call the cases illustrations, or attribute each case's contribution to a specific term using its sources.",
+      "confidence": "medium"
+    },
+    {
+      "id": "F15",
+      "severity": "minor",
+      "category": "correctness",
+      "location": "Verdicts table, Revolution strong row; The 1848 experience, paragraph 3",
+      "passage": "None of these studies needs 1848 to explain its result.",
+      "problem": "Argument from silence. Studies that never measured 1848 cannot show that their mechanisms 'do not pass through 1848', which is the evidence the verdict table cites for the strong form. The paper's stronger evidence against the strong form is the check's necessity and sufficiency counterexamples (Czechoslovakia and France survived with an R code; 8 states broke down without one), and the verdict row should cite that.",
+      "evidence": "Verdicts table: 'Interwar mechanisms identified in Italy and Germany do not pass through 1848.' The cited studies (Acemoglu et al. 2022; Satyanath et al. 2017; Galofré-Vilà et al. 2021) use only interwar variation (Crossref abstracts read).",
+      "repair": "Replace the verdict evidence with the counterexamples from the check.",
+      "confidence": "medium"
+    },
+    {
+      "id": "F16",
+      "severity": "minor",
+      "category": "missing-literature",
+      "location": "Taxing a firm and owning a share of it, paragraph 5",
+      "passage": "The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. @arrow1970uncertainty showed that when risk is spread over many taxpayers and independent of national income, the state may ignore it.",
+      "problem": "The worked example rebuts proposals that a state can capture the equity premium by borrowing to buy equity, but it cites neither the main modern proposal (Corneo's public shareholder in Is Capitalism Obsolete?) nor the main statement of the paper's own counter-argument (Lucas 2014, on why governments should value risky claims at market rates). Both are the direct interlocutors of this paragraph.",
+      "evidence": "Crossref: Corneo, Is Capitalism Obsolete? (Harvard UP, 2017), DOI 10.4159/9780674982550; Lucas, 'Rebutting Arrow and Lind: why governments should use market rates for discounting', Journal of Natural Resources Policy Research 6 (2014) 85-91, DOI 10.1080/19390459.2013.874106. Neither is in references.yaml.",
+      "repair": "Cite Lucas for the market-rate argument and Corneo as the proposal it answers.",
+      "confidence": "high"
+    },
+    {
+      "id": "F17",
+      "severity": "minor",
+      "category": "missing-literature",
+      "location": "Klara Hitler's illness in 1907, paragraph 2",
+      "passage": "The second link is contradicted by the record, and the third cannot be tested.",
+      "problem": "The best-known scholarly version of the Care link, Binion's thesis that Bloch's iodoform treatment of Klara Hitler and its aftermath shaped her son's later course, is not engaged. It bears directly on whether her care was 'proper' and on the third link, and the paper should say why it is set aside (it is widely contested).",
+      "evidence": "Crossref: reviews of Rudolph Binion, Hitler among the Germans (New York: Elsevier, 1976), e.g. American Historical Review, DOI 10.1086/ahr/82.4.1009. Not in references.yaml.",
+      "repair": "Cite Binion and the critiques in one or two sentences.",
+      "confidence": "medium"
+    },
+    {
+      "id": "F18",
+      "severity": "minor",
+      "category": "prose",
+      "location": "The wars and the tax state, paragraph 5; Five propositions",
+      "passage": "The seed of this paper contained a table of tax revenue as a percentage of national income for the United Kingdom, France and the United States from the 1870s to the 1930s, attributed to the European Review of Economic History.",
+      "problem": "Meta-commentary on how the paper was made ('the seed of this paper'), with a paragraph about a table the paper does not use. Relatedly, the thesis under test is never attributed to anyone ('A thesis about the long nineteenth century holds...'), so the novelty claim that no study tests these propositions together is trivially true and the reader cannot tell whose position is being refuted.",
+      "evidence": "PAPER.md line 77; lines 9 and 13 open with the unattributed thesis; line 25 'Our search found no study that tests these propositions together'.",
+      "repair": "Drop the seed paragraph or move it to sources.md; attribute the thesis to its nearest published versions (see F6), or present it plainly as a composite.",
+      "confidence": "high"
+    },
+    {
+      "id": "F19",
+      "severity": "minor",
+      "category": "figure",
+      "location": "Figure, panel (b)",
+      "passage": "Panel (b) of the figure in the next section shows the distribution of the p-value over the codings.",
+      "problem": "With 20 equal bins starting at 0.024, the first bin (about 0.024 to 0.07) holds 6 codings and straddles the dashed 0.05 line. The panel therefore suggests several codings at or below 0.05, while the text reports one (p = 0.024; the next five are 0.059).",
+      "evidence": "Sorted p_greater_values from results.json: 0.024, 0.059 x5, 0.071 x2, 0.131...; histogram in paper/figures/results.png inspected.",
+      "repair": "Put a bin edge at 0.05 or plot the sorted p-values as points.",
+      "confidence": "high"
+    }
+  ],
+  "checks_not_done": [
+    "Goldscheid 1917 quotations and page locators (pp. 15, 63): the BSB digitisation was not opened.",
+    "Schumpeter 1918: only 'Aus der gemeinen Not wurde der Staat geboren' was found in the archive.org microform OCR (diekrisedessteue00schu); the p. 34 and p. 51 quotations and all page numbers were not verified because the Fraktur OCR is poor.",
+    "Peacock and Wiseman 1961, p. 27 quotation: not retrieved.",
+    "Longerich 2019, pp. 8-9 and 20-21 (quotations, orphans' pension of 50 Kronen): the publisher preview was not accessed.",
+    "Frankfurt constitution of 1849, Reichswahlgesetz, Austrian patent of 7 September 1848 and Swiss Bundesverfassung of 1848: the archive.org scans were not opened; the quotations agree with the standard texts as I know them but were not checked against the cited copies.",
+    "Kley, HLS article (right-to-work votes of 1894, 1946, 1947; Jewish exclusion): the site returned HTTP 403.",
+    "Actes officiels p. 9 and p. 11: checked against the archive.org OCR only (the 25 February text and the ateliers decree lines match); page images not inspected. The 16 March decree was checked in the OCR.",
+    "China SOE performance page (zcgls.mof.gov.cn) returned a 2 KB stub; the RMB 84.89 trillion revenue, 4.04 trillion profit and 5.88 trillion taxes payable were not verified. General public budget revenue (216,044.88 亿元) and the state-capital revenue table were verified.",
+    "Stortinget Innst. 2 S (2026-2027), NBIM Annual Report 2025 and Singapore Constitution Art. 142 were not fetched; the Singapore MOF FY2026 figures, the Norwegian Petroleum revenue table and the Eskom statements were verified.",
+    "Banca d'Italia IRI page: not fetched.",
+    "Whether the protocol and codes were really fixed before the outcome data were loaded: the work copy has no git history, so the claim rests on the protocol's own statement.",
+    "The built PDF (paper/PAPER.pdf) was not inspected page by page; only the figure PNG was viewed.",
+    "The BMR coding of individual country-years (e.g. Czechoslovakia democratic through 1945, Hungary never democratic) was taken as given, not audited against the codebook."
+  ]
+}

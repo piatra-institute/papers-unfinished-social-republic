@@ -1,0 +1,632 @@
+{
+ "verdicts": [
+  {
+   "finding_id": "claude:F1",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "PAPER.md line 33 now quotes preamble VIII in full (work 'dans les limites de ses ressources', relief 'à défaut de la famille') and the final clause of art. 13 ('fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources...'); line 35 restates the ranking with work limited by resources and relief/assistance owed where the family cannot provide; abstract ('work only within the republic's resources and relief only where the family failed') and the Impossibility verdict row match. Quotations checked verbatim against the Conseil constitutionnel text."
+  },
+  {
+   "finding_id": "claude:F2",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "Line 31 adds the finance minister's reports (the 250-million loan uncovered, floating debt, income tax set aside), the decree recitals (secours to travail, industrie, commerce; reorganising the army), Renard's expected yield (190 then 160 million francs) and rural discontent ('il contribua certainement à tuer la République'), and cites Gossez 1953; line 35 narrows the verdict to 'could legally levy a large direct tax at once... carried a political cost in the countryside'. Renard pp. 369-370 and Actes pp. 107-109 verified in the archive.org OCR and page images. The yield given is the expected, not the realised, yield; the comparison is labelled 'expected', so the point stands. One attribution slip is listed as new problem N3."
+  },
+  {
+   "finding_id": "claude:F3",
+   "severity": "major",
+   "verdict": "partially closed",
+   "evidence": "Closed for the R contrast: line 57 reports the pairwise contrasts (R vs S one-sided p = 0.083, R vs N p = 0.728) and the exact power (0.21 at a true R rate of 0.8, 0.60 at 1), which I recomputed with scipy (0.2147, 0.5966); line 59 calls the R result 'weak evidence of no effect' and says the S contrast is consistent with the weak form but cannot be separated from the parliamentary record; 'fits the comparative literature better' is gone. Not closed for the S contrast: the revision replaces 'confounded' with a claim that pre-1914 legacy explains it (abstract 'leaves the 1848 codes nothing to explain'; verdict row 'the survival of reform states is explained by pre-1914 democratic legacy'), which the data cannot establish (new problem N1). No multiplicity adjustment, though the S contrast is no longer used as positive evidence."
+  },
+  {
+   "finding_id": "claude:F4",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "Line 71 now states that the proposition does not say what the payment consisted of, that the shrinkage reading is 'ours', and that on the other reading a larger post-war tax state fits and fiscal data cannot separate the two; line 77 and the Debt verdict row narrow it to 'Not supported: the wars did not shrink the tax state; other readings make no fiscal prediction'. 'Contradicted' is gone."
+  },
+  {
+   "finding_id": "claude:F5",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "Line 73 adds that the pooled comparison group is mostly Latin American and reports European neutrals: WW1 all 6 rose, mean 2.42, difference 1.30 (p = 0.43); WW2 3 of 4, mean 2.82, difference 5.83 (p = 0.097). Line 77: 'against European neutrals the excess is not established for the first war and is weak for the second'. I recomputed both from the raw Andersson-Brambor CSV (1.299, p = 0.428; 5.833, p = 0.0971). The protocol addendum fixes the European comparison."
+  },
+  {
+   "finding_id": "claude:F6",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "Line 13 attributes the Revolution part to the Sonderweg thesis and Blackbourn and Eley's critique, and the composite to Polanyi; line 47 sets the strong form against Blackbourn and Eley. Both references are new and checked: Polanyi pp. 3, 29-30, 239-240 read in an archive.org scan; Blackbourn-Eley via the catalogue description of the book's critique of the 'missing bourgeois revolution'."
+  },
+  {
+   "finding_id": "claude:F7",
+   "severity": "major",
+   "verdict": "closed",
+   "evidence": "Cornell, Møller and Skaaning 2020 and Ertman 1998 are cited at lines 25, 49 and 61 (Crossref records and abstracts confirmed), and the suggested test of whether 1848 adds anything to democratic legacy was run (line 61; simulation/analysis.py legacy loader and exact stratified test, protocol addendum). How its result is reported is a separate problem (N1)."
+  },
+  {
+   "finding_id": "claude:F8",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "protocol.md addendum (1) and analysis.py treat centaxgdp = 0 with missing centaxtot as missing; line 73 discloses it and reports 10 of 12 comparison countries rising, mean 1.93, difference 6.73, p = 0.0019. These match the referee's corrected values and my recomputation from the raw CSV; claims.yaml binds them to the recorded run main, whose results.json I reproduced byte for byte (sha256 a5e8d69a...)."
+  },
+  {
+   "finding_id": "claude:F9",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 73: 'Germany drops out of both comparisons because it has no values for 1920 to 1924 and only two for 1947 to 1951, and Austria has none from 1914 to 1923.' This matches the raw coverage (Germany 1905-1913, 1925-1938, 1950-1955; Austria 1905-1913, 1924-1937, 1948-1955)."
+  },
+  {
+   "finding_id": "claude:F10",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 122 now reports the group profit of R16,047 million ('first profit since 2017 according to its directors') beside the company loss of R12,317 million, and rests the counterexample on the R64 billion and R140 billion of debt relief. All checked in the Eskom AFS 2025 (income statement on PDF p. 41; directors' report on pp. 4 and 10). The directors' 'first profit' remark refers to profit before tax (R23.9 billion), which does not change the point."
+  },
+  {
+   "finding_id": "claude:F11",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 120 separates the owner's share (profit remittances plus dividends, RMB 664.2 billion, 16% of profit) from property-rights sales (RMB 98.5 billion, 11.5%), notes remittances at 148% of budget and 138.6% of 2024, and gives a ratio of 8.85. All recomputed from the MOF final-accounts tables (6088.06 + 554.18 = 6642.24; 58782.9 / 6642.24 = 8.85). The coverage difference is disclosed ('The two series differ in coverage')."
+  },
+  {
+   "finding_id": "claude:F12",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 33 quotes both aims of preamble I ('d'assurer une répartition de plus en plus équitable des charges et des avantages de la société, d'augmenter l'aisance de chacun...'); line 35 says the preamble 'pairs a fairer sharing of burdens with lower spending and lower taxes'."
+  },
+  {
+   "finding_id": "claude:F13",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Abstract now reads: 'rose across the First World War in all 9 belligerents with data, but also in all 6 European neutrals: the wars did not shrink the tax state.' The implied war-specific effect is gone (results.json /check_b/ww1/summary/displacement_europe/comparison_rises = 6 of 6)."
+  },
+  {
+   "finding_id": "claude:F14",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 114: 'The decomposition is an identity, so it predicts nothing about particular states... illustrate its terms without testing them.' Line 116 says the sources do not identify which term operates for Singapore; line 118 attributes Norway to the price term. 'Reserves the state already holds' is no longer presented as a term."
+  },
+  {
+   "finding_id": "claude:F15",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "The Revolution strong verdict row now cites the check's counterexamples ('Czechoslovakia and France survived with a defeated revolution; 8 states broke down without one'), and line 59 states necessity and sufficiency fail. The descriptive sentence 'None of these studies needs 1848' remains at line 51 but is no longer the verdict evidence."
+  },
+  {
+   "finding_id": "claude:F16",
+   "severity": "minor",
+   "verdict": "partially closed",
+   "evidence": "Lucas 2014 is added at line 99 for the market-rate argument (Crossref record confirmed). Corneo (Is Capitalism Obsolete?, 2017), the proposal the worked example answers, is still absent: grep finds 0 matches in PAPER.md and references.yaml."
+  },
+  {
+   "finding_id": "claude:F17",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "Line 67 adds Binion 1976 (iodoform treatment and trauma thesis) and sets it aside as an untestable psychohistorical inference. OpenLibrary record, book snippets and a contemporary review confirm the thesis. Binion's emphasis on Hitler's own role and guilt is only partly conveyed."
+  },
+  {
+   "finding_id": "claude:F18",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "The seed paragraph is removed (no 'seed' or 'European Review' in PAPER.md), 'Our search found no study' is gone, the abstract and line 13 present the thesis as a composite, and line 13 attributes its parts to the Sonderweg literature and Polanyi."
+  },
+  {
+   "finding_id": "claude:F19",
+   "severity": "minor",
+   "verdict": "closed",
+   "evidence": "The figure caption and REVIEW/pages/page-11.png show panel (b) with bins of width 0.05 starting at 0, so the dashed 0.05 line falls on a bin edge: the first bar holds 1 coding and the second 7, consistent with the text's '1 coding' below 0.05."
+  }
+ ],
+ "new_problems": [
+  {
+   "id": "N1",
+   "severity": "major",
+   "location": "Abstract ('leaves the 1848 codes nothing to explain'); The 1848 experience and the interwar outcome, last paragraph (line 61); Verdicts table, Revolution weak row ('the survival of reform states is explained by pre-1914 democratic legacy')",
+   "problem": "The new legacy check is overclaimed in three ways. (a) Non-significance is reported as explanation. All 5 S states lie inside the 10-state legacy stratum, which has a single breakdown (Greece). The stratified S test therefore expects 0.5 breakdowns and has essentially no power, so p = 1 shows that the data cannot separate S from legacy, not that legacy explains S. (b) Legacy (BMR democracy years in 1880-1913) may be downstream of the lasting 1848-49 reforms that define S (Dutch, Danish and Swiss constitutions). Conditioning on it can absorb the path that the weak form posits. The body concedes this in one sentence ('the check cannot say whether 1848 contributed to that legacy') but still concludes that 1848 'is not an independent route', and the abstract and verdict row drop the caveat: a disclaimer in place of narrowing. (c) The text presents the check as 'added after review under a protocol addendum written before it was run'. The addendum itself states that the referee had already reported an exploratory pass with the same 10-year threshold, so the check is not blind, and the paper does not tell the reader. The addendum's polity mapping (Ireland inherits the UK's 29 years) also moves the split from the referee's exploratory 1 of 9 against 10 of 14 (p = 0.0094) to 1 of 10 against 10 of 13 (p = 0.0028).",
+   "evidence": "results.json /check_a/legacy: legacy_units_in_risk_set = BELGIUM, DENMARK, FRANCE, GREECE, IRELAND, LUXEMBOURG, NETHERLANDS, NORWAY, SWITZERLAND, UNITED KINGDOM; S_strata_primary [[10,5,1,0],[13,0,10,0]]; S_within_legacy expected 1/2, p_two_sided 1. I recomputed this from the BMR file with scipy: Fisher p = 0.00276; stratified S expected 0.5, p = 1; stratified R 3 against 3.18, p = 0.816. simulation/protocol.md addendum: 'The referee reported an exploratory pass of the legacy split below, with the 10-year threshold, so these checks are not blind'. PAPER.md line 61 omits this. Narrowing that fits the data: 'the 1848 codes add nothing these data can detect beyond pre-1914 democratic experience, which may itself carry part of 1848's effect'; verdict row: 'the survival of reform states coincides with a pre-1914 democratic legacy, and the data cannot separate the two'."
+  },
+  {
+   "id": "N2",
+   "severity": "minor",
+   "location": "Abstract",
+   "problem": "The revised abstract no longer states the paper's most consequential limit, which the standards require. The first version ended 'The main limit is the coarse 1848 check: 23 states, codes that could not be blind, and no test of transmission across seven decades'; the revision deleted it. It also places the post-review, non-blind legacy result right after 'Under a coding fixed in advance', so a reader takes both as pre-specified.",
+   "evidence": "REVIEW/diff.patch, abstract hunk (removed final sentence); PAPER.md line 9. The abstract is 247 words, so the limit fits within 250 if one clause elsewhere is shortened."
+  },
+  {
+   "id": "N3",
+   "severity": "minor",
+   "location": "France in 1848, paragraph 3 (line 31); claims.yaml fr2-report (locator pp. 107-108)",
+   "problem": "The new passage attributes to 'the finance minister's report that precedes the decree' the exact wording « deux grandes nécessités de la situation : le travail, l'armée » and the detail on savings-bank deposits and Treasury bills. The report on pp. 107-108 reads « Les deux grandes nécessités de la situation sont : le travail, l'armée ». The quoted wording without « sont » and the savings-bank and Treasury-bill detail are in the « Deuxième rapport » that follows the decree, on p. 109. The substance (a Treasury crisis) holds; the attribution and the locator are wrong.",
+   "evidence": "archive.org actesofficielsd00frangoog_djvu.txt: 'Les deux grandes nécessités de la situation sont : le travail, l'armée' in the first report; after the decree, 'deux grandes nécessités de la situation : le travail, l'armée', 'la dette flottante', 'les caisses d'épargne et les bons de la caisse de service'. Page images n136-n138 inspected by a helper; I confirmed the OCR myself."
+  },
+  {
+   "id": "N4",
+   "severity": "minor",
+   "location": "The 1848 experience and the interwar outcome, paragraph 3 (line 51)",
+   "problem": "'Two quantitative studies identify mechanisms inside the interwar period' is followed by three studies (Acemoglu et al. 2022, Satyanath et al. 2017, Galofré-Vilà et al. 2021). The sentence predates the revision; the referee did not flag it.",
+   "evidence": "PAPER.md line 51; it is context, not a change, in REVIEW/diff.patch. The count is bound only by the interpretation claim 'quant'."
+  },
+  {
+   "id": "N5",
+   "severity": "minor",
+   "location": "Lines 51 and 67 (Galofré-Vilà et al.); lines 25, 49 and 61 (Cornell et al.)",
+   "problem": "Two summaries say more than their sources. Galofré-Vilà et al.'s mortality analysis is city-level (about 100 cities) and called 'suggestive evidence' of a 'plausible link'. The paper says 'districts... also had higher mortality' and 'the districts where austerity raised mortality gave the Nazi party more votes'. Cornell, Møller and Skaaning's abstract 'emphasizes the importance' of democratic legacies. The paper says they 'find democratic legacies... decisive' and calls its own BMR 1880-1913 threshold 'the legacy that Cornell et al. find decisive', without checking how the book measures legacy.",
+   "evidence": "Galofré-Vilà et al. 2021, Cambridge open-access PDF pp. 83-84 and 100-101 (Table 3, city fixed effects), read by a helper. Cornell et al. 2020, Crossref abstract (doi:10.1093/oso/9780198858249.001.0001)."
+  },
+  {
+   "id": "N6",
+   "severity": "minor",
+   "location": "references.yaml and claims.yaml locators",
+   "problem": "Several references and locators are inexact.\n- goldscheid1917staatssozialismus gives no edition. The pp. 15 and 63 quotations were verified in the 'Zweite und dritte verbesserte Auflage' (1917), and the first edition may be paginated differently.\n- care-bloch cites pp. 35-36, but the 1908 dating and the remark about the lost records are on p. 39.\n- care-l20 cites Longerich p. 20; the search-inside leaf mapping suggests p. 21.\n- Luebbert and Musacchio-Lazzarini lack their subtitles.\n- Brown 1948 lacks pages 300-316 and names Metzler as editor, which the title page does not.",
+   "evidence": "BSB bsb11124275 title page (canvas 5) and page OCR (canvases 37, 85); archive.org colliers107janspri pp. 35, 36 and 39; Longerich search-inside snippets (leaf 32); Crossref and OUP records; Delhi Digital Library scan of the Hansen volume, pp. 300-316."
+  }
+ ],
+ "claims_coverage": {
+  "complete": true,
+  "unbound_numbers": [],
+  "note": "Checked against PAPER.md lines 9-139 in one pass, with my own scripts.\n- The recorded run reproduces: run_all.py gave a byte-identical results.json (sha256 a5e8d69a...), matching verification/main.json and its input hashes; 9 tests pass.\n- All 135 computation claims resolve to results.json and round to their reported values, and every bound passage occurs verbatim in the manuscript.\n- Every quantity token in the prose, the verdict table and the figure caption is covered by a computation claim with that reported value, a source claim or a definition. The exceptions are three integers bound only through interpretation claims: '7' in '6 of the 7 R states' (a-argmin-7, derived as 6 + 1 from /check_a/alternatives/R_breakdown_p_greater_argmin_table), 'five' in 'the five S states' (a-interp; equals /check_a/by_code/S/n) and 'Two' in 'Two quantitative studies' (quant), which is a miscount (N4).\n- The scripts/audit_numerals.py audit also reports 0 unbound.\n- I independently recomputed the new numbers from the raw data with scipy and pandas, and all match: legacy split, stratified tests, pairwise contrasts, power, the European-neutral permutations and the Portugal 1935 correction."
+ },
+ "source_claims": [
+  {
+   "claim_id": "abstract-45",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 109 page image: 'quarante-cinq centimes du total des rôles des quatre contributions directes', 'pour l'année 1848 seulement'. 45% for one year is correct (the author's note says 'principal'; the decree says 'total')."
+  },
+  {
+   "claim_id": "thesis-be",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "archive.org/HathiTrust catalogue description: the authors 'challenge the widely-held belief that Germany did not have a Western-style bourgeois revolution'. The book is lending-restricted and was not read."
+  },
+  {
+   "claim_id": "thesis-pol",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Polanyi 1944 (archive.org scan): p. 3 'Nineteenth century civilization has collapsed' (four institutions including the self-regulating market); pp. 29-30 origins of the cataclysm in the self-regulating market; p. 239-240 'Fascism... was rooted in a market society that refused to function'."
+  },
+  {
+   "claim_id": "fr1-abd",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Potton PDF p. 1: 'Le 24 février 1848, le roi des Français Louis-Philippe abdiquait'."
+  },
+  {
+   "claim_id": "fr1-wave",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Weyland 2009 Crossref abstract: the 1848 wave of attempted revolutions drew on 'the French monarchy's fall in February 1848'. Closed access; full text not read."
+  },
+  {
+   "claim_id": "fr1-25feb",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 9 page image, 'Paris, le 25 février 1848': the three sentences match, including the semicolons and the capital 'Il'."
+  },
+  {
+   "claim_id": "fr1-ateliers",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 11 page image: 'Le Gouvernement provisoire décrète l'établissement immédiat d'ateliers nationaux. Le ministre des travaux publics est chargé...'. Undated; Potton dates it 27 February."
+  },
+  {
+   "claim_id": "fr1-6mar",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Potton p. 1: applied 'le 6 mars', Blanc's 'coopératives par métiers', the quoted 'ateliers de charité' phrase verbatim, 'deux francs par jour'."
+  },
+  {
+   "claim_id": "fr1-cost",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Potton p. 8: 14,171,987 francs; p. 17: total 117,310 workers and 'Total : 14 174 987 francs'. The printed enrolment items sum to 118,210, an error in the source; the paper repeats the printed total."
+  },
+  {
+   "claim_id": "fr2-report",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes pp. 107-108 images: the 250-million loan 'ne se couvre pas', the floating debt 'crée tous nos embarras financiers', 'demander à l'impôt', income-tax rolls need 'trois ou quatre mois'. But the quoted wording 'deux grandes nécessités de la situation : le travail, l'armée' (p. 107 adds 'sont') and the savings-bank and Treasury-bill detail come from the second report on p. 109 (see N3)."
+  },
+  {
+   "claim_id": "fr2-recitals",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 108: 'que de puissants secours soient immédiatement donnés au travail, à l'industrie, au commerce'; p. 109: 'réorganiser les forces militaires de la République'."
+  },
+  {
+   "claim_id": "fr2-renard",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Renard 1905, archive.org histoiresocialis09jauruoft OCR, printed p. 370: yield 'qui devait être de 190 millions, serait calculé seulement à 160' after the promise to 'épargner les pauvres'; 'graves mécontentements' in the countryside; 's'il sauva les finances de la République, il contribua certainement à tuer la République' verbatim."
+  },
+  {
+   "claim_id": "fr2-gossez",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Crossref doi:10.3406/r1848.1953.2406 (Bibliothèque de la Révolution de 1848 15(1): 89-132) and the Persée landing page with the OCR of the first page: a study of resistance to collecting the 45 centimes. The claim is only about its subject."
+  },
+  {
+   "claim_id": "fr2-cost",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Potton p. 17 total of 14,174,987 francs (about 14.2 million); 190/14.2 = 13.4 and 160/14.2 = 11.3, so 'more than ten times' holds."
+  },
+  {
+   "claim_id": "fr2-45c",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 109 page image: the quoted decree sentence verbatim; 'à la charge du propriétaire seul'; 'sera immédiatement exigible'."
+  },
+  {
+   "claim_id": "fr2-pct",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Actes p. 109: 45 centimes per franc of the total of the 1848 rolls, for 1848 only, i.e. a 45% one-year surcharge."
+  },
+  {
+   "claim_id": "fr2-june",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Potton pp. 1-2: closure 'votée le 20 juin'; 21 June return of non-Parisian workers and enlistment of the youngest; insurrection from 23 June crushed by Cavaignac after three days; 'Le 3 juillet, les Ateliers nationaux sont officiellement dissous'."
+  },
+  {
+   "claim_id": "fr3-pre",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Conseil constitutionnel text: the quotations from preamble I, IV, VII and VIII are verbatim. Preamble I has more than two aims; the paper quotes two of them."
+  },
+  {
+   "claim_id": "fr3-11",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Art. 11 quotations verbatim; the paraphrase omits 'pour cause d'utilité publique légalement constatée'."
+  },
+  {
+   "claim_id": "fr3-13",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Art. 13: 'liberté du travail et de l'industrie', 'propres à employer les bras inoccupés' and the assistance clause are verbatim."
+  },
+  {
+   "claim_id": "fr3-14",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Art. 14 verbatim, including the ' - ' separator."
+  },
+  {
+   "claim_id": "fr3-15",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Art. 15 verbatim; art. 16 'Aucun impôt ne peut être établi ni perçu qu'en vertu de la loi'; art. 17 'L'impôt direct n'est consenti que pour un an'."
+  },
+  {
+   "claim_id": "fr3-25",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Art. 25 'sans condition de cens', age twenty-one; the paraphrase omits 'jouissant de leurs droits civils et politiques'."
+  },
+  {
+   "claim_id": "fr4-bosc",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Boscarello 2024, open-access Cambridge PDF: the abstract attributes the rejection to 'the reluctance of moderate republicans'; p. 341 has 'demands for radical reform that moderates were not willing to satisfy'."
+  },
+  {
+   "claim_id": "de-dates",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Cited archive.org copy bub_gb_qgRGAAAAcAAJ (Hessisches Regierungsblatt 1849): constitution with 'Abschnitt VI Die Grundrechte des deutschen Volkes', signed 28 March 1849; reference to the 'Reichsgesetze vom 27. December 1848, die Grundrechte'."
+  },
+  {
+   "claim_id": "de-137",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Same copy: § 137 'Die Deutschen sind vor dem Gesetze gleich', § 164 verbatim, § 166 'Jeder Unterthänigkeits- und Hörigkeitsverband hört für immer auf'."
+  },
+  {
+   "claim_id": "de-167",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Same copy: § 167 abolition without compensation; § 168 dues on land, 'insbesondere die Zehnten', redeemable; § 157 no fees in Volksschulen and free instruction for 'Unbemittelten'. 'One social provision' is the author's reading and the text does not contradict it."
+  },
+  {
+   "claim_id": "de-wahl",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Same volume, Nr. 24: Reichswahlgesetz dated 12 April 1849, § 1 and § 2 no. 3 match the quotations."
+  },
+  {
+   "claim_id": "de-end",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "Sperber 2005, Crossref record only (doi:10.1017/CBO9780511817717); no legitimate preview reachable. The facts (refusal of the crown, dispersal of the rump in 1849) are standard but were not checked in the cited work."
+  },
+  {
+   "claim_id": "at-1",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Galician Provinzial-Gesetzsammlung 1848 Nr. 88, archive.org jbc.bj.uj.edu.pl.NDIGCZAS002347_1848, German text pp. 318-322: points 1 and 4 verbatim; 5 abolition without compensation; 6 'eine billige Entschädigung'; 8 commission 'aus Abgeordneten aller Provinzen' and a provincial fund 'durch Vermittlung des Staates'."
+  },
+  {
+   "claim_id": "at-end",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "Sperber 2005, identity only; the dissolution in March 1849 and the withdrawal of the constitutional order by 1851 were not checked in the cited work."
+  },
+  {
+   "claim_id": "ch-bv",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Cited 1848 St. Gallen print (archive.org bub_gb_uBdCAAAAcAAJ), Fraktur OCR: Art. 4 equality without Unterthanenverhältnisse; Art. 41 settlement for Swiss of the Christian confessions who can support 'sich und seine Familie', expulsion 'durch Verarmung'; Art. 63 vote at twenty."
+  },
+  {
+   "claim_id": "ch-hls",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Kley, HLS 'Bundesverfassung (BV)', version 29.06.2023: settlement freedom 'für christliche Schweizer Bürger, nicht aber für jüdische'; 'Auf Ablehnung stiessen zum Beispiel das Recht auf Arbeit (1894, 1946, 1947)'."
+  },
+  {
+   "claim_id": "rev-be",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Catalogue description of Blackbourn and Eley 1984 supports their critique of the missing-bourgeois-revolution premise of the Sonderweg thesis. That the critique implies 1848 was not the decisive break, and that it applies to a Europe-wide strong form, is the paper's own extension; the book itself (lending-restricted) was not read."
+  },
+  {
+   "claim_id": "lit-luebbert",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "OUP abstract via Crossref matches the groupings: liberal hegemony in Britain, France and Switzerland; social democracy with the family peasantry in Scandinavia and Czechoslovakia; fascism in Spain, Italy and Germany."
+  },
+  {
+   "claim_id": "lit-ertman",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Crossref abstract: a framework 'that focuses on how political parties can shape associational life in such a way as to support or undermine democracy'."
+  },
+  {
+   "claim_id": "lit-cms",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Crossref abstract matches the cited quotation on democratic legacies and the associational landscape; 'decisive' and 'rooted in conditions that predated the interwar years' go slightly beyond 'emphasizes the importance' and 'deeper structural conditions' (N5)."
+  },
+  {
+   "claim_id": "lit-ziblatt",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "CUP description: democracy's fate 'hinged on how conservative political parties... coped with the rise of their own radical right'."
+  },
+  {
+   "claim_id": "q-acemoglu",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Crossref abstract: municipal war casualties as the source of variation in 1919 socialist support; more fascist branches and violence; higher Fascist vote shares in 1921 and 1924; landowner associations and local elites."
+  },
+  {
+   "claim_id": "q-satyanath",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "OpenAlex abstract (229 towns): denser association networks were associated with faster entry into the Nazi Party. The author recorded identity only; the abstract supports the passage."
+  },
+  {
+   "claim_id": "q-galofre",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Open-access JEH PDF pp. 83-84, 100-101: Brüning-era spending cuts and tax rises associated with higher Nazi vote shares. The mortality result is city-level, not district-level (N5)."
+  },
+  {
+   "claim_id": "leg-cms",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Abstract supports democratic legacies as important for survival. That they are 'decisive', and that the paper's BMR 1880-1913 threshold is their legacy measure, were not verified (N5, N1)."
+  },
+  {
+   "claim_id": "care-l20",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Longerich via archive.org search-inside snippets (OUP copy): the January 1907 operation quotation, 'hopeless case', reduction of pain, 'small fee' and death on 21 December are all present. The page may be 21 rather than 20 (N6)."
+  },
+  {
+   "claim_id": "care-l8",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Same copy, snippets: Alois's customs post 'and so acquired the status of a civil servant' (p. 8), pension and retirement (p. 9), orphans' pension of '50 Kronen' shared between them (p. 21)."
+  },
+  {
+   "claim_id": "care-bloch",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Collier's 1941, archive.org colliers107janspri OCR and page images: p. 35 estimate of $25 a month from pension scales; p. 36 Karl Urban, chief of the surgical staff at the Sisters of Mercy hospital, 'any basis I suggested', 1908; the lost-records remark is on p. 39, outside the locator (N6)."
+  },
+  {
+   "claim_id": "care2-binion",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "OpenLibrary record (Elsevier 1976) and book snippets (Bloch, iodoform 'drastic treatment') plus the Kirkus review, which describes Binion deriving Hitler's later course from the iodoform episode. Binion's emphasis on Hitler's own guilt is only partly conveyed."
+  },
+  {
+   "claim_id": "care2-galofre",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Open-access JEH PDF: where public health spending fell more, mortality was higher and Nazi support rose more, which the authors call suggestive evidence at city level. The paper's 'districts where austerity raised mortality' is stronger and uses the wrong unit (N5)."
+  },
+  {
+   "claim_id": "debt-gold",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "BSB bsb11124275 page OCR: p. 15 'der Staat muß zumindestens soviel nationales Privateigentum...' verbatim; p. 63 'expropriierten Steuerstaat der Gegenwart' and 'der verschuldete Steuerstaat ist nichts als eine historische Kategorie'. This copy is the 2nd/3rd edition of 1917 (N6)."
+  },
+  {
+   "claim_id": "debt-schump",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "archive.org diekrisedessteue00schu OCR (Leuschner & Lubensky 1918): p. 16 'Aus der „gemeinen Not\" wurde der Staat geboren', p. 34 'der Steuerstaat kann zusammenbrechen', p. 51 'Möglich ist es. Und nur das war hier zu zeigen.' Folios read from the OCR page footers."
+  },
+  {
+   "claim_id": "debt-pw",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "NBER chapter c2304 (Wayback copy), ch. 2, printed p. 27: the quotation is verbatim ('People' capitalised), and the same page names the displacement effect."
+  },
+  {
+   "claim_id": "debt-sch",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Scheve and Stasavage 2010 Crossref abstract: mass mobilisation led to demands to tax the wealthy and higher progressivity, in a participants vs non-participants comparison for WWI. The 2016 book was not checked beyond identity."
+  },
+  {
+   "claim_id": "own-pw",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "Przeworski and Wallerstein 1988 Crossref abstract: the static result is quoted verbatim; such policies 'do reduce investment during the period in which they are anticipated but not yet implemented'."
+  },
+  {
+   "claim_id": "own-meade",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "OpenLibrary OL1217598W (Allen & Unwin 1964); archive.org copy lending-restricted. That Meade 'proposed' large public ownership to finance social spending was not verified in the text."
+  },
+  {
+   "claim_id": "own-mus",
+   "verdict": "supported",
+   "depth": "abstract",
+   "note": "OpenAlex abstract: governments as 'majority or minority shareholders' or as financial backers of private firms."
+  },
+  {
+   "claim_id": "own-det",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "Crossref record only; the publisher blocked access and the truncated OpenAlex description does not show the 'portfolio' argument."
+  },
+  {
+   "claim_id": "model-mm",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "OpenAlex confirms AER 48(3): 261-297 (1958); full text not read. The irrelevance result is well known; carrying it over to the identity of the claim holder is the paper's own analogy."
+  },
+  {
+   "claim_id": "fp-al",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "AER 60(3): 364-378 confirmed through secondary records (IDEAS, for the 1974 reprint). Its conditions (risk spread over many taxpayers and independent of national income) were seen only in secondary summaries."
+  },
+  {
+   "claim_id": "fp-lucas",
+   "verdict": "supported",
+   "depth": "identity",
+   "note": "Crossref record and the author's page confirm JNRPR 6(1): 85-91 (2014). The title, 'why governments should use market rates for discounting', states the attributed argument; no abstract or full text is available."
+  },
+  {
+   "claim_id": "brown-src",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Hansen festschrift (archive.org scan), pp. 300-301 and 309-310: with immediate expensing and refunded losses the tax is neutral and 'the Government would literally be a partner in the firm', contributing to investment at the rate at which it shares receipts. Brown frames it as a business-income tax, not a 'cash-flow tax'; the substance matches."
+  },
+  {
+   "claim_id": "garnaut-src",
+   "verdict": "not checkable",
+   "depth": "identity",
+   "note": "Crossref/OpenAlex record (EJ 85(338): 272-287); no primary text read. Fraser 1998 (AJARE) credits Garnaut and Clunies Ross with the threshold resource rent tax, which supports the attribution only at second hand."
+  },
+  {
+   "claim_id": "sg-const",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Singapore Statutes Online, art. 142(1A)(b) and (4): spending limit of no more than 50% of expected long-term real returns on GIC-, MAS- and Temasek-managed assets."
+  },
+  {
+   "claim_id": "sg-fig",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "MOF Analysis of Revenue and Expenditure FY2026, Table 2.1 (PDF p. 18): NIRC S$28.48 billion, corporate income tax S$37.77 billion. Ratios recomputed: 17.45%, 75.4%, 20.74% hold. MOF states the operating-revenue share as 82.6%; the paper's 82.5% comes from the rounded S$bn inputs (134.75/163.24 = 82.548%). A trivial rounding difference."
+  },
+  {
+   "claim_id": "no-rule",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "norskpetroleum.no management of revenues (updated 27.02.2026): spending limited to the fund's expected real return, 'currently estimated to 3 %'."
+  },
+  {
+   "claim_id": "no-budget",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Innst. 2 S (2026-2027), section 2.1.1: fund use of 608.4 billion kroner, 2.7% of a fund value of 22,400 billion and 12.6% of mainland trend GDP. The figure is the proposed use in the budget."
+  },
+  {
+   "claim_id": "no-nbim",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "NBIM Annual Report 2025, p. 4: 'The fund's value was 21,268 billion kroner at the end of 2025'."
+  },
+  {
+   "claim_id": "no-1996",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "norskpetroleum.no: first capital transfer in 1996; the net cash flow has been transferred each year since."
+  },
+  {
+   "claim_id": "no-rev",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "norskpetroleum.no government revenues: 2027 total of NOK 568.4 billion (taxes 346.6, SDFI 184.8, Equinor dividend 24.7); 67% Equinor stake; 22% plus a 71.8% special tax gives a 78% marginal rate. 61%, 33% and 4.3% recomputed and hold."
+  },
+  {
+   "claim_id": "cn-soe",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "zcgls.mof.gov.cn page of 30 January 2026: operating revenue 848,886.5 亿, total profit 40,380.5 亿, taxes payable 58,782.9 亿, top-level financial SOEs excluded. Margin 4.76% and ratio 1.456 recomputed."
+  },
+  {
+   "claim_id": "cn-cap",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "MOF 2025 final-accounts tables: 利润收入 6088.06 (148.0%, 138.6%), 股息红利 554.18, 产权转让 984.88, total 8546.39; transfer to the general budget 5652.83; general budget revenue 216,044.88. 664.2, 16%, 11.5%, 8.85 and 2.6% all recomputed. The owner's share includes financial-firm remittances that the profit base excludes; the paper discloses the coverage difference."
+  },
+  {
+   "claim_id": "cx-iri",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Banca d'Italia history page: after the 1931 crisis the state created IRI, 'which purchased equity holdings of the ailing banks and took a controlling stake in the banks themselves'. The page does not itself date IRI or name the regime; that it was created in 1933 under the Fascist government is standard fact."
+  },
+  {
+   "claim_id": "cx-eskom",
+   "verdict": "supported",
+   "depth": "fulltext",
+   "note": "Eskom AFS 2025: income statement (PDF p. 41) group profit 16,047 and company loss (12,317), in R millions; directors' report p. 4 'first profit recorded by the group since 2017' (said of profit before tax); p. 10 R140 billion since the Debt Relief Act 2023, R64 billion received in 2025."
+  }
+ ],
+ "visual": {
+  "page_count": 20,
+  "pages_inspected": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "all_pages_inspected": true,
+  "problems": [
+   "Page 11, Figure 1 panel (a): the legend entry '25% profit tax + 25% stake' is crossed by the dashed pre-tax-profit line (small overlap; still legible).",
+   "Pages 3 and 4: the author-year citations render redundantly as 'Brown (Brown 1948)' and, in the revision's new sentence, 'Gossez (Gossez 1953)'; use @key in text form.",
+   "Page 16: the long repository URL in 'Code and data availability' leaves the following line with stretched interword spacing; cosmetic.",
+   "No clipped text, no missing glyphs, no '??' or unresolved citations, no orphaned headings. Figure text is legible at print size (about 8-9 pt), and the verdict table headers are separate."
+  ]
+ },
+ "contribution_after": {
+  "verdict": "useful synthesis",
+  "assessment": "The paper splits an unattributed composite thesis, now tied to the Sonderweg literature and Polanyi, into five propositions and tests each against primary legal texts, public data and an exact accounting identity; the French and German legal readings are accurate and the fiscal and ownership sections are now correctly scaled. Its new empirical pieces are small: the protocol-fixed R coding is underpowered (power 0.21 to 0.60) and finds nothing, and the post-review legacy check reproduces on 23 states what Cornell, Møller and Skaaning already emphasise, while being reported more strongly than its zero-power stratified test allows (N1). The value lies in the careful separation and sourcing, not in a new result."
+ },
+ "summary": "Of 19 findings, 17 are closed and 2 partially closed: F3 (the S contrast is now said to be 'explained' by legacy) and F16 (Corneo still uncited). The revision introduced one major problem, N1: the legacy check is reported as explaining away the 1848 codes (abstract, verdict row), but the S states are nested in a one-breakdown stratum, legacy may carry 1848's effect, and the check was not blind. There are five minor problems: the abstract lost its limit sentence; a report quotation is attributed to the wrong report; 'Two' studies where three are listed; Galofré-Vilà and Cornell et al. are overstated; and some edition and locator gaps. Numbers reproduce exactly; claims coverage is complete. Of the 71 source claims, 64 are supported and 7 not checkable (identity only); none is contradicted. Visually all 20 pages are clean apart from a legend overlap in Fig. 1(a) and redundant 'Brown (Brown 1948)' and 'Gossez (Gossez 1953)' citations."
+}

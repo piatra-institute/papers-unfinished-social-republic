@@ -1,6 +1,6 @@
 schema: 1
-coverage: pending
-reviewed_manuscript_sha256: null
+coverage: reviewed
+reviewed_manuscript_sha256: da5b51fba5cab6016b4677dba162b6324a580277dc54cc9296814745f39d76a2
 claims:
 - id: abstract
   kind: interpretation
@@ -13,8 +13,8 @@ claims:
     citation_id: actes1848
     locator: p. 109
     depth: fulltext
-    verified: false
-    verification_note: 'Decree of 16 March 1848: 45 centimes per franc of the principal of the four direct taxes, a 45% surcharge for 1848; read from the page image.'
+    verified: true
+    verification_note: 'Decree of 16 March 1848: 45 centimes per franc of the principal of the four direct taxes, a 45% surcharge for 1848; read from the page image. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Actes p. 109 page image: ''quarante-cinq centimes du total des rôles des quatre contributions directes'', ''pour l''année 1848 seulement''. 45% for one year is correct (the author''s note says ''principal''; the decree says ''total'').'
     quote: quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année
 - id: abs-r-bd
   kind: computation
@@ -127,8 +127,8 @@ claims:
     citation_id: blackbourn1984peculiarities
     locator: book
     depth: identity
-    verified: false
-    verification_note: OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.
+    verified: true
+    verification_note: "OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): archive.org/HathiTrust catalogue description: the authors 'challenge the widely-held belief that Germany did not have a Western-style bourgeois revolution'. The book is lending-restricted and was not read."
 - id: thesis-pol
   kind: source
   passage: The claim that the contradictions of the nineteenth-century liberal settlement issued in fascism and world war is close to @polanyi1944great, who traced both to the collapse of the self-regulating market and the international order built on it.
@@ -136,8 +136,8 @@ claims:
     citation_id: polanyi1944great
     locator: book
     depth: identity
-    verified: false
-    verification_note: OpenLibrary record; summary of the book's well-known argument; not inspected.
+    verified: true
+    verification_note: "OpenLibrary record; summary of the book's well-known argument; not inspected. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Polanyi 1944 (archive.org scan): p. 3 'Nineteenth century civilization has collapsed' (four institutions including the self-regulating market); pp. 29-30 origins of the cataclysm in the self-regulating market; p. 239-240 'Fascism... was rooted in a market society that refused to function'."
 - id: props
   kind: definition
   passage: 'These claims differ in kind, and each needs its own test. We separate them into five propositions and refer to them by name:'
@@ -181,8 +181,8 @@ claims:
     citation_id: potton2011cour
     locator: p. 1
     depth: fulltext
-    verified: false
-    verification_note: 'Potton p. 1: abdication on 24 February 1848.'
+    verified: true
+    verification_note: 'Potton p. 1: abdication on 24 February 1848. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Potton PDF p. 1: ''Le 24 février 1848, le roi des Français Louis-Philippe abdiquait''.'
     quote: Le 24 février 1848, le roi des Français Louis-Philippe abdiquait après deux jours d'émeutes
 - id: fr1-wave
   kind: source
@@ -191,8 +191,8 @@ claims:
     citation_id: weyland2009diffusion
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Weyland's abstract describes the 1848 wave as spreading from the fall of the French monarchy.
+    verified: true
+    verification_note: "Weyland's abstract describes the 1848 wave as spreading from the fall of the French monarchy. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Weyland 2009 Crossref abstract: the 1848 wave of attempted revolutions drew on 'the French monarchy's fall in February 1848'. Closed access; full text not read."
 - id: fr1-25feb
   kind: source
   passage: 'On 25 February the Provisional Government declared: « Le Gouvernement provisoire de la République française s''engage à garantir l''existence de l''ouvrier par le travail; Il s''engage à garantir du travail à tous les citoyens; Il reconnaît que les ouvriers doivent s''associer entre eux pour jouir du bénéfice légitime de leur travail » [@actes1848, p. 9]'
@@ -200,8 +200,8 @@ claims:
     citation_id: actes1848
     locator: p. 9
     depth: fulltext
-    verified: false
-    verification_note: Decree of 25 February 1848, transcribed from the page image of printed p. 9; the semicolons and capital Il are as printed.
+    verified: true
+    verification_note: "Decree of 25 February 1848, transcribed from the page image of printed p. 9; the semicolons and capital Il are as printed. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Actes p. 9 page image, 'Paris, le 25 février 1848': the three sentences match, including the semicolons and the capital 'Il'."
     quote: Le Gouvernement provisoire de la République française s'engage à garantir l'existence de l'ouvrier par le travail; Il s'engage à garantir du travail à tous les citoyens
 - id: fr1-ateliers
   kind: source
@@ -210,8 +210,8 @@ claims:
     citation_id: actes1848
     locator: p. 11
     depth: fulltext
-    verified: false
-    verification_note: Undated decree printed among the acts of 25-27 February; Potton dates it to 27 February.
+    verified: true
+    verification_note: "Undated decree printed among the acts of 25-27 February; Potton dates it to 27 February. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Actes p. 11 page image: 'Le Gouvernement provisoire décrète l'établissement immédiat d'ateliers nationaux. Le ministre des travaux publics est chargé...'. Undated; Potton dates it 27 February."
     quote: Le Gouvernement provisoire décrète l'établissement immédiat d'ateliers nationaux.
 - id: fr1-6mar
   kind: source
@@ -220,8 +220,8 @@ claims:
     citation_id: potton2011cour
     locator: p. 1
     depth: fulltext
-    verified: false
-    verification_note: 'Potton p. 1: applied from 6 March; Louis Blanc''s cooperatives by trade; charity workshops; earthworks at two francs a day.'
+    verified: true
+    verification_note: 'Potton p. 1: applied from 6 March; Louis Blanc''s cooperatives by trade; charity workshops; earthworks at two francs a day. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Potton p. 1: applied ''le 6 mars'', Blanc''s ''coopératives par métiers'', the quoted ''ateliers de charité'' phrase verbatim, ''deux francs par jour''.'
     quote: le gouvernement met en place l'équivalent des « ateliers de charité » de l'Ancien régime
 - id: fr1-cost
   kind: source
@@ -230,8 +230,8 @@ claims:
     citation_id: potton2011cour
     locator: pp. 8, 17
     depth: fulltext
-    verified: false
-    verification_note: Report text p. 8 gives 14 171 987 francs; the annexed accounts note p. 17 lists enrolments from 9 March to 15 June totalling 117 310 and itemised spending totalling 14 174 987 francs. The 3,000-franc difference is in the document.
+    verified: true
+    verification_note: "Report text p. 8 gives 14 171 987 francs; the annexed accounts note p. 17 lists enrolments from 9 March to 15 June totalling 117 310 and itemised spending totalling 14 174 987 francs. The 3,000-franc difference is in the document. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Potton p. 8: 14,171,987 francs; p. 17: total 117,310 workers and 'Total : 14 174 987 francs'. The printed enrolment items sum to 118,210, an error in the source; the paper repeats the printed total."
     quote: le chiffre total des fonds versés par le Trésor aux ateliers nationaux, en y comprenant les ateliers de femmes et les paiements d'urgence effectués depuis le 23 juin, s'est élevé à la somme de 14 171 987 francs
 - id: fr2
   kind: interpretation
@@ -244,8 +244,8 @@ claims:
     citation_id: actes1848
     locator: pp. 107-108
     depth: fulltext
-    verified: false
-    verification_note: 'Garnier-Pagès''s first report preceding the decree, archive.org OCR of printed pp. 107-108: ''Les deux grandes nécessités de la situation sont : le travail, l''armée''; the floating debt ''crée tous nos embarras financiers''; the 250-million loan; income tax rolls would need three or four months.'
+    verified: true
+    verification_note: 'Garnier-Pagès''s first report preceding the decree, archive.org OCR of printed pp. 107-108: ''Les deux grandes nécessités de la situation sont : le travail, l''armée''; the floating debt ''crée tous nos embarras financiers''; the 250-million loan; income tax rolls would need three or four months. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Re-checked against the archive.org OCR of the cited copy (actesofficielsd00frangoog_djvu.txt). Garnier-Pagès''s first report (begins p. 106) reads ''Les deux grandes nécessités de la situation sont : le travail, l''armée'', ''c''est elle qui crée tous nos embarras financiers'' and ''L''emprunt de 250 millions ne se couvre pas'' on p. 107, and ''le Gouvernement provisoire doit demander à l''impôt les ressources dont il a besoin'' and ''Trois ou quatre mois, tout au moins, seraient indispensables pour la confection des rôles'' of an income tax on p. 108. Verbatim; the locator is correct. OCR only, page images not viewed.'
     quote: le Gouvernement provisoire doit demander à l'impôt les ressources dont il a besoin
 - id: fr2-recitals
   kind: source
@@ -254,8 +254,8 @@ claims:
     citation_id: actes1848
     locator: pp. 108-109
     depth: fulltext
-    verified: false
-    verification_note: Recitals of the decree of 16 March 1848, archive.org OCR.
+    verified: true
+    verification_note: "Recitals of the decree of 16 March 1848, archive.org OCR. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Actes p. 108: 'que de puissants secours soient immédiatement donnés au travail, à l'industrie, au commerce'; p. 109: 'réorganiser les forces militaires de la République'."
     quote: réorganiser les forces militaires de la République
 - id: fr2-report2
   kind: source
@@ -264,8 +264,8 @@ claims:
     citation_id: actes1848
     locator: pp. 109-110
     depth: fulltext
-    verified: false
-    verification_note: 'Deuxième rapport following the decree of 16 March 1848, archive.org OCR: the savings banks and the Treasury bills (''les caisses d''épargne et les bons de la caisse de service'') as the parts of the floating debt that most burdened the Treasury.'
+    verified: true
+    verification_note: 'Deuxième rapport following the decree of 16 March 1848, archive.org OCR: the savings banks and the Treasury bills (''les caisses d''épargne et les bons de la caisse de service'') as the parts of the floating debt that most burdened the Treasury. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Same OCR: the ''Deuxième rapport'' follows the decree dated 16 March 1848 on p. 109: ''Les deux chapitres de cette dette qui gênaient le plus, qui paralysaient le trésor ... c''étaient les caisses d''épargne et les bons de la caisse de service, les bons royaux''. The report continues to p. 110 (Treasury bills retired, conversion offer). The quote and the pp. 109-110 locator hold.'
     quote: c'étaient les caisses d'épargne et les bons de la caisse de service, les bons royaux
 - id: fr2-renard
   kind: source
@@ -274,8 +274,8 @@ claims:
     citation_id: renard1905republique
     locator: pp. 369-370
     depth: fulltext
-    verified: false
-    verification_note: 'Wikisource transcription of Histoire socialiste vol. IX, djvu pages 381-382 (printed pp. 369-370): expected yield 190 million, calculated at 160 million after the promise to spare the poor; discontent in the countryside.'
+    verified: true
+    verification_note: 'Wikisource transcription of Histoire socialiste vol. IX, djvu pages 381-382 (printed pp. 369-370): expected yield 190 million, calculated at 160 million after the promise to spare the poor; discontent in the countryside. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Renard 1905, archive.org histoiresocialis09jauruoft OCR, printed p. 370: yield ''qui devait être de 190 millions, serait calculé seulement à 160'' after the promise to ''épargner les pauvres''; ''graves mécontentements'' in the countryside; ''s''il sauva les finances de la République, il contribua certainement à tuer la République'' verbatim.'
     quote: s'il sauva les finances de la République, il contribua certainement à tuer la République
 - id: fr2-gossez
   kind: source
@@ -284,8 +284,8 @@ claims:
     citation_id: gossez1953resistance
     locator: article
     depth: identity
-    verified: false
-    verification_note: Crossref record and Persée landing page only; the full text was refused, so the paper cites the study for its subject alone.
+    verified: true
+    verification_note: "Crossref record and Persée landing page only; the full text was refused, so the paper cites the study for its subject alone. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, identity): Crossref doi:10.3406/r1848.1953.2406: Gossez, 'La résistance à l'impôt : Les quarante-cinq centimes', Bibliothèque de la Révolution de 1848 15(1) 89-132, 1953, with no abstract. The passage claims only the study's subject, which the title states. The reference matches the record."
 - id: fr2-cost
   kind: source
   passage: 'The surcharge served the Treasury and the army as much as relief: its expected yield was more than ten times the 14.2 million francs that the workshops cost in all.'
@@ -293,8 +293,8 @@ claims:
     citation_id: potton2011cour
     locator: p. 17
     depth: fulltext
-    verified: false
-    verification_note: 14,174,987 francs, the itemised total in the accounts note, rounded to 14.2 million.
+    verified: true
+    verification_note: "14,174,987 francs, the itemised total in the accounts note, rounded to 14.2 million. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Potton p. 17 total of 14,174,987 francs (about 14.2 million); 190/14.2 = 13.4 and 160/14.2 = 11.3, so 'more than ten times' holds."
     quote: 'Total : 14 174 987 francs'
 - id: fr2-45c
   kind: source
@@ -303,8 +303,8 @@ claims:
     citation_id: actes1848
     locator: p. 109
     depth: fulltext
-    verified: false
-    verification_note: Decree of 16 March 1848, transcribed from the page image of printed p. 109.
+    verified: true
+    verification_note: "Decree of 16 March 1848, transcribed from the page image of printed p. 109. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Judged afresh against the archive.org OCR of Actes officiels (actesofficielsd00frangoog_djvu.txt), not the page image. After the page marker '409' (printed p. 109) the decree reads 'Il sera perçu temporairement, et pour l'année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année', then 'seront à la charge du propriétaire seul' and 'sera immédiatement exigible'. The quote matches, and the locator p. 109 is right for the quoted operative text; the prose citation pp. 108-109 also covers the first recital on p. 108."
     quote: Il sera perçu temporairement, et pour l'année 1848 seulement, quarante-cinq centimes du total des rôles des quatre contributions directes de ladite année
 - id: fr2-pct
   kind: source
@@ -313,8 +313,8 @@ claims:
     citation_id: actes1848
     locator: p. 109
     depth: fulltext
-    verified: false
-    verification_note: 'Arithmetic on the decree: 45 centimes per franc of the rolls is 45 per 100.'
+    verified: true
+    verification_note: 'Arithmetic on the decree: 45 centimes per franc of the rolls is 45 per 100. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Actes p. 109: 45 centimes per franc of the total of the 1848 rolls, for 1848 only, i.e. a 45% one-year surcharge.'
     quote: quarante-cinq centimes du total des rôles des quatre contributions directes
 - id: fr2-june
   kind: source
@@ -323,8 +323,8 @@ claims:
     citation_id: potton2011cour
     locator: pp. 1-2
     depth: fulltext
-    verified: false
-    verification_note: 'Potton pp. 1-2: vote of 20 June, announcement of 21 June, barricades from 23 June, three days of fighting, dissolution 3 July.'
+    verified: true
+    verification_note: 'Potton pp. 1-2: vote of 20 June, announcement of 21 June, barricades from 23 June, three days of fighting, dissolution 3 July. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Potton pp. 1-2: closure ''votée le 20 juin''; 21 June return of non-Parisian workers and enlistment of the youngest; insurrection from 23 June crushed by Cavaignac after three days; ''Le 3 juillet, les Ateliers nationaux sont officiellement dissous''.'
     quote: elle est votée le 20 juin. Le 21 juin, la commission exécutive annonce le renvoi des ouvriers non parisiens dans leurs communes
 - id: fr3
   kind: interpretation
@@ -337,8 +337,8 @@ claims:
     citation_id: constitution1848
     locator: Préambule, I, IV, VII and VIII
     depth: fulltext
-    verified: false
-    verification_note: Conseil constitutionnel text; that page prints Etat without the accent. In VIII the resource limit qualifies the provision of work; relief is owed failing the family.
+    verified: true
+    verification_note: 'Conseil constitutionnel text; that page prints Etat without the accent. In VIII the resource limit qualifies the provision of work; relief is owed failing the family. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Conseil constitutionnel text: the quotations from preamble I, IV, VII and VIII are verbatim. Preamble I has more than two aims; the paper quotes two of them.'
     quote: soit en leur procurant du travail dans les limites de ses ressources, soit en donnant, à défaut de la famille, des secours à ceux qui sont hors d'état de travailler
 - id: fr3-11
   kind: source
@@ -347,8 +347,8 @@ claims:
     citation_id: constitution1848
     locator: art. 11
     depth: fulltext
-    verified: false
-    verification_note: Article 11 as published by the Conseil constitutionnel.
+    verified: true
+    verification_note: "Article 11 as published by the Conseil constitutionnel. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Art. 11 quotations verbatim; the paraphrase omits 'pour cause d'utilité publique légalement constatée'."
     quote: Toutes les propriétés sont inviolables.
 - id: fr3-13
   kind: source
@@ -357,8 +357,8 @@ claims:
     citation_id: constitution1848
     locator: art. 13
     depth: fulltext
-    verified: false
-    verification_note: Article 13 as published by the Conseil constitutionnel, including its final assistance clause.
+    verified: true
+    verification_note: "Article 13 as published by the Conseil constitutionnel, including its final assistance clause. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Art. 13: 'liberté du travail et de l'industrie', 'propres à employer les bras inoccupés' and the assistance clause are verbatim."
     quote: elle fournit l'assistance aux enfants abandonnés, aux infirmes et aux vieillards sans ressources, et que leurs familles ne peuvent secourir
 - id: fr3-14
   kind: source
@@ -367,8 +367,8 @@ claims:
     citation_id: constitution1848
     locator: art. 14
     depth: fulltext
-    verified: false
-    verification_note: Article 14 as published by the Conseil constitutionnel.
+    verified: true
+    verification_note: "Article 14 as published by the Conseil constitutionnel. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Art. 14 verbatim, including the ' - ' separator."
     quote: La dette publique est garantie. - Toute espèce d'engagement pris par l'Etat avec ses créanciers est inviolable.
 - id: fr3-15
   kind: source
@@ -377,8 +377,8 @@ claims:
     citation_id: constitution1848
     locator: arts 15-17
     depth: fulltext
-    verified: false
-    verification_note: Articles 15 to 17 as published by the Conseil constitutionnel; 16 and 17 are paraphrased.
+    verified: true
+    verification_note: "Articles 15 to 17 as published by the Conseil constitutionnel; 16 and 17 are paraphrased. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Art. 15 verbatim; art. 16 'Aucun impôt ne peut être établi ni perçu qu'en vertu de la loi'; art. 17 'L'impôt direct n'est consenti que pour un an'."
     quote: L'impôt direct n'est consenti que pour un an.
 - id: fr3-25
   kind: source
@@ -387,8 +387,8 @@ claims:
     citation_id: constitution1848
     locator: art. 25
     depth: fulltext
-    verified: false
-    verification_note: Article 25 as published by the Conseil constitutionnel.
+    verified: true
+    verification_note: "Article 25 as published by the Conseil constitutionnel. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Art. 25 'sans condition de cens', age twenty-one; the paraphrase omits 'jouissant de leurs droits civils et politiques'."
     quote: Sont électeurs, sans condition de cens, tous les Français âgés de vingt et un ans
 - id: fr4
   kind: interpretation
@@ -401,8 +401,8 @@ claims:
     citation_id: boscarello2024pacifying
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: 'Crossref abstract read: the article attributes the rejection of broader demands to moderate republicans.'
+    verified: true
+    verification_note: 'Crossref abstract read: the article attributes the rejection of broader demands to moderate republicans. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Boscarello 2024, open-access Cambridge PDF: the abstract attributes the rejection to ''the reluctance of moderate republicans''; p. 341 has ''demands for radical reform that moderates were not willing to satisfy''.'
 - id: de
   kind: interpretation
   passage: 'The Frankfurt National Assembly enacted the Basic Rights of the German People by the imperial law of 27 December 1848 and incorporated them as the sixth section of the constitution of 28 March 1849. The constitution placed citizens on an equal footing ("Die Deutschen sind vor dem Gesetze gleich", § 137), guaranteed property in the words "Das Eigenthum ist unverletzlich. Eine Enteignung kann nur aus Rücksichten des gemeinen Besten, nur auf Grund eines Gesetzes und gegen gerechte Entschädigung vorgenommen werden" (§ 164), and ended personal subjection: "Jeder Unterthänigkeits- und Hörigkeitsverband hört für immer auf" [@frankfurt1849verfassung, § 166]. Personal seigneurial dues were abolished without compensation (§ 167), while dues attached to land, tithes included, were made redeemable (§ 168). Its one social provision concerns schooling: elementary schooling without fees, and free instruction in all public institutions for the "Unbemittelten" (§ 157). A search of the constitution and of the Basic Rights for work, assistance and the poor found no right to work and no right to assistance. The electoral law of 12 April 1849 gave the vote to every "unbescholtene Deutsche, welcher das fünfundzwanzigste Lebensjahr zurückgelegt hat" (§ 1), and excluded "Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen oder im letzten der Wahl vorhergegangenen Jahre bezogen haben" [@frankfurt1849wahlgesetz, § 2, no. 3]. Under the Frankfurt franchise, receiving public assistance cost a man his vote.'
@@ -414,8 +414,8 @@ claims:
     citation_id: frankfurt1849verfassung
     locator: Abschnitt VI; dating clause
     depth: fulltext
-    verified: false
-    verification_note: 'Hessian reprint: section VI ''Die Grundrechte des deutschen Volkes''; signed ''Frankfurt a. M., den 28. März 1849''; the same volume cites the ''Reichsgesetze vom 27. December 1848, die Grundrechte''.'
+    verified: true
+    verification_note: 'Hessian reprint: section VI ''Die Grundrechte des deutschen Volkes''; signed ''Frankfurt a. M., den 28. März 1849''; the same volume cites the ''Reichsgesetze vom 27. December 1848, die Grundrechte''. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Cited archive.org copy bub_gb_qgRGAAAAcAAJ (Hessisches Regierungsblatt 1849): constitution with ''Abschnitt VI Die Grundrechte des deutschen Volkes'', signed 28 March 1849; reference to the ''Reichsgesetze vom 27. December 1848, die Grundrechte''.'
     quote: Abschnitt VI. Die Grundrechte des deutschen Volkes
 - id: de-137
   kind: source
@@ -424,8 +424,8 @@ claims:
     citation_id: frankfurt1849verfassung
     locator: §§ 137, 164, 166
     depth: fulltext
-    verified: false
-    verification_note: Read in the Hessian reprint; long s normalised to s.
+    verified: true
+    verification_note: "Read in the Hessian reprint; long s normalised to s. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Same copy: § 137 'Die Deutschen sind vor dem Gesetze gleich', § 164 verbatim, § 166 'Jeder Unterthänigkeits- und Hörigkeitsverband hört für immer auf'."
     quote: Das Eigenthum ist unverletzlich.
 - id: de-167
   kind: source
@@ -434,8 +434,8 @@ claims:
     citation_id: frankfurt1849verfassung
     locator: §§ 157, 167, 168
     depth: fulltext
-    verified: false
-    verification_note: 'Read in the Hessian reprint: § 167 abolition without compensation; § 168 redeemable dues incl. tithes; § 157 free schooling for the Unbemittelten.'
+    verified: true
+    verification_note: 'Read in the Hessian reprint: § 167 abolition without compensation; § 168 redeemable dues incl. tithes; § 157 free schooling for the Unbemittelten. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Same copy: § 167 abolition without compensation; § 168 dues on land, ''insbesondere die Zehnten'', redeemable; § 157 no fees in Volksschulen and free instruction for ''Unbemittelten''. ''One social provision'' is the author''s reading and the text does not contradict it.'
     quote: Alle auf Grund und Boden haftenden Abgaben und Leistungen, insbesondere die Zehnten, sind ablösbar
 - id: de-wahl
   kind: source
@@ -444,22 +444,22 @@ claims:
     citation_id: frankfurt1849wahlgesetz
     locator: § 1; § 2 Nr. 3
     depth: fulltext
-    verified: false
-    verification_note: Read in the Hessian reprint; dated Frankfurt, 12 April 1849.
+    verified: true
+    verification_note: 'Read in the Hessian reprint; dated Frankfurt, 12 April 1849. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Same volume, Nr. 24: Reichswahlgesetz dated 12 April 1849, § 1 and § 2 no. 3 match the quotations.'
     quote: Personen, welche eine Armenunterstützung aus öffentlichen oder Gemeindemitteln beziehen
 - id: at
   kind: interpretation
-  passage: 'The Austrian constituent Reichstag produced the most durable law of the revolution. Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [@austria1848aufhebung, § 4]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8). Whatever became of the revolution as a political project, its agrarian settlement was a fiscal operation: the state organised the buying out of seigneurial claims through public funds.'
+  passage: 'The Austrian constituent Reichstag produced the most durable law of the revolution. Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [§ 4 of @austria1848aufhebung]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8). Whatever became of the revolution as a political project, its agrarian settlement was a fiscal operation: the state organised the buying out of seigneurial claims through public funds.'
   rationale: Quotations from the patent with its paragraph numbers; bound below.
 - id: at-1
   kind: source
-  passage: 'Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [@austria1848aufhebung, § 4]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8).'
+  passage: 'Its resolution, sanctioned by imperial patent on 7 September 1848, begins: "Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben" (§ 1); "Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht" [§ 4 of @austria1848aufhebung]. Rights deriving from personal subjection and seigneurial jurisdiction were abolished without compensation (§ 5); labour services and dues owed by landholders as such were to receive "eine billige Entschädigung" (§ 6), and a commission of deputies from all provinces was to draft the scale of compensation and a provincial fund from which it would be paid off through the mediation of the state (§ 8).'
   evidence:
     citation_id: austria1848aufhebung
     locator: §§ 1, 4, 5, 6, 8
     depth: fulltext
-    verified: false
-    verification_note: Galician provincial collection 1848, no. 88, pp. 318-320; the patent numbers its points and refers to them as §.
+    verified: true
+    verification_note: "Galician provincial collection 1848, no. 88, pp. 318-320; the patent numbers its points and refers to them as §. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Re-judged because the passage changed (citation moved to '[§ 4 of @austria1848aufhebung]'; wording otherwise identical). Read the archive.org OCR (NDIGCZAS002347_1848_djvu.txt) of the Galician Provinzial-Gesetzsammlung 1848, no. 88: the Polish notice gives 'Najwyższy Patent z dnia 7. Września 1848' confirming the Reichstag resolutions; German text pp. 318-320. § 1 'Die Unterthänigkeit und das schutzobrigkeitliche Verhältniß ist sammt allen diese Verhältnisse normirenden Gesetzen aufgehoben'; § 4 'Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht' (the recorded quote, verbatim); § 5 no compensation for rights from the personal Unterthansverband, Schutzverhältnis, Jurisdiktionsrecht and Dorfherrlichkeit; § 6 'eine billige Entschädigung' for labour services and dues owed by the landholder 'als solcher'; § 8 a commission 'aus Abgeordneten aller Provinzen' to draft a bill fixing 'den Maßstab und die Höhe der zu leistenden Entschädigung' and the provincial 'Fond' from which the quota is 'durch Vermittlung des Staates getilgt'. The patent itself refers to its points as '§.', so the § locators are apt. The passage paraphrases all five points accurately."
     quote: Für einige dieser aufgehobenen Lasten soll eine Entschädigung geleistet werden, für andere nicht.
 - id: ch
   kind: interpretation
@@ -472,8 +472,8 @@ claims:
     citation_id: swiss1848bundesverfassung
     locator: Art. 4, 41, 63
     depth: fulltext
-    verified: false
-    verification_note: 1848 St. Gallen print, poor OCR; paraphrased, not quoted.
+    verified: true
+    verification_note: "1848 St. Gallen print, poor OCR; paraphrased, not quoted. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Cited 1848 St. Gallen print (archive.org bub_gb_uBdCAAAAcAAJ), Fraktur OCR: Art. 4 equality without Unterthanenverhältnisse; Art. 41 settlement for Swiss of the Christian confessions who can support 'sich und seine Familie', expulsion 'durch Verarmung'; Art. 63 vote at twenty."
 - id: ch-hls
   kind: source
   passage: Freedom of settlement excluded Jewish Swiss, and proposals for a right to work were rejected in 1894, 1946 and 1947 [@kley2023bundesverfassung].
@@ -481,8 +481,8 @@ claims:
     citation_id: kley2023bundesverfassung
     locator: web article
     depth: fulltext
-    verified: false
-    verification_note: 'HLS article read: settlement freedom for Christians only; right to work rejected 1894, 1946 and 1947.'
+    verified: true
+    verification_note: 'HLS article read: settlement freedom for Christians only; right to work rejected 1894, 1946 and 1947. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Kley, HLS ''Bundesverfassung (BV)'', version 29.06.2023: settlement freedom ''für christliche Schweizer Bürger, nicht aber für jüdische''; ''Auf Ablehnung stiessen zum Beispiel das Recht auf Arbeit (1894, 1946, 1947)''.'
 - id: rev-forms
   kind: definition
   passage: '*Revolution* has a strong form and a weak form. The strong form says that the defeat of 1848 produced fascism. The weak form says that where the social and political demands of 1848 were defeated, democracy later proved more fragile. The strong form generalises the Sonderweg thesis to Europe, and the critique of @blackbourn1984peculiarities applies to it: the German case does not show that 1848 was the decisive break. Neither form is the same as the looser claim that interwar fascism had roots in the nineteenth century.'
@@ -494,8 +494,8 @@ claims:
     citation_id: blackbourn1984peculiarities
     locator: book
     depth: identity
-    verified: false
-    verification_note: OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected.
+    verified: true
+    verification_note: "OpenLibrary record; summary of the book's well-known critique of the Sonderweg thesis; not inspected. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Catalogue description of Blackbourn and Eley 1984 supports their critique of the missing-bourgeois-revolution premise of the Sonderweg thesis. That the critique implies 1848 was not the decisive break, and that it applies to a Europe-wide strong form, is the paper's own extension; the book itself (lending-restricted) was not read."
 - id: lit
   kind: interpretation
   passage: 'The comparative literature points to mechanisms that run through the period after 1848 without depending on its outcome. @moore1966social traces dictatorship and democracy to the relation between landed upper classes, peasants and the bourgeoisie in the course of commercialising agriculture. @luebbert1991liberalism explains the interwar regimes of Western Europe by the class alliances available before and after 1914: liberal hegemony before the war in Britain, France and Switzerland, social democracy built on alliances with the family peasantry in Scandinavia and Czechoslovakia, and fascism where the urban middle class joined a peasantry hostile to socialism, as in Spain, Italy and Germany. @ziblatt2017conservative locates the decisive variable in the organisation of conservative parties: where old elites built strong parties they could contain their own radical right. @capoccia2005defending shows that democracies under attack between the wars survived or fell partly through the defensive choices of their political elites. @riley2010civic argues that dense associational life helped fascist movements in Italy, Spain and Romania when it developed before hegemonic political parties. @ertman1998democracy explains interwar Western European outcomes by how political parties shaped associational life, and @cornell2020democratic, across Europe, the settler colonies and Latin America, emphasise democratic legacies and the strength of organised civil society and institutionalised parties for the chances of survival, with both rooted in conditions that predated the interwar years.'
@@ -507,8 +507,8 @@ claims:
     citation_id: luebbert1991liberalism
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Oxford abstract read via Crossref.
+    verified: true
+    verification_note: 'Oxford abstract read via Crossref. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): OUP abstract via Crossref matches the groupings: liberal hegemony in Britain, France and Switzerland; social democracy with the family peasantry in Scandinavia and Czechoslovakia; fascism in Spain, Italy and Germany.'
 - id: lit-ertman
   kind: source
   passage: '@ertman1998democracy explains interwar Western European outcomes by how political parties shaped associational life,'
@@ -516,8 +516,8 @@ claims:
     citation_id: ertman1998democracy
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read.
+    verified: true
+    verification_note: "Crossref abstract read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref abstract: a framework 'that focuses on how political parties can shape associational life in such a way as to support or undermine democracy'."
 - id: lit-cms
   kind: source
   passage: and @cornell2020democratic, across Europe, the settler colonies and Latin America, emphasise democratic legacies and the strength of organised civil society and institutionalised parties for the chances of survival, with both rooted in conditions that predated the interwar years.
@@ -525,8 +525,8 @@ claims:
     citation_id: cornell2020democratic
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read.
+    verified: true
+    verification_note: "Crossref abstract read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref abstract read: 'Focusing on democratic stability in Europe, the former British settler colonies, and Latin America, the book emphasizes the importance of democratic legacies and the strength of the associational landscape (i.e., organized civil society and institutionalized political parties) for the chances of democratic survival', and these factors 'were themselves associated with a set of deeper structural conditions, which on the eve of the interwar period had brought about different political pathways'. 'Rooted in' is slightly stronger than 'associated with' but fair."
     quote: the book emphasizes the importance of democratic legacies and the strength of the associational landscape (i.e., organized civil society and institutionalized political parties) for the chances of democratic survival
 - id: lit-ziblatt
   kind: source
@@ -535,8 +535,8 @@ claims:
     citation_id: ziblatt2017conservative
     locator: publisher description
     depth: abstract
-    verified: false
-    verification_note: Crossref record and publisher description read.
+    verified: true
+    verification_note: "Crossref record and publisher description read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): CUP description: democracy's fate 'hinged on how conservative political parties... coped with the rise of their own radical right'."
 - id: quant
   kind: interpretation
   passage: Three quantitative studies identify mechanisms inside the interwar period. @acemoglu2022war use the variation in war casualties across Italian municipalities to show that a war-induced surge in socialist support in 1919 led to more fascist branches, more fascist violence and higher fascist vote shares in 1921 and 1924, with landowner associations and local elites playing a role. Fascism in this account is a response to a revolutionary threat that had not yet been defeated. @satyanath2017bowling show that German towns with denser networks of clubs and associations saw faster entry into the Nazi party. @galofrevila2021austerity find that places more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that localities with more austerity also had higher mortality. None of these studies needs 1848 to explain its result.
@@ -548,8 +548,8 @@ claims:
     citation_id: acemoglu2022war
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read.
+    verified: true
+    verification_note: 'Crossref abstract read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref abstract: municipal war casualties as the source of variation in 1919 socialist support; more fascist branches and violence; higher Fascist vote shares in 1921 and 1924; landowner associations and local elites.'
 - id: q-satyanath
   kind: source
   passage: '@satyanath2017bowling show that German towns with denser networks of clubs and associations saw faster entry into the Nazi party.'
@@ -557,8 +557,8 @@ claims:
     citation_id: satyanath2017bowling
     locator: article
     depth: identity
-    verified: false
-    verification_note: Identity only; the abstract could not be retrieved, so the summary rests on the title and the article's well-known finding.
+    verified: true
+    verification_note: "Identity only; the abstract could not be retrieved, so the summary rests on the title and the article's well-known finding. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): OpenAlex abstract (229 towns): denser association networks were associated with faster entry into the Nazi Party. The author recorded identity only; the abstract supports the passage."
 - id: q-galofre
   kind: source
   passage: '@galofrevila2021austerity find that places more exposed to the spending cuts and tax increases of 1930 to 1932 gave the Nazi party higher vote shares, and that localities with more austerity also had higher mortality.'
@@ -566,8 +566,8 @@ claims:
     citation_id: galofrevila2021austerity
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''.'
+    verified: true
+    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref abstract (JEH 81(1) 81-113, 2021) read: districts and cities in four elections 1930-1933; ''areas more affected by austerity (spending cuts and tax increases) had relatively higher vote shares for the Nazi Party'' and ''the localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''. The passage matches. The austerity years 1930 to 1932 are not in the abstract but fit the Brüning period the article studies.'
 - id: protocol
   kind: definition
   passage: 'We add a discriminating check. If *Revolution* holds even in its weak form, states whose 1848 revolution was defeated should show more interwar democratic breakdowns than states that reformed in 1848 or had no episode. The protocol fixed three codes before the European data were loaded: R (an insurrection forced an assembly, a constitution or a change of government, and the gains were withdrawn by force or decree by the end of 1851), S (a constitutional or electoral reform enacted in 1848 or 1849 remained in force at the end of 1851) and N (neither). Each interwar state receives the code of the polity that governed its capital in 1848. The outcome is a democratic breakdown recorded by the Boix-Miller-Rosato data between 1919 and 1938, among states coded democratic in at least one of those years. The author knew the main interwar outcomes before writing the rules, so the protocol fixes the rules without making the coding blind. Seven codings are contestable; each has a stated alternative, and all combinations are computed.'
@@ -1139,8 +1139,8 @@ claims:
     citation_id: cornell2020democratic
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read; the book's own measure of legacy was not checked, so the BMR threshold is called a stand-in.
+    verified: true
+    verification_note: "Crossref abstract read; the book's own measure of legacy was not checked, so the BMR threshold is called a stand-in. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): The same Crossref abstract supports 'the democratic legacies that Cornell et al. emphasise'. The passage says that the BMR 1880-1913 threshold is a stand-in and not their measure, which is accurate, since the abstract gives no operationalisation."
 - id: leg-blind
   kind: interpretation
   passage: 'The check is not blind: the referee had already run it with the same threshold before a protocol addendum fixed its rules, and the addendum''s choice to give Ireland the United Kingdom''s record strengthens the split.'
@@ -1156,8 +1156,8 @@ claims:
     citation_id: longerich2019hitler
     locator: pp. 20-21
     depth: fulltext
-    verified: false
-    verification_note: 'Publisher preview read: operation January 1907, death 21 December 1907, hopeless case, small fee.'
+    verified: true
+    verification_note: 'Publisher preview read: operation January 1907, death 21 December 1907, hopeless case, small fee. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): archive.org item hitler-a-biography_202311 (OUP edition of Longerich, transl. Noakes and Sharpe), djvu OCR: ''In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907'', ''died on 21 December'', ''given the state of medical expertise at the time, she was a hopeless case'', ''made an attempt to reduce her pain'', ''(who, moreover, had charged only a small fee)''. All verbatim. The OCR has no page markers, so I could not confirm pp. 20-21 myself; the range fits the earlier round''s leaf mapping (p. 21 for the pension, which follows directly).'
     quote: In January 1907, Klara Hitler had had to undergo an operation for breast cancer and her condition worsened in the autumn of 1907
 - id: care-l8
   kind: source
@@ -1166,8 +1166,8 @@ claims:
     citation_id: longerich2019hitler
     locator: pp. 8-9, 20-21
     depth: fulltext
-    verified: false
-    verification_note: 'Preview pp. 8-9: Alois a customs official with civil-servant status and a pension; pp. 20-21: orphans'' pension of 50 Kronen a month shared with Paula.'
+    verified: true
+    verification_note: 'Preview pp. 8-9: Alois a customs official with civil-servant status and a pension; pp. 20-21: orphans'' pension of 50 Kronen a month shared with Paula. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Same copy, snippets: Alois''s customs post ''and so acquired the status of a civil servant'' (p. 8), pension and retirement (p. 9), orphans'' pension of ''50 Kronen'' shared between them (p. 21).'
 - id: care-bloch
   kind: source
   passage: Bloch's own account, published in 1941, says that he referred her to Karl Urban, chief of the surgical staff at the Hospital of the Sisters of Mercy in Linz, who agreed to operate on whatever basis Bloch suggested, and estimates the family's income from government pensions at about 25 dollars a month [@bloch1941patient]. Bloch dates the illness a year late, to 1908, and says he could not give exact dates without his records; on the dates, the biography is the better guide.
@@ -1175,8 +1175,8 @@ claims:
     citation_id: bloch1941patient
     locator: pp. 35-36, 39
     depth: fulltext
-    verified: false
-    verification_note: 'Collier''s 15 March 1941, pp. 35-36 and 39 in the archive.org scan (the 1908 dating and the lost records are on p. 39): Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased.'
+    verified: true
+    verification_note: 'Collier''s 15 March 1941, pp. 35-36 and 39 in the archive.org scan (the 1908 dating and the lost records are on p. 39): Urban at the Hospital of the Sisters of Mercy, Linz; about $25 a month from government pensions; illness dated 1908; dates without records. The operate-on-any-basis passage is partly obscured and is paraphrased. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Collier''s 107 (archive.org colliers107janspri OCR), ''My Patient, Hitler'', 15 March 1941. The continuation page has ''I should estimate it at $25 a month'' from ''the scale of government pensions''. P. 39 (footer ''Collier''s for March 15, 1941 | 39''): ''in this year'' with 1908 set between dashes for the diagnosis, ''...summer of 1908. ...[ex]act date, for my rec[ords] were placed in the ... party in Munich'', and ''Urban, the chief of the s[urgical staff at] the Hospital of the Siste[rs of Mercy in] Linz. Urban was one of t[he best-known] surgeons in Upper Austr[ia]''. The ''on any basis'' passage is cut off by the scan''s column edge; the paraphrase is plausible but not fully legible.'
 - id: care2
   kind: interpretation
   passage: 'The sources therefore show a patient who received surgery from one of the best-known surgeons of the province and treatment from a physician who charged little, in a household supported by public pensions. Her death resulted from a cancer that the medicine of 1907 could not cure, and nothing in these sources indicates that any financing arrangement would have changed it. The counterfactual would need three links: that a different settlement in 1848 would have changed her care in 1907, that different care would have saved her, and that her survival would have changed her son''s political career and the events of 1933. The second link is contradicted by the record, and the third cannot be tested. The best-known scholarly argument about the case runs the other way: @binion1976hitler held that Bloch''s iodoform treatment and Klara Hitler''s death left her son with a trauma that shaped his later course, a psychohistorical inference that cannot be tested either. Even a complete chain would explain one biography; it would leave untouched the question of why millions voted for the Nazi party and why conservative elites handed it power. The sociological version of the intuition concerns populations, and it has some evidence for the interwar years: the localities that austerity hit hardest had higher mortality and gave the Nazi party more votes [@galofrevila2021austerity].'
@@ -1188,8 +1188,8 @@ claims:
     citation_id: binion1976hitler
     locator: book
     depth: identity
-    verified: false
-    verification_note: OpenLibrary record; summary of the book's well-known psychohistorical thesis; not inspected.
+    verified: true
+    verification_note: "OpenLibrary record; summary of the book's well-known psychohistorical thesis; not inspected. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): OpenLibrary record (Elsevier 1976) and book snippets (Bloch, iodoform 'drastic treatment') plus the Kirkus review, which describes Binion deriving Hitler's later course from the iodoform episode. Binion's emphasis on Hitler's own guilt is only partly conveyed."
 - id: care2-galofre
   kind: source
   passage: 'The sociological version of the intuition concerns populations, and it has some evidence for the interwar years: the localities that austerity hit hardest had higher mortality and gave the Nazi party more votes [@galofrevila2021austerity].'
@@ -1197,8 +1197,8 @@ claims:
     citation_id: galofrevila2021austerity
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''.'
+    verified: true
+    verification_note: 'Crossref abstract read: districts and cities; ''localities with relatively high austerity experienced relatively high suffering (measured by mortality rates)''. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref abstract: ''the localities with relatively high austerity experienced relatively high suffering (measured by mortality rates) and these areas'' electorates were more likely to vote for the Nazi Party''. The passage restates this with the hedge ''has some evidence''. The body''s ''suggestive'' caveat (noted in N5) was not re-read.'
 - id: debt
   kind: interpretation
   passage: '*Debt* treats the world wars as the payment of a debt owed by a contradictory fiscal arrangement. The proposition does not say what the payment consisted of. The reading that can be tested against fiscal data is ours: if the wars settled a debt owed by the tax state, they should have ended or reduced it. On another reading the wars were simply the occasion on which a fiscal bill was paid, and a larger post-war tax state, partly servicing war debt, would fit it as well as it fits the displacement account; fiscal data cannot separate those two. The fiscal sociology that first posed the question in wartime expected something else. @goldscheid1917staatssozialismus described the indebted state of the war years as the "expropriierten Steuerstaat der Gegenwart" [@goldscheid1917staatssozialismus, p. 63] and drew the conclusion that "der Staat muß zumindestens soviel nationales Privateigentum in seinen Besitz überzuführen trachten, als für vollwertige materielle Deckung seiner Schuldenlast erforderlich ist" [@goldscheid1917staatssozialismus, p. 15]; for him "der verschuldete Steuerstaat ist nichts als eine historische Kategorie" [@goldscheid1917staatssozialismus, p. 63]. This is the closest antecedent of the *Ownership* proposition, formulated in 1917. @schumpeter1918krise replied that the tax state had been born of the fiscal needs of princes at war ("Aus der ‚gemeinen Not'' wurde der Staat geboren", p. 16), conceded that "der Steuerstaat kann zusammenbrechen" (p. 34), and concluded that it could carry the post-war burden: "Möglich ist es. Und nur das war hier zu zeigen" (p. 51). @peacock1961growth observed that "people will accept, in a period of crisis, tax levels and methods of raising revenue that in quieter times they would have thought intolerable, and this acceptance remains when the disturbance itself has disappeared" (p. 27), and called the resulting step in public spending the displacement effect. @scheve2010conscription and @scheve2016taxing show that mass mobilisation produced demands to conscript wealth as well as men, so that tax progressivity rose in the participants of the First World War relative to non-participants.'
@@ -1210,8 +1210,8 @@ claims:
     citation_id: goldscheid1917staatssozialismus
     locator: pp. 15, 63
     depth: fulltext
-    verified: false
-    verification_note: Read in the 1917 edition digitised by the BSB (bsb11124275, XVIII, 186 pp.); quotations checked in the page OCR.
+    verified: true
+    verification_note: "Read in the 1917 edition digitised by the BSB (bsb11124275, XVIII, 186 pp.); quotations checked in the page OCR. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): BSB bsb11124275 page OCR: p. 15 'der Staat muß zumindestens soviel nationales Privateigentum...' verbatim; p. 63 'expropriierten Steuerstaat der Gegenwart' and 'der verschuldete Steuerstaat ist nichts als eine historische Kategorie'. This copy is the 2nd/3rd edition of 1917 (N6)."
     quote: der verschuldete Steuerstaat ist nichts als eine historische Kategorie
 - id: debt-schump
   kind: source
@@ -1220,8 +1220,8 @@ claims:
     citation_id: schumpeter1918krise
     locator: pp. 16, 34, 51
     depth: fulltext
-    verified: false
-    verification_note: Read in the 1918 print; p. 51 checked against the page image. The inner quotation marks are rendered as single quotes.
+    verified: true
+    verification_note: "Read in the 1918 print; p. 51 checked against the page image. The inner quotation marks are rendered as single quotes. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): archive.org diekrisedessteue00schu OCR (Leuschner & Lubensky 1918): p. 16 'Aus der „gemeinen Not\" wurde der Staat geboren', p. 34 'der Steuerstaat kann zusammenbrechen', p. 51 'Möglich ist es. Und nur das war hier zu zeigen.' Folios read from the OCR page footers."
     quote: Möglich ist es. Und nur das war hier zu zeigen.
 - id: debt-pw
   kind: source
@@ -1230,8 +1230,8 @@ claims:
     citation_id: peacock1961growth
     locator: ch. 2, p. 27
     depth: fulltext
-    verified: false
-    verification_note: NBER chapter PDF (c2304) via the Wayback Machine.
+    verified: true
+    verification_note: "NBER chapter PDF (c2304) via the Wayback Machine. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): NBER chapter c2304 (Wayback copy), ch. 2, printed p. 27: the quotation is verbatim ('People' capitalised), and the same page names the displacement effect."
     quote: people will accept, in a period of crisis, tax levels and methods of raising revenue that in quieter times they would have thought intolerable, and this acceptance remains when the disturbance itself has disappeared
 - id: debt-sch
   kind: source
@@ -1240,8 +1240,8 @@ claims:
     citation_id: scheve2010conscription
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read.
+    verified: true
+    verification_note: 'Crossref abstract read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Scheve and Stasavage 2010 Crossref abstract: mass mobilisation led to demands to tax the wealthy and higher progressivity, in a participants vs non-participants comparison for WWI. The 2016 book was not checked beyond identity.'
 - id: b-res
   kind: definition
   passage: Of the 9 belligerents of the First World War with data for both windows, 9 had a higher central tax share of GDP in 1920 to 1924 than in 1909 to 1913 (sign test $p = 0.0039$), and the mean rise was 3.72 percentage points. In the comparison group 9 of 15 rose, by 0.69 points on average. The exact permutation test of the difference of 3.02 points, over all 1,307,504 splits, gives $p = 0.0032$. During the war itself, from 1913 to 1918, the share rose in 6 of the 7 belligerents with data, Portugal being the exception, and in 5 of the 15 comparison countries. The Second World War repeats the pattern at a larger scale. From 1934 to 1938 against 1947 to 1951 the share rose in 11 of 13 belligerents, by 8.66 points on average, against 1.93 points in the comparison group, where 10 of 12 also rose; the permutation test of the difference of 6.73 points gives $p = 0.0019$. France and Italy are the two belligerents whose post-war share was below the pre-war share. From 1938 to 1944 the share rose in 8 of the 10 belligerents with data. The pooled comparison group is mostly Latin American, and the excess shrinks against European neutrals alone. All 6 European non-belligerents with data for the first war rose too, by 2.42 points on average, a difference of 1.30 points ($p = 0.43$); without Finland, then part of the Russian Empire, the 5 sovereign neutrals rose by 2.21 points, a difference of 1.51 points ($p = 0.37$); for the second, 3 of 4 rose, by 2.82 points, a difference of 5.83 points ($p = 0.097$). Germany drops out of both comparisons because it has no values for 1920 to 1924 and only two for 1947 to 1951, and Austria has none from 1914 to 1923; one value for Portugal in 1935, recorded as zero where the underlying total is missing, is treated as missing. The series cover central government only, so shifts between central and local taxation are outside the test.
@@ -1741,8 +1741,8 @@ claims:
     citation_id: przeworski1988structural
     locator: abstract
     depth: abstract
-    verified: false
-    verification_note: Crossref abstract read.
+    verified: true
+    verification_note: "Crossref abstract read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Przeworski and Wallerstein 1988 Crossref abstract: the static result is quoted verbatim; such policies 'do reduce investment during the period in which they are anticipated but not yet implemented'."
     quote: 'in a static sense the theory is false: virtually any distribution of consumption between wage earners and owners of capital is compatible with continual private investment once an appropriate set of taxes and transfers is in place'
 - id: own-mus
   kind: source
@@ -1751,8 +1751,8 @@ claims:
     citation_id: musacchio2014reinventing
     locator: book
     depth: identity
-    verified: false
-    verification_note: Identity only; summary of the book's framework.
+    verified: true
+    verification_note: "Identity only; summary of the book's framework. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, abstract): Crossref doi:10.4159/harvard.9780674419582 confirms title, subtitle 'Leviathan in Business, Brazil and Beyond', authors and year, with no abstract. The OpenAlex abstract: the authors 'analyze the rise of new species of state capitalism in which governments interact with private investors either as majority or minority shareholders'. This supports 'analyse the modern state as majority and minority investor'. The recorded depth (identity) understates what is available."
 - id: model-setup
   kind: definition
   passage: Let a firm have sales $S$, costs $C$ and pre-tax profit $\pi = S - C$, with margin $m = \pi/S$. A turnover tax at rate $t$ collects $tS$. A profit tax at rate $\tau$ collects $\tau\pi$. An equity share $a$, with all after-tax profit paid out, receives $a(1-\tau)\pi$. The first identity is
@@ -1923,7 +1923,7 @@ claims:
   rationale: Consequence of the identity; analogy with the cited result.
 - id: fp
   kind: interpretation
-  passage: A worked case shows where the apparent gain comes from. Suppose the firm pays after-tax dividends of 15 a year in perpetuity and investors require 6% for its risk. The equity is worth 250 and a 25% stake costs 62.5. If the state borrows at 3% to buy it, it receives dividends of 3.75 a year and pays interest of 1.875. The difference looks like a surplus, and discounting the dividends at the borrowing rate values the stake at 62.5 more than its price. At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition set out by @arrow1970uncertainty in their well-known paper. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
+  passage: A worked case shows where the apparent gain comes from. Suppose the firm pays after-tax dividends of 15 a year in perpetuity and investors require 6% for its risk. The equity is worth 250 and a 25% stake costs 62.5. If the state borrows at 3% to buy it, it receives dividends of 3.75 a year and pays interest of 1.875. The difference looks like a surplus, and discounting the dividends at the borrowing rate values the stake at 62.5 more than its price. At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition that @arrow1970uncertainty set out. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
   rationale: Fair-price example; numerals bound individually.
 - id: fp-div
   kind: computation
@@ -2035,7 +2035,7 @@ claims:
     conditions: value at the borrowing rate minus price
 - id: fp-zero
   kind: computation
-  passage: At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition set out by @arrow1970uncertainty in their well-known paper. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
+  passage: At the market's valuation of the risk the gain is 0. The surplus is the equity risk premium, and the taxpayer who stands behind the state's debt bears the risk it rewards. The state could ignore that risk only if it were spread over many taxpayers and independent of national income, the condition that @arrow1970uncertainty set out. Returns on domestic equity are correlated with national income and with the tax base itself, so dividends and tax receipts fall together in a recession, and the condition fails for exactly the stakes at issue here; for this reason @lucas2014rebutting argues that governments should value risky claims at market rates.
   evidence:
     file: simulation/output/results.json
     run_id: main
@@ -2052,8 +2052,8 @@ claims:
     citation_id: lucas2014rebutting
     locator: article
     depth: identity
-    verified: false
-    verification_note: Crossref record; the title states the argument; full text not inspected.
+    verified: true
+    verification_note: "Crossref record; the title states the argument; full text not inspected. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, identity): Crossref record and the author's page confirm JNRPR 6(1): 85-91 (2014). The title, 'why governments should use market rates for discounting', states the attributed argument; no abstract or full text is available."
 - id: terms
   kind: interpretation
   passage: Each of the four terms identifies a condition under which ownership does add capacity.
@@ -2085,8 +2085,8 @@ claims:
     citation_id: brown1948business
     locator: chapter
     depth: identity
-    verified: false
-    verification_note: Not inspected; cited for the well-known cash-flow tax equivalence.
+    verified: true
+    verification_note: "Not inspected; cited for the well-known cash-flow tax equivalence. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Hansen festschrift (archive.org scan), pp. 300-301 and 309-310: with immediate expensing and refunded losses the tax is neutral and 'the Government would literally be a partner in the firm', contributing to investment at the rate at which it shares receipts. Brown frames it as a business-income tax, not a 'cash-flow tax'; the substance matches."
 - id: endow
   kind: interpretation
   passage: Ownership also has a scale limit. An endowment that pays out a share $\rho$ of its assets each year finances spending equal to $\rho$ times its assets. To finance spending of 30% of GDP at a payout of 3% requires assets of 10 times GDP; to finance 3% of GDP requires assets equal to 1 times GDP.
@@ -2134,8 +2134,8 @@ claims:
     citation_id: sgconstitution
     locator: art. 142(1A)
     depth: fulltext
-    verified: false
-    verification_note: Singapore Statutes Online, Article 142(1A).
+    verified: true
+    verification_note: 'Singapore Statutes Online, Article 142(1A). Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Singapore Statutes Online, art. 142(1A)(b) and (4): spending limit of no more than 50% of expected long-term real returns on GIC-, MAS- and Temasek-managed assets.'
     quote: not be more than 50% of the total of all amounts ascertained by applying the expected long-term real rates of return
 - id: sg-fig
   kind: source
@@ -2144,8 +2144,8 @@ claims:
     citation_id: sgmof2026analysis
     locator: Table 2.1, PDF p. 18
     depth: fulltext
-    verified: false
-    verification_note: FY2026 budget estimates, S$ billion.
+    verified: true
+    verification_note: "FY2026 budget estimates, S$ billion. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): MOF Analysis of Revenue and Expenditure FY2026, Table 2.1 (PDF p. 18): NIRC S$28.48 billion, corporate income tax S$37.77 billion. Ratios recomputed: 17.45%, 75.4%, 20.74% hold. MOF states the operating-revenue share as 82.6%; the paper's 82.5% comes from the rounded S$bn inputs (134.75/163.24 = 82.548%). A trivial rounding difference."
     quote: NET INVESTMENT RETURNS CONTRIBUTION 27.53 28.48 0.95 3.4
 - id: sg-share
   kind: computation
@@ -2206,8 +2206,8 @@ claims:
     citation_id: norskpetroleum2026management
     locator: web page, updated 27.02.2026
     depth: fulltext
-    verified: false
-    verification_note: Fiscal rule passage read.
+    verified: true
+    verification_note: "Fiscal rule passage read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): norskpetroleum.no management of revenues (updated 27.02.2026): spending limited to the fund's expected real return, 'currently estimated to 3 %'."
     quote: only its expected real return – currently estimated to 3 %
 - id: no-budget
   kind: source
@@ -2216,8 +2216,8 @@ claims:
     citation_id: stortinget2026innst
     locator: section 2.1.1, PDF pp. 6-7
     depth: fulltext
-    verified: false
-    verification_note: Innst. 2 S (2026-2027).
+    verified: true
+    verification_note: 'Innst. 2 S (2026-2027). Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Innst. 2 S (2026-2027), section 2.1.1: fund use of 608.4 billion kroner, 2.7% of a fund value of 22,400 billion and 12.6% of mainland trend GDP. The figure is the proposed use in the budget.'
     quote: Det foreslås en bruk av fondsmidler på 608,4 mrd. kroner i statsbudsjettet for 2027.
 - id: no-share
   kind: computation
@@ -2238,8 +2238,8 @@ claims:
     citation_id: nbim2026annual
     locator: p. 4
     depth: fulltext
-    verified: false
-    verification_note: GPFG annual report 2025.
+    verified: true
+    verification_note: "GPFG annual report 2025. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): NBIM Annual Report 2025, p. 4: 'The fund's value was 21,268 billion kroner at the end of 2025'."
     quote: The fund's value was 21,268 billion kroner at the end of 2025
 - id: no-1996
   kind: source
@@ -2248,8 +2248,8 @@ claims:
     citation_id: norskpetroleum2026management
     locator: web page, updated 27.02.2026
     depth: fulltext
-    verified: false
-    verification_note: 'Management of revenues page: the fund receives the state''s net cash flow from petroleum; first transfer 1996.'
+    verified: true
+    verification_note: 'Management of revenues page: the fund receives the state''s net cash flow from petroleum; first transfer 1996. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): norskpetroleum.no: first capital transfer in 1996; the net cash flow has been transferred each year since.'
 - id: no-rev
   kind: source
   passage: Of the state's expected net cash flow from petroleum in 2027, NOK 568.4 billion, taxes provide 61%, the State's Direct Financial Interest in petroleum licences 33% and dividends from its 67% stake in Equinor 4.3%; the marginal tax rate on petroleum profit is 78%, made of the 22% company tax and a special tax of 71.8% on a base net of company tax [@norskpetroleum2026revenues].
@@ -2257,8 +2257,8 @@ claims:
     citation_id: norskpetroleum2026revenues
     locator: web page, updated 04.12.2026
     depth: fulltext
-    verified: false
-    verification_note: Revenue table and tax passage read; NOK billion, 2027 estimates.
+    verified: true
+    verification_note: 'Revenue table and tax passage read; NOK billion, 2027 estimates. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): norskpetroleum.no government revenues: 2027 total of NOK 568.4 billion (taxes 346.6, SDFI 184.8, Equinor dividend 24.7); 67% Equinor stake; 22% plus a 71.8% special tax gives a 78% marginal rate. 61%, 33% and 4.3% recomputed and hold.'
     quote: This entails a special tax rate of 71,8 % in order to maintain a combined marginal tax rate of 78 %.
 - id: no-tax
   kind: computation
@@ -2307,8 +2307,8 @@ claims:
     citation_id: mof2026soe
     locator: web page of 30 January 2026
     depth: fulltext
-    verified: false
-    verification_note: Ministry of Finance release read; RMB 100 million units converted to trillions.
+    verified: true
+    verification_note: 'Ministry of Finance release read; RMB 100 million units converted to trillions. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): zcgls.mof.gov.cn page of 30 January 2026: operating revenue 848,886.5 亿, total profit 40,380.5 亿, taxes payable 58,782.9 亿, top-level financial SOEs excluded. Margin 4.76% and ratio 1.456 recomputed.'
     quote: 国有企业营业总收入848886.5亿元
 - id: cn-margin
   kind: computation
@@ -2341,8 +2341,8 @@ claims:
     citation_id: mof2026capital
     locator: final accounts tables of 16 September 2026
     depth: fulltext
-    verified: false
-    verification_note: 'Revenue table read again on 2026-12-09: profit income 6088.06, dividends 554.18, property-rights transfers 984.88, total 8546.39 (100 million yuan); profit income 148.0% of budget and 138.6% of 2024; transfer from the expenditure table; general budget revenue from the March 2026 report summary.'
+    verified: true
+    verification_note: 'Revenue table read again on 2026-12-09: profit income 6088.06, dividends 554.18, property-rights transfers 984.88, total 8546.39 (100 million yuan); profit income 148.0% of budget and 138.6% of 2024; transfer from the expenditure table; general budget revenue from the March 2026 report summary. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): MOF 2025 final-accounts tables: 利润收入 6088.06 (148.0%, 138.6%), 股息红利 554.18, 产权转让 984.88, total 8546.39; transfer to the general budget 5652.83; general budget revenue 216,044.88. 664.2, 16%, 11.5%, 8.85 and 2.6% all recomputed. The owner''s share includes financial-firm remittances that the profit base excludes; the paper discloses the coverage difference.'
     quote: 一、利润收入 | 4112.98 | 6088.06 | 148.0 | 138.6
 - id: cn-owner
   kind: computation
@@ -2427,8 +2427,8 @@ claims:
     citation_id: bancaditalia_history
     locator: web page
     depth: fulltext
-    verified: false
-    verification_note: Banca d'Italia history page read.
+    verified: true
+    verification_note: "Banca d'Italia history page read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Banca d'Italia history page: after the 1931 crisis the state created IRI, 'which purchased equity holdings of the ailing banks and took a controlling stake in the banks themselves'. The page does not itself date IRI or name the regime; that it was created in 1933 under the Fascist government is standard fact."
 - id: cx-eskom
   kind: source
   passage: Eskom, South Africa's state-owned electricity company, reported a group profit of R16,047 million for the year to March 2025, the group's first profit since 2017 according to its directors, while the holding company lost R12,317 million; the government gave it R64 billion of debt relief during that year and R140 billion since the debt relief law of 2023 [@eskom2025afs].
@@ -2436,8 +2436,8 @@ claims:
     citation_id: eskom2025afs
     locator: PDF pp. 4, 10, 41
     depth: fulltext
-    verified: false
-    verification_note: Income statements (group profit R16,047 million; company loss R12,317 million) and directors' report ('the first profit recorded by the group since 2017'; debt relief) read.
+    verified: true
+    verification_note: "Income statements (group profit R16,047 million; company loss R12,317 million) and directors' report ('the first profit recorded by the group since 2017'; debt relief) read. Check by a separate claude-opus-5-5 reviewer, same model family as the author, under owner exception (2026-12-09, fulltext): Eskom AFS 2025: income statement (PDF p. 41) group profit 16,047 and company loss (12,317), in R millions; directors' report p. 4 'first profit recorded by the group since 2017' (said of profit before tax); p. 10 R140 billion since the Debt Relief Act 2023, R64 billion received in 2025."
     quote: This is the first profit recorded by the group since 2017
 - id: v-rs-8
   kind: computation

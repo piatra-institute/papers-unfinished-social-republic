@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "references_sha256": "937a34fcbf217b5a1846c672b639ee50f318cf9b2a682f30dba020af7a0f1627",
+  "references_sha256": "16859c578c855fa49dc32f5ece855703cf5f973478c994b1ac2b65d61fdfd6bc",
   "bibliography_inputs": {
-    "references.yaml": "937a34fcbf217b5a1846c672b639ee50f318cf9b2a682f30dba020af7a0f1627"
+    "references.yaml": "16859c578c855fa49dc32f5ece855703cf5f973478c994b1ac2b65d61fdfd6bc"
   },
   "entries": [
     {
@@ -60,7 +60,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:10.089413+00:00",
+      "fetched_at": "2026-12-09T20:53:11.239933+00:00",
       "record_sha256": "98cb9fb0b635e898c2cb8b57ad92258ec308fd43a56e68439a233a92754798a4",
       "suggestions": [],
       "message": "identity matches"
@@ -119,7 +119,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:10.627735+00:00",
+      "fetched_at": "2026-12-09T20:53:11.786671+00:00",
       "record_sha256": "8b029003638ad6c7bc6d8eb898648e080bec53b06c26ee96a3c60fced940dc32",
       "suggestions": [],
       "message": "identity matches"
@@ -179,7 +179,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:11.314320+00:00",
+      "fetched_at": "2026-12-09T20:53:12.340727+00:00",
       "record_sha256": "1e0096908f31aeda88010900e641497adfc630451afb5cd4e95c9d0fd9290412",
       "suggestions": [],
       "message": "identity matches"
@@ -237,7 +237,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:11.897291+00:00",
+      "fetched_at": "2026-12-09T20:53:12.899081+00:00",
       "record_sha256": "52c6fbee254befcbb411f1610eb54e3a317e1a0556c4af7999a9460d7c35af87",
       "suggestions": [],
       "message": "identity matches"
@@ -296,7 +296,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:12.535640+00:00",
+      "fetched_at": "2026-12-09T20:53:13.523941+00:00",
       "record_sha256": "28375b8e021d4901af1f1b33767513db67031384bfbdbd69a47f9ed70cdb0af9",
       "suggestions": [],
       "message": "identity matches"
@@ -307,7 +307,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:13.070220+00:00",
+      "fetched_at": "2026-12-09T20:53:14.093501+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -341,7 +341,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:13.698783+00:00",
+      "fetched_at": "2026-12-09T20:53:14.664986+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -421,7 +421,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:14.430297+00:00",
+      "fetched_at": "2026-12-09T20:53:15.268800+00:00",
       "record_sha256": "1ce08191172ae5f1a1302defb8d41b5758743d777423cec8718fde2f526d0690",
       "suggestions": [],
       "message": "identity matches"
@@ -481,7 +481,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:15.194562+00:00",
+      "fetched_at": "2026-12-09T20:53:16.014450+00:00",
       "record_sha256": "47b563e02e6f69992a0fc4cb82a5c11045884c286ea736bda4b9f52970757dd1",
       "suggestions": [],
       "message": "identity matches"
@@ -541,7 +541,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:15.895796+00:00",
+      "fetched_at": "2026-12-09T20:53:16.702315+00:00",
       "record_sha256": "01d9bc27c96fe4761c1466c8b32a6ecdc35c8242a9ca0bad65f9c1b3b269302a",
       "suggestions": [],
       "message": "identity matches"
@@ -596,7 +596,7 @@
         }
       },
       "registry": "DataCite",
-      "fetched_at": "2026-12-09T20:27:16.405710+00:00",
+      "fetched_at": "2026-12-09T20:53:17.181477+00:00",
       "record_sha256": "fe2f58be6c01786ffaa6774e9292f0b1ab46319c5e8beb0de0d1d1a4ec300bf2",
       "suggestions": [],
       "message": "identity matches"
@@ -652,7 +652,7 @@
         }
       },
       "registry": "DataCite",
-      "fetched_at": "2026-12-09T20:27:16.871715+00:00",
+      "fetched_at": "2026-12-09T20:53:17.824431+00:00",
       "record_sha256": "32e4c5a1d0e4427000eff4d519ded3d8c90d727259f4f177a79d06cc2fb6c510",
       "suggestions": [],
       "message": "identity matches"
@@ -712,7 +712,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:17.412595+00:00",
+      "fetched_at": "2026-12-09T20:53:18.364073+00:00",
       "record_sha256": "fe200e72f8917eca08a81fe2b698972cdd45eb3757730439f5cecefbef35854d",
       "suggestions": [],
       "message": "identity matches"
@@ -772,7 +772,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:17.947622+00:00",
+      "fetched_at": "2026-12-09T20:53:18.908818+00:00",
       "record_sha256": "665a9cf154714a779f5cf9596abe11ac57d43d322e7586496796edd4d5830d5e",
       "suggestions": [],
       "message": "identity matches"
@@ -832,7 +832,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:18.540752+00:00",
+      "fetched_at": "2026-12-09T20:53:19.449228+00:00",
       "record_sha256": "940668a08b09ca654c4ebc0cf14c3066190be8ace01f852cb715c8f6d1a28578",
       "suggestions": [],
       "message": "identity matches"
@@ -843,7 +843,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:19.236130+00:00",
+      "fetched_at": "2026-12-09T20:53:19.934850+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -926,7 +926,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:19.868089+00:00",
+      "fetched_at": "2026-12-09T20:53:20.572656+00:00",
       "record_sha256": "49d848c655f371ef687775c78b7fe4b807271cc5a83ef27a951488a54db044d5",
       "suggestions": [],
       "message": "identity matches"
@@ -937,7 +937,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:20.361828+00:00",
+      "fetched_at": "2026-12-09T20:53:21.295300+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -971,7 +971,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:21.042910+00:00",
+      "fetched_at": "2026-12-09T20:53:21.933226+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1005,7 +1005,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:21.557020+00:00",
+      "fetched_at": "2026-12-09T20:53:22.426127+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1088,7 +1088,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:22.137353+00:00",
+      "fetched_at": "2026-12-09T20:53:22.979440+00:00",
       "record_sha256": "12eaf6587193697d1060473405f284ef4f83370af3cd90b984b37558f8122152",
       "suggestions": [],
       "message": "identity matches"
@@ -1099,7 +1099,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:22.713954+00:00",
+      "fetched_at": "2026-12-09T20:53:23.624315+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1134,7 +1134,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:23.275462+00:00",
+      "fetched_at": "2026-12-09T20:53:24.137807+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1152,9 +1152,9 @@
           "registry": "Crossref"
         },
         {
-          "DOI": "10.28920/dhm54.1.65-68",
+          "DOI": "10.1093/gao/9781884446054.article.t078919",
           "title": [
-            "Hyperbaric oxygen for the treatment of carbon monoxide-induced delayed neurological sequelae: a case report and review of the literature"
+            "Singapore, Republic of"
           ],
           "registry": "Crossref"
         }
@@ -1168,7 +1168,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:24.128090+00:00",
+      "fetched_at": "2026-12-09T20:53:24.971543+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1202,19 +1202,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:27.019677+00:00",
-      "record_sha256": null,
-      "suggestions": [],
-      "message": "no DOI; identity reviewed by the referee",
-      "unverified_reason": "no_doi"
-    },
-    {
-      "id": "norskpetroleum2026revenues",
-      "doi": null,
-      "outcome": "unverified",
-      "compared_fields": {},
-      "registry": null,
-      "fetched_at": "2026-12-09T20:27:27.667447+00:00",
+      "fetched_at": "2026-12-09T20:53:25.733882+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1232,9 +1220,43 @@
           "registry": "Crossref"
         },
         {
-          "DOI": "10.1109/eem68581.2026.11589767",
+          "DOI": "10.3390/en15041429",
           "title": [
-            "Integrating 30 GW offshore wind in the Norwegian power system"
+            "The Macroeconomic Results of Diligent Resource Revenues Management: The Norwegian Case"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "norskpetroleum2026revenues",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-09T20:53:26.301146+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.2307/j.ctt1w6tc79.11",
+          "title": [
+            "USE OF OIL REVENUES"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9780773593268-009",
+          "title": [
+            "Use of Oil Revenues"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2139/ssrn.7570223",
+          "title": [
+            "Optimizing offshore wind-to-hydrogen production for energy utilization, cost and environmental performance: A 41-year Norwegian assessment"
           ],
           "registry": "Crossref"
         }
@@ -1248,7 +1270,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:28.195117+00:00",
+      "fetched_at": "2026-12-09T20:53:26.831921+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1266,9 +1288,9 @@
           "registry": "Crossref"
         },
         {
-          "DOI": "10.2307/jj.36512699.4",
+          "DOI": "10.2307/jj.608300.14",
           "title": [
-            "Fra København til Nakskov – om statslig udflytning, studiet og dets ærinde"
+            "Fra krigsfanger til naboer"
           ],
           "registry": "Crossref"
         }
@@ -1282,9 +1304,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:32.768092+00:00",
+      "fetched_at": "2026-12-09T20:53:27.546726+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.2139/ssrn.3114175",
+          "title": [
+            "A Review of Norges Bank's Active Management of the Government Pension Fund Global"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.23943/princeton/9780691142296.003.0005",
+          "title": [
+            "The Ethics of Global Investment: Norway’s Government Pension Fund"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/9781400846511-008",
+          "title": [
+            "5 The Ethics of Global Investment: Norway’s Government Pension Fund"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -1294,31 +1338,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:33.349996+00:00",
+      "fetched_at": "2026-12-09T20:53:30.650530+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.5296/ajfa.v18i2.19015",
-          "title": [
-            "Selling to the People’s Republic of China:  Privately-Owned Enterprise Generally Pay Suppliers Faster than State-Owned Enterprises"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.5353/th_b3195484",
-          "title": [
-            "The economic performance of Chinese state-owned enterprises after denationalization"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.4135/9781036236946.n10",
-          "title": [
-            "State-Owned Enterprises and Privately Owned Enterprises in China"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -1328,7 +1350,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:33.930955+00:00",
+      "fetched_at": "2026-12-09T20:53:31.175943+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1362,31 +1384,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:34.570222+00:00",
+      "fetched_at": "2026-12-09T20:53:33.769360+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.47473/2020rmm0017",
-          "title": [
-            "The European path towards a sound Pillar 2"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.47473/2020rmm0071",
-          "title": [
-            "Corporate Default Forecasting with Machine Learning"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.47473/2020rmm0107",
-          "title": [
-            "Overlaps between minimum requirements and capital buffers: the usability of the combined buffer requirement for Italian banks"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -1396,7 +1396,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:35.128674+00:00",
+      "fetched_at": "2026-12-09T20:53:34.326962+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1430,29 +1430,13 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:35.769148+00:00",
+      "fetched_at": "2026-12-09T20:53:36.145127+00:00",
       "record_sha256": null,
       "suggestions": [
         {
-          "DOI": "10.1515/9783598440557.1.71",
-          "title": [
-            "Verfassung des deutschen Reiches (1849)"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1515/9783111708522-008",
-          "title": [
-            "Abschnitt VII. Die Gewähr der Verfassung"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.1515/9783111708522-007",
-          "title": [
-            "Abschnitt VI. Die Grundrechte des deutschen Volkes"
-          ],
-          "registry": "Crossref"
+          "ISBN": "9783428151035",
+          "title": "Visionen Eines Zukünftigen Deutschlands : Alternativen Zur Paulskirchenverfassung 1848/49 : 3 Teilbände. Mit Einer Einführung und Annotationen Hrsg. Von Horst Dippel. Bd. I : Einführung. Bd. II : Textedition : Teilbd. 1 : März-Juni 1848, Teilbd. 2",
+          "registry": "OpenLibrary"
         }
       ],
       "message": "no DOI; identity reviewed by the referee",
@@ -1464,7 +1448,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:36.244817+00:00",
+      "fetched_at": "2026-12-09T20:53:36.659496+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1498,7 +1482,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:36.801491+00:00",
+      "fetched_at": "2026-12-09T20:53:37.147713+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1532,31 +1516,9 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:37.395211+00:00",
+      "fetched_at": "2026-12-09T20:53:39.594233+00:00",
       "record_sha256": null,
-      "suggestions": [
-        {
-          "DOI": "10.1163/2352-0248_edn_com_347487",
-          "title": [
-            "Schweizerische Eidgenossenschaft"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.24894/2296-6013.00025",
-          "title": [
-            "Archäologische Beobachtungen und die Entstehung der Schweizerischen Eidgenossenschaft"
-          ],
-          "registry": "Crossref"
-        },
-        {
-          "DOI": "10.5771/9783845235134",
-          "title": [
-            "Industrial Relations in der Schweizerischen Eidgenossenschaft"
-          ],
-          "registry": "Crossref"
-        }
-      ],
+      "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -1566,7 +1528,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:37.962819+00:00",
+      "fetched_at": "2026-12-09T20:53:40.111983+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1577,16 +1539,16 @@
           "registry": "Crossref"
         },
         {
-          "DOI": "10.52018/inkb-00430-k000",
+          "DOI": "10.1163/2405-8262_rgg4_dum_02538",
           "title": [
-            "Die ökologische Bundesverfassung"
+            "Bundesverfassung"
           ],
           "registry": "Crossref"
         },
         {
-          "DOI": "10.1163/2405-8262_rgg4_dum_02538",
+          "DOI": "10.52018/inkb-00430-k00h",
           "title": [
-            "Bundesverfassung"
+            "VII. Fazit und Ausblick"
           ],
           "registry": "Crossref"
         }
@@ -1600,7 +1562,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:38.455653+00:00",
+      "fetched_at": "2026-12-09T20:53:40.651027+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1634,7 +1596,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:39.069530+00:00",
+      "fetched_at": "2026-12-09T20:53:41.186016+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1668,7 +1630,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:39.522396+00:00",
+      "fetched_at": "2026-12-09T20:53:41.711862+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1702,7 +1664,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:40.211472+00:00",
+      "fetched_at": "2026-12-09T20:53:42.308100+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1736,9 +1698,31 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:43.571324+00:00",
+      "fetched_at": "2026-12-09T20:53:42.827562+00:00",
       "record_sha256": null,
-      "suggestions": [],
+      "suggestions": [
+        {
+          "DOI": "10.1093/acprof:oso/9780198730583.003.0011",
+          "title": [
+            "German Peculiarities"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1093/acprof:oso/9780198730583.001.0001",
+          "title": [
+            "The Peculiarities of German History"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1093/acprof:oso/9780198730583.003.0016",
+          "title": [
+            "Conclusion"
+          ],
+          "registry": "Crossref"
+        }
+      ],
       "message": "no DOI; identity reviewed by the referee",
       "unverified_reason": "no_doi"
     },
@@ -1748,7 +1732,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:44.189556+00:00",
+      "fetched_at": "2026-12-09T20:53:43.414479+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -1831,7 +1815,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:44.828098+00:00",
+      "fetched_at": "2026-12-09T20:53:44.107936+00:00",
       "record_sha256": "ba668918dfa1b2bbce3062e4fe0ed2b59aedeb7edc53c16c1eed019d68d05ad7",
       "suggestions": [],
       "message": "identity matches"
@@ -1891,7 +1875,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:45.390849+00:00",
+      "fetched_at": "2026-12-09T20:53:44.772936+00:00",
       "record_sha256": "57b99f25bc4b4366d9f9cbac864de87ea9e7b23d5dc1efd14c47945664915063",
       "suggestions": [],
       "message": "identity matches"
@@ -1950,7 +1934,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:45.949799+00:00",
+      "fetched_at": "2026-12-09T20:53:45.688888+00:00",
       "record_sha256": "eecfa9278c891346621859118d6c21c1d8ff82a73498e9636406364472eeb3ec",
       "suggestions": [],
       "message": "identity matches"
@@ -1961,7 +1945,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:46.538891+00:00",
+      "fetched_at": "2026-12-09T20:53:46.553600+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -2043,7 +2027,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:47.105328+00:00",
+      "fetched_at": "2026-12-09T20:53:47.169946+00:00",
       "record_sha256": "b8bfd1db6bca0e1e0771bd97dcba10d30eb3d16351d69b25de5862557720d907",
       "suggestions": [],
       "message": "identity matches"
@@ -2054,7 +2038,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:47.909224+00:00",
+      "fetched_at": "2026-12-09T20:53:47.646735+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -2088,7 +2072,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:48.575659+00:00",
+      "fetched_at": "2026-12-09T20:53:48.235544+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -2122,7 +2106,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:52.999979+00:00",
+      "fetched_at": "2026-12-09T20:53:51.311828+00:00",
       "record_sha256": null,
       "suggestions": [],
       "message": "no DOI; identity reviewed by the referee",
@@ -2134,7 +2118,7 @@
       "outcome": "unverified",
       "compared_fields": {},
       "registry": null,
-      "fetched_at": "2026-12-09T20:27:53.485003+00:00",
+      "fetched_at": "2026-12-09T20:53:51.805502+00:00",
       "record_sha256": null,
       "suggestions": [
         {
@@ -2217,7 +2201,7 @@
         }
       },
       "registry": "Crossref",
-      "fetched_at": "2026-12-09T20:27:54.063043+00:00",
+      "fetched_at": "2026-12-09T20:53:52.414545+00:00",
       "record_sha256": "f5a2abe265541d3e132a34f93c50e070ce27a897a0a3cf52b9f053ad38b57ada",
       "suggestions": [],
       "message": "identity matches"

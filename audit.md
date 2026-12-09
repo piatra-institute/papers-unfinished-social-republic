@@ -2,6 +2,11 @@
 
 Dated log of editorial passes and verification runs. Newest first.
 
+## 2026-12-09 · after closure round 3 (campaign harness)
+
+- Fixed the three items closure round 3 left: the Austrian patent locator now reads "§ 4 of" in the citation prefix so the section sign and number cannot split across lines; the Boix-Miller-Rosato dataset entry carries version 1 with the data version in a note, so it no longer prints "Versions 1"; the stock phrase "in their well-known paper" is removed from the Arrow and Lind sentence.
+- claims regenerated with scripts/mkclaims.py (269 claims); numeral audit 0 unbound; check => NEEDS_REVIEW, no FAIL.
+
 ## 2026-12-09 · revision round 3
 
 Scope: closure review of round 2 (NP1-NP5, F16, N6, four visual notes).
